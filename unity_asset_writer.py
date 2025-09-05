@@ -108,7 +108,8 @@ def write_to_resources_assets(encrypted_dir, resources_assets_path):
                     if resource_name == file_name:
                         print(f"更新资源: {resource_name} (使用文件 {file_name})")
                         # 更新TextAsset的内容
-                        data.script = encrypted_content_map[file_name]
+                        data.m_Script = encrypted_content_map[file_name]
+                        data.save()
                         updated_files.append(file_name)
                         break
         
@@ -133,10 +134,37 @@ def write_to_resources_assets(encrypted_dir, resources_assets_path):
                     f_out.write(f_in.read())
             
             print(f"保存修改后的资源文件: {resources_path}")
+            
+            # 获取原始文件大小
+            original_size = os.path.getsize(backup_path)
+            
+            # 使用packer='original'参数保留全部资源内容
+            data_to_save = env.file.save(packer='original')
+            
+            # 检查生成的数据大小
+            new_size = len(data_to_save)
+            size_ratio = new_size / original_size if original_size > 0 else 0
+            
+            # 如果大小差异过大（小于原文件的80%或大于120%），发出警告
+            if size_ratio < 0.8 or size_ratio > 1.2:
+                print(f"\n警告: 修改后的文件大小与原文件差异较大")
+                print(f"原始文件大小: {original_size / 1024:.2f} KB")
+                print(f"新文件大小: {new_size / 1024:.2f} KB")
+                print(f"大小比例: {size_ratio:.2f}")
+                
+                # 提示用户确认是否继续
+                confirm = input("\n文件大小变化显著，是否仍要保存? (y/n): ")
+                if confirm.lower() != 'y':
+                    print("取消保存操作")
+                    return False
+            
+            # 写入修改后的数据
             with open(resources_path, "wb") as f:
-                f.write(env.file.save())
+                f.write(data_to_save)
             
             print(f"\n成功更新 {len(updated_files)} 个资源")
+            print(f"原始文件大小: {original_size / 1024:.2f} KB")
+            print(f"新文件大小: {new_size / 1024:.2f} KB")
             return True
         else:
             print("\n没有找到任何匹配的资源可以更新")
