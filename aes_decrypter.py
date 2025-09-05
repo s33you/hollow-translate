@@ -117,7 +117,7 @@ def process_encrypt_files():
     # 处理每个文件
     for i, file_path in enumerate(files, 1):
         file_name = file_path.name
-        output_path = target_dir / file_name
+        output_path = target_dir / file_name.replace('.xml', '.txt')
         
         try:
             print(f"[{i}/{total_files}] 正在处理: {file_name}")
@@ -149,7 +149,7 @@ if __name__ == "__main__":
     while True:
         print("\n请选择操作:")
         print("1. 解密TextAsset中的文件")
-        print("2. 加密Decrypted中的文件")
+        print("2. 加密Translated中的文件")
         print("3. 退出")
         
         choice = input("\n请输入选项 (1-3): ")
