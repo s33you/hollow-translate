@@ -1,0 +1,37 @@
+<entries>
+    <entry name="HH_BARTENDER_NECTAR_PROMPT">购买陈年甘露吗？</entry>
+    <entry name="HH_BARTENDER_GREET_ACT3">哦，旅人！外面的土地刚遭受了可怕的事件，看到有人还能生存真是太好了。&lt;hpage&gt;这个新的诅咒即使对我强化的外壳也是一种威胁。为了您的安全，酒保，我强烈建议您留在墙内。&lt;page&gt;是啊，你也可以这样做。留下来，用几钟甘露洗去烦恼……不过，考虑到那些震动的规模，我想可能需要的不止几钟。</entry>
+    <entry name="HH_BARTENDER_CURSED">呼。你看起来有点虚弱，小姐。我想仅靠我的甘露可能无法治愈你。&lt;hpage&gt;你们土地上的寄生虫已经扭曲进了我的外壳。它的蠕动引起了一些不适。&lt;hpage&gt;如果不是因为我独特的体质，我怀疑它早已完全吞噬了我。&lt;page&gt;别把这么危险的东西带到这里来！去沼地的顶端。有个老医生藏在她的钟里。&lt;page&gt;据说她的疗法往往比帮助更痛苦，但考虑到你的状态，我认为值得冒险。</entry>
+    <entry name="HH_BARTENDER_NECTAR_OFFER">&lt;hpage&gt;酒保，我被委托获取一瓶年代久远的甘露。你有这样的饮品吗？&lt;page&gt;想要更好的东西，是吗？当然，我可能还有几瓶，但我不能便宜卖。&lt;page&gt;我酒窖里的这些瓶子是Pharloom最后的存货。一旦它们消失，再也没有虫子能品尝到这样的甜美。</entry>
+    <entry name="HH_BARTENDER_DRINK_DECLINED">&lt;hpage&gt;也许下次吧。我的出身带来的少数礼物之一，就是我很少需要食物。&lt;page&gt;是这样吗？如果你改变主意，甘露随时供应。</entry>
+    <entry name="HH_BARTENDER_NECTAR_REOFFER">&lt;page&gt;再考虑一下陈年甘露？&lt;page&gt;我的价格可能看起来很高，但我向你保证，过去那些更好的虫子付的可多得多。</entry>
+    <entry name="HH_BARTENDER_OFFER_REPEAT">你有没有可能重新考虑处理我的爬虫问题？我会为你的努力提供合理的奖励。</entry>
+    <entry name="HH_BARTENDER_OFFER_QUEST">旅人，我不想强加于你，但我有个愿望，你这样的能人可能可以实现。&lt;hpage&gt;我有自己的任务要完成，先生，但我会听你说。&lt;page&gt;就是那些讨厌的爬虫在这里的顶端。我的屋顶快要成了它们舒适的巢穴！现在它们变得如此大胆，开始攻击经过的朝圣者。&lt;hpage&gt;你只是想让它们被杀掉吗？如果是这样，你坚固的外壳似乎足以胜任这个任务？&lt;page&gt;如果事情这么简单就好了。杀掉上面的那些，更多的就会出现。你看，是这个家的温暖吸引了它们。&lt;page&gt;我在寻找一个长期的解决方案。一个稻草爬虫！我会建造有史以来最大的稻草爬虫，如此可怕，以至于能永久吓跑那些爬虫！</entry>
+    <entry name="HH_PATRON_LEFT_TALK_1">找到这个地方真是幸运，姐妹？&lt;page&gt;攀爬比我最好的猜测还要困难，但这些老骨头里还有些活力。现在肚子里满是甘露，更是如此！</entry>
+    <entry name="HH_BARTENDER_REPEAT">想喝一杯吗，旅人？我的甘露有一种能在这潮湿的气候中温暖你外壳的劲道。</entry>
+    <entry name="HH_PATRON_RIGHT_TALK_1">嘿……姐姐！我坐在这里，浑身疲惫不堪，但你看起来还是那么精神焕发，就像刚孵出来的一样！&lt;page&gt;在这些潮湿危险的土地上，你是如何保持如此良好的状态的？也许你有个秘密可以分享？&lt;hpage&gt;没有什么能提供简单的帮助，好虫子。无论是什么运气或聪明才智让你走到这一步，希望它能继续伴随你的旅程。</entry>
+    <entry name="HH_BARTENDER_NECTAR_DECLINE">&lt;hpage&gt;现在，酒保，我无法省下这么多念珠。&lt;page&gt;随你便。也许你更想要便宜的东西？在你踏入我们这片荒芜的土地之前，给你的外壳来点刺激。</entry>
+    <entry name="HH_BARTENDER_BELLHARTHAUNTED">&lt;hpage&gt;我的旅途带我穿过一个靠近你沼泽的城镇，那里有一条古老的钟声脉络。居民们被困在一个恶毒的线索上。&lt;page&gt;啊。看来法鲁姆的诅咒紧紧缠住了他们。真是可怕的事情。那边的消息早就沉寂了。&lt;hpage&gt;我建议你向你的顾客发出警告，酒保。如果他们要走钟声边的道路，最好绕开那个地方。&lt;page&gt;是的。我会告诉他们，旅行者，尽管在这些被诅咒的时代，是否还有安全的路径存在？</entry>
+    <entry name="HH_BARTENDER_CURSED_REPEAT">最好赶快去看那个医生，小姐！她就在沼泽顶上，靠近钟声脉络。&lt;page&gt;她的方法可能值得怀疑，但你看起来急需帮助。</entry>
+    <entry name="HH_PATRON_LEFT_TALK_REPEAT">可能需要我鼓起勇气，但我能感觉到，现在更近了……城堡在召唤我。</entry>
+    <entry name="HH_BARTENDER_QUEST_COMPLETE">&lt;hpage&gt;这是破布皮，先生。希望数量足够你的工作。&lt;page&gt;是的。这应该足够了。一旦我找到一个安静的时刻，我就会马上开始建造那个强大的稻草人。&lt;page&gt;有一点运气的话，下次你经过时，我的屋顶应该已经清除了那些害虫。非常感谢，旅行者！</entry>
+    <entry name="HH_BARTENDER_QUEST_ACTIVE">如果你正在收集爬虫的破布皮，这里的年轻爬虫会很难找到。你要找的是成熟的爬虫，在水丘旁边。它们会掉下很多东西。&lt;page&gt;当然，如果你打算把破布皮从虫子身上分离出来，你需要一些有针对性的劝说……</entry>
+    <entry name="HH_BARTENDER_NECTAR_GOT">你回来了，小姐！听到下面有点骚动。我相信一切都……嗯，顺利进行？&lt;hpage&gt;&lt;hpage&gt;先生，你的地窖似乎有蚂蚁问题。我想，在让我下去时，你只是忘了提及？&lt;page&gt;啊……哦，是的！好吧，有你的武器和才能，我相信它们不会构成问题？嗯。&lt;page&gt;为什么！我看到你已经收集了你的奖品，所以我们都从交易中得到了好处！&lt;page&gt;享受你的花蜜，小姐。没有普通的朝圣者能品尝到如此美妙的一滴。</entry>
+    <entry name="HH_BARTENDER_DECLINE_QUEST">啊。好吧，旅行者。你显然有自己的任务要完成。我会自己处理的，毫无疑问。</entry>
+    <entry name="HH_BARTENDER_QUEST_COMPLETE_2">作为报酬，我有些东西我认为你会好好利用。一个备用的制作工具包。&lt;page&gt;我一直为其他人保留着它，但他们已经离开很久了，我知道他们不会回来。</entry>
+    <entry name="HH_BARTENDER_QUEST_COMPLETE_3">&lt;hpage&gt;谢谢你，先生。这是我工作的值得交易。我的工具将获得更锋利的边缘。</entry>
+    <entry name="HH_PATRON_RIGHT_TALK_REPEAT">我的痛苦外壳将在我到达城堡后停止折磨我。据说只要我们越过大门，所有的病痛都会得到治愈……</entry>
+    <entry name="HH_BARTENDER_NECTAR_ACCEPT">嗯。公平的交易。陈年的东西在地窖底部。&lt;page&gt;我相信你只会拿你应得的酒瓶。我本来会自己去拿，但对我僵硬的外壳来说，那已经变得很难攀爬了。</entry>
+    <entry name="HH_BARTENDER_RUMOUR_1">现在只有那些更强壮的朝圣者才能活着到达我的家……法鲁姆的诅咒夺去了其他人的生命。可怜的家伙们，被迫四处游荡。&lt;page&gt;有时我会想……是他们自己心灵的残渣让他们继续走下去，还是完全是其他东西……？</entry>
+    <entry name="HH_BARTENDER_RUMOUR_2">贝尔哈特，越过沼泽，我听说它曾是一个伟大的城镇，是道路的核心，正好位于这些中部地区的中心。&lt;page&gt;现在它全都崩溃了……而那脆弱的钟声之脉爬满了恶棍。在法鲁姆没有任何地方可以真正声称提供安全。</entry>
+    <entry name="HH_BARTENDER_RUMOUR_3">你去过上面的那些围栏了吗，小姐？可怕的地方，曾经是用来养肉的或类似的东西。据说是为了让我们沼泽虫活着并工作……&lt;page&gt;那个该死的地方早已被幽灵侵占。现在肉类变得野性而自由。</entry>
+    <entry name="HH_BARTENDER_QUEST_CANCOMPLETE">欢迎回来，旅行者。你从那些肮脏的爬虫那里收集到破布皮了吗？他们在上面的尖叫和啼叫已经开始严重影响我的顾客了！</entry>
+    <entry name="HH_BARTENDER_DRINK_PROMPT">买一杯酒吗？</entry>
+    <entry name="HH_BARTENDER_QUEST_DECLINEPELTS">嗯，还是留着它们吗？我不会问为什么，但我会非常感激你能重新考虑。</entry>
+    <entry name="HH_BARTENDER_NECTAR_PAID">计划去拿那陈年花蜜吗？你为那瓶酒付了一大笔念珠，所以我想你会急于看到它属于你。&lt;page&gt;老东西就在下面，地窖的底部。我会为你打开陷阱门，只要快点。</entry>
+    <entry name="HH_BARTENDER_GREET">哈！见到你真好，旅行者。找酒喝，还是休息，或者两者兼有？&lt;hpage&gt;欢迎，善良的虫子。在这些湿润的平原上，你的炉火温暖人心。&lt;page&gt;嗯。这些地方的攀爬很潮湿。过去只有朝圣者走我的路，但现在是奇怪的时代，而你甚至不是在这游荡的最奇怪的壳。&lt;page&gt;不久前，一位喧闹的老战士经过，造成了相当大的骚动，现在一个年轻的姑娘住在我的顶层房间。&lt;page&gt;姑娘提到她在寻找像你这样机敏的人。如果你还没去过，也许可以去拜访她？</entry>
+    <entry name="HH_BARTENDER_ACCEPT_QUEST">太好了，太好了！让那些肮脏的爬虫吓得魂飞魄散！哈哈！&lt;page&gt;我只需要一些来自爬虫的破布皮。追捕它们，收集它们的皮，然后给我带来一堆。我会处理剩下的！</entry>
+    <entry name="HH_BARTENDER_QUEST_ACTIVE_2">你越早收集到破布皮越好。我不能让那些害虫杀死更多潜在的客人。&lt;page&gt;生意已经够慢了，清理尸体一点也不好玩。</entry>
+    <entry name="HH_BARTENDER_REPEAT_ACT3">想要喝一杯吗，旅行者？可能很快我们都会完蛋，所以没必要对花蜜吝啬。</entry>
+    <entry name="HH_BARTENDER_OFFER_QUEST_WISHWALL">&lt;hpage&gt;酒保，我在钟镇的许愿墙上看到了你的请求。你需要什么帮助？&lt;page&gt;啊！太好了！你是那种能迅速完成任务的人。&lt;page&gt;问题是那些该死的爬虫在这上面。我屋顶很快就要变成它们舒适的巢穴了！现在它们变得如此大胆，开始攻击路过的朝圣者。&lt;hpage&gt;你只是想让我杀了它们吗？你的坚固外壳似乎完全可以胜任这个任务。&lt;page&gt;要是这么简单就好了。杀掉上面的那些，更多的就会不断出现。你看，是这个家的温暖吸引了它们。&lt;page&gt;我在寻找一个长期的解决方案。一个稻草爬虫！我要建造一个史上最大的，足够可怕的稻草爬虫，让那些爬虫永远不敢靠近！&lt;page&gt;我只需要一些来自爬虫的破布皮。猎杀它们，收集它们的皮毛，带回来一大堆这些东西。我会负责剩下的！</entry>
+</entries>

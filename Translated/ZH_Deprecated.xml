@@ -1,0 +1,108 @@
+<entries>
+    <entry name="LACE_NEEDOLIN_PLAYED">哦，亲爱的蜘蛛！你在那粗糙的乐器上拨弦和敲击的样子！多么悲剧！&lt;page&gt;(等等。)</entry>
+    <entry name="QUEST_CORAL_TITLE">珊瑚疗法</entry>
+    <entry name="PILGRIM_STOMPER_QUEST_ACCEPTED_WISHWALL">&lt;hpage&gt;先生，我在骨底的许愿墙上看到了您的请求，并已接受。这是一个不寻常的任务……但我完全有能力协助。</entry>
+    <entry name="PILGRIM_STOMPER_QUEST_MEET_2_ACT3">死亡……或者更糟的东西，或许？&lt;page&gt;这无关紧要。我已发下神圣的誓言，在我能理解这种痛苦之前，暂停我的朝圣之旅。也许通过理解……可以抵抗它。</entry>
+    <entry name="QUEST_CORAL_INV_DESC">猎杀珊瑚壳生物并从它们的身体上收集珊瑚壳。</entry>
+    <entry name="BLUE_SCIENTIST_QUEST2_REPEAT">我渴望得到苔藓血，助手。在研究需要进行时，绝不能懈怠。&lt;hpage&gt;如果时间允许，先生，我会为您获取样本。</entry>
+    <entry name="PILGRIM_STOMPER_QUEST_ACCEPT">啊！终于有一个和我一样好奇的人了！快点！猎杀迷失的、游荡的朝圣者，从他们的壳中夺取器官！&lt;page&gt;我们将共同理解。我们将了解是什么困扰着朝圣者……</entry>
+    <entry name="QUEST_CORAL_WALL_DESC">我们的药品供应短缺，朝圣者常常受伤来到这里。我们可以用珊瑚生物的地壳制备一种舒缓的药膏，如果我们有一些的话……</entry>
+    <entry name="PILGRIM_STOMPER_QUEST_MEET_2">嗯。有东西在困扰我们朝圣者的脚步。牵扯着我们心灵的边缘，把我们拉入疯狂深渊。只留下一个喃喃自语、卑躬屈膝的躯壳。&lt;page&gt;我已暂停自己的朝圣之旅，直到我能理解这种痛苦。我不会让自己被击败，不会让我的神圣旅程以如此可悲的方式结束！</entry>
+    <entry name="BS_SIT_QUEST3_REOFFER">助手？你还愿意做吗？为了我？为了我们？仍然……协助吗？血液，我们需要更多，进一步……去理解。</entry>
+    <entry name="CARAVAN_SPIDER_BELLHART_ARRIVE">我们到了，小蜘蛛。贝尔哈特就在那条隧道里。从这个距离来看，至少似乎足够安全？&lt;page&gt;也许关于其危险的传闻被夸大了？如果你需要再次来这里旅行，我倾向于提供一个更合理的价格。&lt;hpage&gt;谢谢您的服务，先生。从这里看似乎很安全，但我仍会保持警惕。</entry>
+    <entry name="TUNING_FORK_INSPECT">一个编织者的调音机制。</entry>
+    <entry name="BLUE_SCIENTIST_QUEST2_DECLINE">这些是至关重要的研究，助手！等离子体的本质需要理解。&lt;page&gt;如果这不能激励你，那么我担心你的思维已经迟钝。</entry>
+    <entry name="BS_SIT_QUEST3_REPEAT">污血……拜托，亲爱的助手。等离子体需要它的最终挑战。&lt;page&gt;使用药瓶……深入打击。从沼泽生物的壳中吸取那肮脏的液体……为了你的永恒……</entry>
+    <entry name="CARAVAN_SPIDER_PURCHASED">(购买通行，“上车！”等等)</entry>
+    <entry name="CARETAKER_REPEAT">那些钟声。连你也印象深刻？编织者们找到了方法，敲击土地本身的共鸣，以及歌声的余音，把它引导到这里。&lt;page&gt;这一切是如此奇妙，但被唤醒后却是个讨厌的麻烦！我几乎已经接受了我们即将到来的命运，然后你却出现并搅动了一切！</entry>
+    <entry name="PILGRIM_STOMPER_QUEST_FINAL_DECLINE">哦……器官……给我……</entry>
+    <entry name="PILGRIM_STOMPER_QUEST_ACCEPT_ACT3">你同意了，那么……赶快开始任务。猎杀迷失的、游荡的朝圣者，从他们的壳中夺取器官。&lt;page&gt;我们将共同理解。我们将了解是什么困扰着朝圣者……</entry>
+    <entry name="PILGRIM_STOMPER_QUEST_OFFER">你，不是朝圣者。虽然你的道路并不神圣，但你仍然可以帮助我！&lt;page&gt;我想了解是什么困扰着这些朝圣者，为此我必须窥探他们的身体。他们的器官藏着他们可怕病症的秘密！你必须为我收集它们！</entry>
+    <entry name="LACE_MEET_GROTTO_1">多么悲哀。一只小蜘蛛从笼子里掉了下来。如此迷茫，如此虚弱。可怜的小东西。</entry>
+    <entry name="CARETAKER_MEET">啊！当然是你这个钟声响起者！一路爬到这里，制造了这么多噪音！&lt;page&gt;看看你做了什么！激活了旧钟，全部都连在一起了！&lt;page&gt;它们开始奏响悲伤的曲调，削弱我们的君主，即便她正在苏醒。&lt;hpage&gt;你还想在我面前保持伪装，先生？你的家族我很熟悉，没有普通的虫子敢于攀登到这个摇篮。你不觉得是时候放下无助朝圣者的伪装了吗？&lt;page&gt;啊！诅咒你，古老者！允许一个虫子有他们的小伪装好吗！扮演傻瓜是一件愉快的事！即使你坚持要改变，我也没在呼唤改变！&lt;hpage&gt;改变是不可避免的，无论我是否到来。君主在苏醒。我的存在只是加速了不可避免的事情。&lt;page&gt;那么你希望实现什么，小姐？计划篡位，是吗？想要成为我们之上的新女王，把我们都挂在你自己的兽性之网上？这肯定是编织者和神灵的方式...</entry>
+    <entry name="CARAVAN_SPIDER_MEET_NO_BELLHART">非常感谢你解救我，小蜘蛛。那是一次不小心的举动，误入了那些致命的丝线。&lt;hpage&gt;你看起来也是蜘蛛，但这些绳索表明你在服务中不使用丝线？&lt;page&gt;嘿。不！不要误会。我是蜘蛛，没错，但不是编织者，这样更好！如果我能产丝，我早就被堡垒抓住了。&lt;page&gt;编织... 确实是一种天赋，我不否认有些嫉妒，但我的弱点意味着我的皮肤保持安全。&lt;page&gt;这其实无关紧要。我在藤绳方面有相当的天赋。给我一些念珠，我会带你走只有我能攀爬的路线。</entry>
+    <entry name="BS_SIT_QUEST3_COMPLETE">亲爱的助手。忠诚，出色的... Zango... 你做到了。没有你... 我们永远无法，如此... 变革。&lt;page&gt;我只需吞下这最后的... 纯净之血... 来引发反应。成为源头。为所有人... 为你... 愿你永恒...&lt;page&gt;接受我的礼物，亲爱的Zango。一个象征... 我们的... 现在.... 永远。深入，感受在我外壳内生长的新形态... 它是你的。永远属于你...</entry>
+    <entry name="LACE_NEEDOLIN_R">(最后的蕾丝台词)</entry>
+    <entry name="CARAVAN_SPIDER_STRUNG_MEET">啊！旅行者，请！这可恶的丝线把我紧紧缠住。&lt;page&gt;上面一定有个厚结。割断我！</entry>
+    <entry name="LACE_MEET_GROTTO_3">美味！我已经喜欢上你了！</entry>
+    <entry name="PILGRIM_STOMPER_QUEST_ACCEPTED_WISHWALL_ACT3">&lt;hpage&gt;我现在记得了，先生。你在骨底的许愿墙上留下了请求，我接受了它。自那时起，这种困扰的性质已经改变，但我仍然可以帮助你。</entry>
+    <entry name="BS_SIT_QUEST2_REPEAT">用针瓶... 来自法鲁姆底部潮湿洞穴的苔藓血...&lt;page&gt;我们将迫使等离子体做出反应... 我们需要它... 你需要它... 带来苔藓血...</entry>
+    <entry name="CARAVAN_SPIDER_BELLHART_CONFIRM_PROMPT">前往贝尔哈特？</entry>
+    <entry name="BS_SIT_QUEST3_DECLINE">不？助手... 但你必须。为了你的永恒... 你必须。</entry>
+    <entry name="QUEST_CORAL_LOC">贝尔哈特的居民</entry>
+    <entry name="PILGRIM_STOMPER_QUEST_MEET_1">你在那里！刚开始你的朝圣之旅吗？告诉我，你有没有感觉到奇怪？你是否漫无目的地游荡？是否突然间杀意涌上心头？&lt;hpage&gt;先生，我不是朝圣者，但我见过那些在这些道路上游荡的人身上的病症。您是在调查原因吗？</entry>
+    <entry name="BLUE_SCIENTIST_QUEST2_COMPLETE_2">当然，你将得到你的报酬。我亲手串起这些念珠，其精确和对称性在这片土地上无人能及！</entry>
+    <entry name="PILGRIM_STOMPER_QUEST_READY">啊...啊...器官？</entry>
+    <entry name="CARAVAN_SPIDER_STRUNG_REPEAT">诅咒！旅行者！请帮帮我！</entry>
+    <entry name="LACE_NEEDOLIN_1">看看你，像刚孵化的小蜘蛛一样在下面睡觉！愚蠢的小蜘蛛。&lt;page&gt;想想！我本可以把你钉在石头上，让你永远与祖先的壳并肩休息。&lt;hpage&gt;然而当我无力防御时，你却让我活着。你的话语比你的行动更显残酷。&lt;hpage&gt;你在这里的角色是什么，苍白的孩子？你是否容忍袭击这片土地的丝绸病？你是否助长它？或者你会与之抗争？&lt;page&gt;多么无趣的问题，小蜘蛛！我对这片土地的衰败毫不关心。只有好奇心把我带到这里，深入王国之下，那里歌声仅仅是耳语。&lt;page&gt;享受你的可悲困境就足够了！你是一个难得的享受，这个腐朽的王国很少给予这样的娱乐。</entry>
+    <entry name="BLUE_SCIENTIST_QUEST2_OFFER">助手！如果你打算待在这里，也许你愿意接受一个小任务？&lt;hpage&gt;如果我的路径允许，且报酬合理，我可能会考虑。你希望我做什么？&lt;page&gt;我寻找苔藓生物的血液，在下面潮湿的洞穴中。不是为了研究它们。它们毫无特色。这是为了进一步理解等离子体！我们将结合这些物质，看看等离子体的反应。</entry>
+    <entry name="PILGRIM_STOMPER_QUEST_MEET_1_ACT3">啊！你...你仍然保持理智！所以我不是唯一一个抵抗幽灵的朝圣者...&lt;hpage&gt;先生，我不是朝圣者，但我非常了解困扰这片土地的病症。&lt;hpage&gt;黑色的线在这些洞穴中蔓延。停留在这里将意味着你的死亡。</entry>
+    <entry name="PILGRIM_STOMPER_QUEST_REOFFER_ACT3">为了理解困扰朝圣者的东西，我必须窥探他们的身体。他们的器官藏着他们可怕病症的秘密。请...你必须为我收集它们！</entry>
+    <entry name="LACE_REMEET_GROTTO_1">多么悲哀。一个小蜘蛛从笼子里掉了下来。如此迷失，如此虚弱。可怜的小口粮。</entry>
+    <entry name="PILGRIM_STOMPER_QUEST_CONVO_1">你会发现被幽灵困扰的朝圣者在髓之路及其之外游荡。看来即使是这种病症也无法让这些可怜的人放弃他们的朝圣之旅。&lt;page&gt;无论你在哪里看到他们，都将他们击倒，并从他们倒下的身体中取出器官。&lt;page&gt;不要为他们的痛苦担忧！如果他们的思想仍然被困在他们的躯壳中，你肯定是在给予一种仁慈。</entry>
+    <entry name="PILGRIM_STOMPER_QUEST_CONVO_3">器官。把它们带给我！我必须理解这种幽灵！我必须！</entry>
+    <entry name="PILGRIM_STOMPER_QUEST_CONVO_2">&lt;hpage&gt;这种困扰这片土地生物的病症，你称之为幽灵...你对它的性质了解多少？&lt;page&gt;一种不圣洁的疾病，它抓住了生者和死者。受害者失去理智，攻击他们遇到的任何未被幽灵困扰的生物。一个卑鄙的结局！&lt;hpage&gt;我明白了。那么你认为是什么原因造成的？&lt;page&gt;原因...我觉得我几乎已经辨识出来了。答案很近，在我窥探这些无生命的躯壳时，它在拉扯着我...</entry>
+    <entry name="BLUE_SCIENTIST_QUEST2_ACCEPT">
+            好！好！再次拿上我的针剂瓶。去寻找苔藓生物，任何一种都可以，准备好瓶子并刺穿它们以提取苔藓血。&lt;page&gt;这是一项简单的任务，你不会遇到太多挑战，所以报酬只有念珠。但是！想想真正的奖励！理解！对于奇妙的等离子体，每一个小步骤都是值得的。
+    </entry>
+    <entry name="TUNING_FORK_PROMPT">
+            激活装置？
+    </entry>
+    <entry name="WEAVER_ABILITY_INTRO">
+            &lt;hpage&gt;祖先……你的躯壳中剩余的力量，我需要它。&lt;hpage&gt;愿你的丝线与我的结合。愿那些想要看到我被束缚的人感受到你的全部力量。
+    </entry>
+    <entry name="BS_SIT_QUEST2_OFFER">
+            助手……还有更多可以做的……为了科学，也为了你……我们将迫使等离子体做出反应……&lt;page&gt;我们的伟大理解……我能看到它……更近了。你愿意再次帮助吗……助手？
+    </entry>
+    <entry name="PILGRIM_STOMPER_QUEST_REMEET_ACT3_1">
+            啊！你仍然保持清醒！所以我不是唯一一个抵抗住幽灵的朝圣者。&lt;page&gt;但是等等……我们不是见过面吗？是的，一个穿红衣的旅行者，不是朝圣者。真奇怪，你在这么久之后又回到了这里。&lt;hpage&gt;我在这些土地上旅行，寻找清除黑线的方法。先生，你曾经调查过幽灵的原因……你学到了什么？
+    </entry>
+    <entry name="LACE_REMEET_GROTTO_3">
+            美味！我已经喜欢上你了！
+    </entry>
+    <entry name="BS_SIT_QUEST3_ACCEPT">
+            好极了。就是这样，助手……我亲爱的助手。&lt;page&gt;沼泽血……来自海边的沼泽。卑劣，不纯……但对于伟大的发现是必要的……成为那个伟大的发现。&lt;page&gt;针剂瓶。使用它。提取血液……带来。我必须摄取那最粗糙的液态生命……
+    </entry>
+    <entry name="CARAVAN_SPIDER_CANCEL">
+            （取消商店菜单）
+    </entry>
+    <entry name="BLUE_SCIENTIST_QUEST2_COMPLETE_1">
+            太好了！有了苔藓血来帮助我的等离子体研究，发现的速度将大大提高。&lt;page&gt;你证明自己是一个非常合格的助手！比上一个家伙好得多，不管他叫什么。
+    </entry>
+    <entry name="BLUE_SCIENTIST_Q2_REFUSE">
+            用如此嫉妒的态度守护微不足道的物质……这并不能反映出你的智慧！
+    </entry>
+    <entry name="LACE_MEET_GROTTO_2">
+            我可以拯救你，小蜘蛛。所有你在上面会遇到的麻烦。所有的痛苦。如此简单。&lt;page&gt;我现在就在这里刺穿你，拔出你那摇曳的生命。&lt;hpage&gt;你的威胁毫无价值。如果你是我的敌人，闭上你的嘴，举起你的刀。
+    </entry>
+    <entry name="BS_SIT_QUEST2_REOFFER">
+            我们的伟大理解……我能看到它……更近了。你愿意再次帮助吗……助手？
+    </entry>
+    <entry name="PILGRIM_STOMPER_QUEST_REMEET_ACT3_2">
+            我……我接近理解了。是的，痛苦地接近！我能感觉到所有问题的答案正慢慢从黑暗中滑出。&lt;page&gt;我的工作继续……在我理解之前，我不会离开这个地方。我必须知道是什么困扰着朝圣者……
+    </entry>
+    <entry name="BS_SIT_QUEST2_DECLINE">
+            不？助手……但你必须。为了你的永恒……你必须。
+    </entry>
+    <entry name="PILGRIM_STOMPER_QUEST_OFFER_ACT3">
+            你不是一位姐妹朝圣者，但你对黑线束缚的反抗无疑标志着你的神圣，对吧？&lt;page&gt;为了理解是什么困扰着朝圣者，我必须窥视他们的身体。他们的器官藏着他们可怕病症的秘密。拜托……你必须为我收集它们！
+    </entry>
+    <entry name="BS_SIT_QUEST2_ACCEPT">
+            啊哈。太好了……我们可以一起实现它……&lt;page&gt;针剂瓶……来自法鲁姆底部潮湿洞穴的苔藓血……&lt;page&gt;我们需要它……你需要它……带来苔藓血……
+    </entry>
+    <entry name="PILGRIM_STOMPER_QUEST_DECLINE_ACT3">你拒绝我？这个任务不太体面，但你让这些可怜的朝圣者漫无目的地游荡，对他们没有任何好处。你必须重新考虑！</entry>
+    <entry name="CARAVAN_SPIDER_MEET">非常感谢你解救我，小蜘蛛。这是一个粗心的举动，误入了那些致命的丝网。&lt;hpage&gt;你也看起来像个蜘蛛，但这些绳索表明你不使用丝线来服务？&lt;page&gt;嘿。不！不要误会。我是蜘蛛，没错，但不是织网者，这样更好！如果我能产丝，我早就被堡垒抓住了。&lt;page&gt;编织……确实是一种天赋，我不否认有些嫉妒，但我的弱点使得我的皮肤保持安全。&lt;page&gt;这其实没什么。我在藤绳方面有不错的天赋。用一些念珠和我交换，我会带你走只有我能攀爬的路线。</entry>
+    <entry name="BS_SIT_QUEST3_OFFER">助手？你还愿意做吗？为了我？为了我们？仍然……协助？血液，我们需要更多，进一步……去理解。</entry>
+    <entry name="PILGRIM_STOMPER_QUEST_FINAL">&lt;hpage&gt;先生，我已经交付了你所需的东西。你怎么样？&lt;page&gt;这……缠绕……我现在知道了。它在丝线中……我明白了……我明白了！&lt;page&gt;啊啊啊啊啊啊啊啊！</entry>
+    <entry name="CARAVAN_SPIDER_BELLHART_CONFIRM_DLG">蜘蛛，我可以带你去贝尔哈特，但我警告你，朝圣者们说那地方附近发生了不好的事情。&lt;page&gt;虽然我自己没有见过，但我收取高价以弥补风险。</entry>
+    <entry name="PILGRIM_STOMPER_QUEST_FINAL_ACT3">&lt;hpage&gt;先生，我已经交付了你所需的东西。你怎么样？&lt;page&gt;这……缠绕……我现在知道了。黑色的丝线……黑暗！那里……什么都没有！&lt;page&gt;啊啊啊啊啊啊啊啊！</entry>
+    <entry name="BS_SIT_QUEST2_COMPLETE">苔藓血……等离子体。它需要那种外来的、低等的生命……它需要暴力的胁迫……&lt;page&gt;你做得很好，助手……为了你的善意努力，你可以从这个壳中取走念珠。它们是沉重的、凡人的东西……在一个超越的壳上，它们只会成为负担……</entry>
+    <entry name="BLUE_SCIENTIST_Q2_CANCOMPLETE">助手！你的最新任务进展如何？你为我提取了足够的苔藓血吗？</entry>
+    <entry name="BLUE_SCIENTIST_QUEST2_REOFFER">助手！如果你想要更多的念珠来填满你的口袋，那么帮助我从下面的洞穴中收集苔藓血。&lt;hpage&gt;</entry>
+    <entry name="QUEST_CORAL_INV_DESC_READY">将珊瑚壳交给贝尔哈特的许愿墙并领取奖励。</entry>
+    <entry name="CARAVAN_SPIDER_TALK_THREAD">(不再需要。移除。)</entry>
+    <entry name="PILGRIM_STOMPER_QUEST_DECLINE">你也拒绝我了吗，像其他人一样？你让这些可怜的人漫无目的地游荡，对他们没有任何好处！</entry>
+    <entry name="PILGRIM_STOMPER_QUEST_REOFFER">我希望了解是什么困扰着这些朝圣者，为此我必须窥探他们的身体。他们的器官藏着他们可怕病痛的秘密！你必须为我收集它们！</entry>
+    <entry name="CARAVAN_SPIDER_MEET_CORAL">好吧好吧。我已经很久没见过这个老地方了。感谢你清理了它。&lt;hpage&gt;珊瑚的过度生长已经变得狂野。虫子建造的结构在这些气候下被它吞没。&lt;page&gt;我听说即使在这个地方人来人往的时候，珊瑚也一直很难控制。&lt;page&gt;现在没有人来照看这条路，难怪很少有朝圣者能找到路。</entry>
+    <entry name="LACE_REMEET_GROTTO_2">我可以拯救你，小蜘蛛。你在上面会面临的所有麻烦。所有的痛苦。它是如此简单。&lt;page&gt;我现在就刺穿你，从你身上拔出那闪烁的生命。&lt;hpage&gt;你的威胁毫无价值。如果你是我的敌人，闭上你的嘴，举起你的刀！</entry>
+</entries>

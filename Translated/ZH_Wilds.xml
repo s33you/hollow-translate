@@ -1,0 +1,100 @@
+<entries>
+    <entry name="SEAMSTRESS_BROLLY_QUEST_REOFFER">准备重新考虑我的提议了吗？真是明智之举！没有我的帮助，你可走不了多远，亲爱的。</entry>
+    <entry name="SEAMSTRESS_REPEAT">我会给予你我的礼遇，流浪者。我甚至会在我能做到的地方提供帮助。只是不要逗留太久。&lt;page&gt;我可能不喜欢那个城堡，但我足够聪明，知道要避开它的怒火。</entry>
+    <entry name="ANT_MERCHANT_REPEAT">Kha mauak. Noku gri?</entry>
+    <entry name="PILGRIM_REST_SHOP_REMEET">又回来了？这是一场奇怪的朝圣之旅，曲折而反复。不过，你不妨趁机分享你的念珠。</entry>
+    <entry name="SEAMSTRESS_EXTRA_LORE_2_ALT">我不愿破坏惊喜，但好奇心驱使我问。你知道他们为什么追捕你吗？那些城堡虫子？&lt;hpage&gt;我见过他们的城堡及其状态，我有强烈的怀疑...&lt;hpage&gt;他们追捕我因为我的本性。因为我体内产生的丝绸。不是为了他们自己，而是为了那个掌控一切的人。&lt;page&gt;啊哈！真相。在Pharloom，你的技能是罕见的，超乎寻常地珍贵，可以将一个人的灵魂注入一根线中。灵魂和丝绸密不可分。&lt;page&gt;这种技能几乎在Pharloom消失了。那些古老的织工曾分享过它，但他们现在已经死去很久了。&lt;hpage&gt;这个王国的掌控者... 他们与我有相似的本性，或者某种部分。我见过他们的丝绸在大规模运作。&lt;hpage&gt;它捕获道路上的壳体，并以虚假的生命引导许多被遗弃的空壳。&lt;page&gt;嗯... 你已经接近真相，比我敢深入的还要近。但你显然有能力应对这样的复杂问题...&lt;page&gt;现在！你该走了！你的风格和丝绸确实很出色，但待得太久只会给我带来麻烦！</entry>
+    <entry name="SEAMSTRESS_BROLLY_QUEST_ACCEPT">明智的选择。出去收集那些脊骨，最好快点。&lt;page&gt;虽然有伴很不错，但如果你逗留太久，那些城堡虫子也会把目光转向我。</entry>
+    <entry name="SEAMSTRESS_BROLLY_QUEST_OFFER">如果你打算从这些低地升起，你需要一些提升，而我正是能帮忙的虫子。&lt;page&gt;前往我家后方的洞穴。里面的虫子产生一种奇妙的脊骨，既灵活又坚固。&lt;page&gt;收集它们的脊骨，回来找我，我会很快把你的旧斗篷变成更具浮力的东西。</entry>
+    <entry name="ANT_QUEEN_BG_MEET">苍白的兽...带来毁灭...我们已经感知到...你在书写，严酷，我们的最终命运...&lt;page&gt;如果力量...你来寻求...我的已经消退...凡人...时间已逝...&lt;hpage&gt;我只寻求拯救这些土地，伟大的存在，打破这由丝线和虚空带来的致命疾病。&lt;page&gt;Kcha! 如果你可以...兽...如果你能...</entry>
+    <entry name="SEAMSTRESS_BROLLY_HANDIN_ASK">那么！我能听到你斗篷里的响声，你的狩猎成功了！如果你能把脊骨递过来，我就可以开始工作。</entry>
+    <entry name="ANT_QUEEN_BG_REPEAT">拯救他们...如果你能...苍白的兽...</entry>
+    <entry name="RESTING_PILGRIM_REPEAT">啊...我太累了。但长时间逗留会是亵渎...</entry>
+    <entry name="HUNTRESS_QUEST_DECLINE">很好，蜘蛛。暂时保留你的器官。</entry>
+    <entry name="SEAMSTRESS_VISITED_CITADEL">
+            &lt;page&gt;哦！流浪者。告诉我，旅途如何？&lt;hpage&gt;我已经走得很高，看到了城堡及其现状。那个地方早已失落……世代失落，一个镀金的坟墓，被丝绸残渣淹没。&lt;hpage&gt;对于那些在我被捕时如此被迫的爪牙，我现在清楚地看到了他们团结的源泉，以及他们奇怪的力量……他们是被等待在顶峰的那个人紧紧束缚的空壳……&lt;page&gt;啊！看看你！直视真相！比我敢于挖掘的还要接近。但你显然有能力应对这种令人头晕的事情……&lt;page&gt;现在！你最好动身。你显然打算惹出一些大麻烦。我可不想在事情爆发时靠近！
+    </entry>
+    <entry name="PILGRIM_REST_SHOP_ITEM_DESC_TOOLPOUCH">
+            你的那个袋子……用这里剩下的碎片和一点工作，我可以为你添加一些口袋，让你在路上携带更多工具和碎片。那会不错，不是吗？
+    </entry>
+    <entry name="HUNTRESS_REPEAT">
+            所有那些黏糊糊的虫子，都不愿意分享它们的器官。需要那么多的劝诱、啃咬和刺探。&lt;page&gt;它们应该感到自豪！它们的小小牺牲将成为我凶猛幼崽的巨大养分。
+    </entry>
+    <entry name="PILGRIM_REST_SHOP_TALK_DELIVERY_POST">
+            为了你的努力，拿这些念珠作为报酬。愿它们不会在你的壳上压得太重。
+    </entry>
+    <entry name="HUNTRESS_QUEST_ACCEPT">
+            &lt;hpage&gt;我不会提供我自己的器官，猎人，虽然我可能会带来其他被杀者的肉。&lt;page&gt;好蜘蛛！串烤。切碎。烧烤！带来所有的。需要很多，足以满足我即将到来的幼崽。&lt;hpage&gt;我的几个工具可以按你的要求准备这些肉。我很幸运在你的土地上找到如此多样的武器库。&lt;page&gt;我的幼崽孵化的时间不长，蜘蛛。迅速完成你的任务，你将看到屠杀的回报。
+    </entry>
+    <entry name="SEAMSTRESS_BROLLY_QUEST_REPEAT">
+            &lt;hpage&gt;我很快就会为你准备好刺，女士。&lt;page&gt;好，好！这里不远的洞穴里满是这些生物，无忧无虑地漂浮在温暖的空气中。&lt;page&gt;我相信你的大针可以诱使它们分享它们的刺。
+    </entry>
+    <entry name="PILGRIM_REST_SHOP_ITEM_DESC_WEIGHTED_ANKLET">
+            一个神圣的负担，帮助保持你的姿态。无论是攻击他人还是被击中，你都将稳稳地站在原地。
+    </entry>
+    <entry name="PILGRIM_REST_SHOP_CANCEL">
+            不感兴趣交易？我想知道，在你攀登时，你的念珠会不会拖累你？
+    </entry>
+    <entry name="SEAMSTRESS_BROLLY_QUEST_COMPLETE">
+            完美！这些应该绰绰有余。稍等片刻，我们很快就会让你从这些低地飞升而去。
+    </entry>
+    <entry name="ANT_MERCHANT_MEET">
+            Rkraha. Uohk kha!&lt;hpage&gt;抱歉，先生。虽然我能理解许多虫子的语言，但你的话对我来说仍然陌生。&lt;page&gt;Kha... kha mauak. Noku... gri?&lt;hpage&gt;&lt;hpage&gt;你收集的这些物品。这些是战士的商品。你想交易吗？&lt;page&gt;Noku... noku!
+    </entry>
+    <entry name="SEAMSTRESS_ACT_3_REPEAT">
+            快行动吧，流浪者！我们都在为你的冲突而受苦……也许下次你可以采取更平和的结论，是吗？
+    </entry>
+    <entry name="PILGRIM_REST_SHOP_ITEM_DESC_SHARD_POUCH">
+            这些不起眼的碎片可以组合成宏伟的东西，如果你有塑造它们的愿景。
+    </entry>
+    <entry name="SEAMSTRESS_BROLLY_HANDIN_REFUSE">
+            经过那么多的狩猎，你不信任我处理你的战利品？你真有趣。它们只会填满你的口袋，对你没有任何好处！
+    </entry>
+    <entry name="SEAMSTRESS_WEARING_ORDER_BADGE">那是个华丽的徽章，你在斗篷上炫耀着。希望你不需要通过杀戮来获得它。&lt;hpage&gt;这个徽章是无偿赠予的，裁缝师，是为了奖励一场公平赢得的激烈决斗。&lt;page&gt;无偿赠予！？哎呀，我的天。看来我姐姐又欢迎了一位新成员加入这个组织……听起来岁月可能已经让她那坚定的风格变得柔和了。&lt;page&gt;我不能说我对过去的方式有多么怀念……但有些仪式和记忆……那些仍然值得珍藏。</entry>
+    <entry name="ANT_MERCHANT_SHARD_POUCH_DESC">Rkraha. Tnk uokn.</entry>
+    <entry name="PILGRIM_REST_SHOP_PURCHASED">是的，这样好多了。与你分享你的虔诚肯定会为你带来好运。</entry>
+    <entry name="SEAMSTRESS_MEET_ALT">哦，你真是个奇观！不，不用告诉我！你真是与众不同。&lt;page&gt;你的姿态！你的形态！你是被追捕的吗？追逐？城堡会认为你是个不错的猎物。&lt;hpage&gt;正如您所说，女士。城堡的蒙面虫子把我带到了你的土地。我现在在寻找一个能回答我为什么的人，并将在必要时用武力询问。&lt;page&gt;哈！也很凶猛！这些是黯淡的时光，但像你这样强大的流浪者肯定能带来一些改变。&lt;page&gt;那么！我对那个神圣的阶层没有好感，我确实担心这个王国的衰败状态。如果你想要解决一个问题，也许我可以提供一些帮助？</entry>
+    <entry name="RESTING_PILGRIM_DAZED">呜哦哦哦……啊啊……</entry>
+    <entry name="HUNTRESS_QUEST_REPEAT">我在等待肉，蜘蛛。带给我很多。足以满足我即将到来的后代。</entry>
+    <entry name="HUNTRESS_MEET">蜘蛛……你的气味很奇怪……但又相似。你的紧张感闻起来很强烈。我对你来说是威胁吗？&lt;hpage&gt;整个土地让我保持警惕，高个子，而你的爪子看起来已经被频繁使用。&lt;page&gt;是的……我很乐意杀戮，但只是为了喂养我的壳和即将到来的后代。&lt;page&gt;你的肉……可以提供很多营养……但太难以撬开……你的长而虚假的爪子会迅速反击。&lt;hpage&gt;很好，你能感受到我的技能，就像我感受到你的技能一样。那么我们达成休战，我们都将在这次会面后活下去。</entry>
+    <entry name="SEAMSTRESS_ACT_3_MEET">流浪者！你上次离开时，事情已经变得很糟。现在更糟了！整个世界在震动和哀嚎，黑色的丝线贯穿其中！&lt;page&gt;这不会是你的所作所为吧？&lt;hpage&gt;……我对此负有部分责任，但请知道这不是我想要的结果，我将努力平息它。&lt;page&gt;我就知道！当然是你。在这里我希望你能带来一些变化。结果你带来了一个结局！&lt;page&gt;那么我说，赶紧去修复吧。我们现在都在为你的冲突规模而受苦……也许这次你能朝着更平静的结局行动，好吗？</entry>
+    <entry name="H_RUNT_QUEST_ACCEPT_LACK_TOOLS">&lt;hpage&gt;孩子，随着时间的推移，我可能会提供肉，但首先我必须获得适合任务的工具。我的现有武器无法完全实现你的愿望。&lt;page&gt;嘶……时间，是吗？……那么我们也会成长吗？……锋利的爪子……坚硬的壳……像消逝的兄弟姐妹一样……</entry>
+    <entry name="H_RUNT_QUEST_COMPLETE">是的……现在。我们也成长……盛宴……像消逝的后代……全都……远去……&lt;hpage&gt;祝你好运，小家伙。如果这片土地可以被拯救，我希望你能在其中找到自己的位置。</entry>
+    <entry name="HUNTRESS_QUEST_ACCEPT_LACK_TOOLS">&lt;hpage&gt;我不会献出自己的器官，高个子，但我可以带来被杀死的其他生物的肉。&lt;page&gt;好蜘蛛！串起来。撕碎。烤熟！把它们都带来。需要很多，足以满足我即将孵化的后代。&lt;hpage&gt;你的要求很高。首先，我必须获得适合这项任务的工具。我目前的武器库无法完全实现你的愿望。&lt;page&gt;我的后代孵化时间不长了，蜘蛛。找到你的工具。迅速履行你的职责，你将看到屠杀的奖励。</entry>
+    <entry name="ANT_MERCHANT_CURVE_CLAWS_DESC">Auakh khe. Rnka. Uakht rk.</entry>
+    <entry name="PILGRIM_REST_SHOP_RUCKUS">那只野兽！是什么邪恶的惩罚被派来考验我们！为什么我们这些没有作恶的朝圣者要如此受折磨？&lt;page&gt;告诉我，哪里写着？这条法律说我们必须经历每一个困难才能获得最微小的幸福希望？&lt;hpage&gt;像这样的荒野是由本能而非法律统治的。你必须依靠自己的力量和技能才能生存。&lt;page&gt;我两者都没有！如果你说的是真的，我不如现在就爬到外面让自己被吞噬。省得担心！&lt;hpage&gt;随你便，但我想你可能低估了自己。能爬到这么高并在这里生存这么久，是大多数朝圣者无法完成的任务。&lt;page&gt;哼。我不比他们任何一个好。只是运气让我走到这一步，我将继续依赖运气。</entry>
+    <entry name="SEAMSTRESS_BROLLY_QUEST_DECLINE">随你便，流浪者。没有我的才能，攀登这些领域将是一项艰难的任务。</entry>
+    <entry name="PILGRIM_REST_SHOP_TALK_DELIVERY">&lt;hpage&gt;朝圣者先生，我带来了来自贝尔哈特的补给，以帮助经过这个驿站的旅行者。&lt;page&gt;这样的服务……看来我们的祈祷并没有完全被忽视。许多小愿望将通过这些补给得到满足。</entry>
+    <entry name="HUNTRESS_QUEST_REOFFER">你愿意为我的后代献上器官吗，蜘蛛？我的孩子们刚醒来时会充满渴望。</entry>
+    <entry name="H_RUNT_MEET_QUEST_ACTIVE">&lt;hpage&gt;我曾答应为你的母亲提供器官，孩子。虽然她已经去世，但如果能换取一些小奖励，我愿意提供给你。&lt;page&gt;肉……给我们？……是的，猎人！我们有礼物……长爪……&lt;page&gt;带来肉……给肉……我们想变得强壮……很多……像兄弟姐妹一样，锋利，坚硬……</entry>
+    <entry name="H_RUNT_REPEAT">即使是我们……现在我们也在成长……凶猛……坚硬……&lt;page&gt;我们也成为猎人了……</entry>
+    <entry name="SEAMSTRESS_EXTRA_LORE_2">我不愿破坏惊喜，但好奇心驱使我问。你知道他们为什么追你吗？那些城堡的虫子？&lt;hpage&gt;不确定，但我有强烈的怀疑……&lt;hpage&gt;他们追捕我是因为我的本性。因为我体内产生的丝。&lt;page&gt;啊哈！毫无疑问的真相！在法鲁姆，你的技能罕见无比，超乎想象的珍贵，能够将一个人的灵魂注入一根丝线中。灵魂与丝线密不可分。&lt;page&gt;这种技能几乎在法鲁姆消失了。那些老织工曾经拥有这种技能，但他们现在已经死去。&lt;hpage&gt;在这个王国中，还有另一个人拥有与我相似的本性，或者其中的一部分。我见过与我相似的丝线。它捕捉道路上的生物的外壳。&lt;hpage&gt;我见过它包裹它们，完全占有它们。那根丝线中有意志，似乎来自我们上方的某个地方。城堡……&lt;page&gt;嗯……你有敏锐的眼光。那个城堡……所有的道路都通向那里，所有的答案都在那里等待，还有漫长的攀登，亲爱的。&lt;page&gt;现在！是时候出发了！你的风格和你的丝线确实很棒，但待得太久只会给我带来麻烦！</entry>
+    <entry name="H_RUNT_QUEST_COMPLETE_DECLINE">她保留着？.. 我们要肉，猎人... 我们需要力量... 和其他人一样多... 和母亲一样多...</entry>
+    <entry name="PILGRIM_REST_SHOP_ITEM_DESC_LOCKET">记忆只会拖累我们，但有些朝圣者仍然不合时宜地执着于它们。这段记忆不是你的，但也许你能找到一些用途？</entry>
+    <entry name="ANT_MERCHANT_FRACTURED_MASK_DESC">Kha uokn. Krka tih.</entry>
+    <entry name="H_RUNT_QUEST_REOFFER">我们需要肉... 猎人... 找到... 带来... 这样我们的小家伙就能像兄弟姐妹一样成长...</entry>
+    <entry name="H_RUNT_QUEST_COMPLETE_PRE">肉... 闻起来... 你带来了吗?... 让我们像兄弟姐妹一样成长，坚强如壳？</entry>
+    <entry name="H_RUNT_QUEST_ACCEPT">&lt;hpage&gt;我的几个工具可以按照你的要求准备这些肉，孩子。随着时间的推移，我会实现你的愿望。&lt;page&gt;嘶... 我们也会成长吗?... 锋利的爪子... 坚硬的壳... 像消失的兄弟姐妹一样...</entry>
+    <entry name="SEAMSTRESS_EXTRA_LORE_1">亲爱的，等一下，在你匆匆离开之前！</entry>
+    <entry name="HUNTRESS_QUEST_COMPLETE">你做得很好，蜘蛛。在这些美味的肉上，我的孩子们会大快朵颐并成长。&lt;hpage&gt;比起让它们吃掉你的器官，还是吃掉其他人的好，不是吗？&lt;page&gt;嘶... 对于蜘蛛来说，能理解我的请求的真相并不令人惊讶。&lt;hpage&gt;像你这样的人，我见过很多次类似的情况。它们会饥饿地出生，拥有锋利的牙齿和爪子。&lt;hpage&gt;在它们的出生狂热中，你自己的肉会像其他虫子一样让它们高兴。这场盛宴是为了分散注意力，希望能保住你的壳。&lt;page&gt;这可耻吗？一个不愿为孩子的成长而牺牲自己的母亲？想要见证它们的第一次飞行，第一次狩猎，看到它们杀戮和成长，这有错吗？&lt;hpage&gt;你的选择是你自己的，高大的母亲。我不会评判你。我见过太多的牺牲。我对这种行为没有好感。</entry>
+    <entry name="ANT_QUEEN_HASMELODY_FLOWER_OWNED">苍白的野兽... 带来毁灭... 我们已经感知到了... 你在书写，严厉，我们的最终命运...&lt;page&gt;如果你在寻找力量... 我的力量已经消退... 凡人... 时间夺走了它...&lt;hpage&gt;伟大者，我不是来看你现在的样子，而是想知道你曾经的样子，在苍白君主之前，那时你的心跳动得明亮而勇敢。&lt;page&gt;Kcha! 那么看我吧... 野兽... 那些遥远的记忆... 我曾经拥有的力量... 狂野... 力量... 骄傲...</entry>
+    <entry name="ANT_QUEEN_HASMELODY_REPEAT">我的力量... 我的力量... 你能夺取它吗，苍白的野兽？你如此强大吗？...&lt;hpage&gt;让我们一起找出答案，伟大者...</entry>
+    <entry name="H_RUNT_QUEST_REPEAT">带来肉... 猎人... 很多...&lt;page&gt;我们也要强大... 庞大... 成为一窝中的一员...</entry>
+    <entry name="SEAMSTRESS_BROLLY_AFTER_GET">&lt;hpage&gt;这是一件精美的作品，裁缝师。你的改动将对我大有帮助。&lt;page&gt;不客气，亲爱的。我很少有机会练习如此复杂的缝纫，而像你这样的战士会真正欣赏我的添加。&lt;page&gt;现在漂走吧，迷途者，尽量不要死。我不想让我的辛苦白费。</entry>
+    <entry name="HUNTRESS_TALK_CITADEL">你见过吗... 小蜘蛛.... 那残酷的城堡，沉重地压在这片土地上？&lt;page&gt;我的饥饿可能看起来很大，但那个地方... 那是无尽的吞噬...</entry>
+    <entry name="PILGRIM_REST_SHOP_TALK_REPEAT">我们朝圣者彼此照顾，无论生死。分享是奉献的象征，尤其是对于那些给予的人。</entry>
+    <entry name="HUNTRESS_QUEST_OFFER">你留下来，蜘蛛？我的后代需要很多肉... 其他人的器官，还是你愿意提供你自己的？&lt;page&gt;将一个壳的温暖内脏作为我后代的出生盛宴的甜美盛宴？</entry>
+    <entry name="HUNTRESS_QUEST_COMPLETE_PRE">你拿到了，蛛蛛蛛蛛！气味在你身上，那些器官，丰富的盛宴已准备好。</entry>
+    <entry name="PILGRIM_REST_SHOP_MEET">来休息你疲惫的身体吗？攀登是痛苦的，即使是虔诚的人也必须注意他们的极限。&lt;hpage&gt;我很惊讶能找到没有紧握武器的人能爬得这么高。&lt;page&gt;确实。我们能到达这里是幸运的，比许多人都幸运。或者幸运与不幸之间的区别仅仅是信仰？&lt;page&gt;现在，趁我们休息的时候，我们来做交易吧？如果你有念珠，我会很乐意接受。</entry>
+    <entry name="H_RUNT_QUEST_OFFER">猎人... 留下... 闪亮的爪子... 仍然... 需要帮助... 寻找吗？&lt;page&gt;我们需要很多肉... 猎人... 我们想要很多... 烤的... 串的... 撕碎的...&lt;page&gt;我们的欲望变得强烈... 很多... 像兄弟姐妹一样，锋利，坚硬。</entry>
+    <entry name="SEAMSTRESS_MEET">哦，你真是个奇观！不，不要告诉我！你是如此的奇特。&lt;page&gt;你的姿态！你的形态！你被追捕了吗？追逐？城堡会把你看作一个很好的猎物。&lt;hpage&gt;正如你所说，女士。面纱虫把我带到了你的土地。我现在在寻找它们，寻找答案。&lt;page&gt;哈哈！也很勇猛！这些是艰难的时刻，但像你这样强大的流浪者肯定能带来一些改变。&lt;page&gt;那么！我对那个神圣的阶层没有好感，我确实担心这个王国的衰败状态。如果你想要解决一些问题，也许我可以提供一些帮助？</entry>
+    <entry name="H_RUNT_MEET">猎人... 闪亮的爪子... 不要杀... 我的壳很薄。味道不好...&lt;page&gt;我生来不像兄弟姐妹，它们大而坚硬... 它们都吃得饱饱的，飞走了。&lt;hpage&gt;我看得很清楚，孩子。高大的母亲的肉养活了新孵化的幼虫。&lt;hpage&gt;这是她的共同命运。也许太常见了...&lt;page&gt;消失了... 母亲，她的肉... 和生命... 为了强大的兄弟姐妹... 不是为了我们这么小的... 永远不是为了我们...</entry>
+    <entry name="ANT_QUEEN_HASMELODY">苍白的野兽... 带来毁灭... 我们已经感知到了... 你写下的，严酷的，最终的命运...&lt;page&gt;如果力量... 你来寻找... 我的已经消退... 凡人... 时间已逝...&lt;hpage&gt;伟大的存在，我不是来看你现在的样子，而是想让你回忆起你曾经的样子，在苍白君主之前，当你的心脏曾经跳动得明亮而勇敢。&lt;hpage&gt;我会取走那颗跳动的心，虽然知道我的意图是值得的。&lt;hpage&gt;我只寻求它来拯救这些土地，将它们从由线和虚空带来的致命疾病中解放出来。&lt;page&gt;Kcha！如果你可以... 野兽... 如果你能... 我的曾经是力量... 狂野... 力量... 骄傲...</entry>
+    <entry name="H_RUNT_QUEST_DECLINE">&lt;hpage&gt;你的土地的命运已经变得太过严峻，孩子。我现在不能耽搁来帮助你成长。&lt;page&gt;嘶嘶... 所以猎人们活着... 杀戮... 只为自己... 和兄弟姐妹一样...</entry>
+    <entry name="PILGRIM_REST_SHOP_TALK2">这些田野炎热而严酷，对我们朝圣者来说是个悲惨的地方，而就在上面是阴郁的沼泽，一个曾经富饶的地方因沉降的淤泥和阴暗的雨水而失去。&lt;page&gt;四面八方的土地都在惩罚我们，但这就是我们的考验。高于一切，城堡闪耀着光芒，我们的目的地和我们的奖励...&lt;page&gt;我会到达那里，你会看到的。我已经轻松地赢得了在这样的天堂中的位置。</entry>
+    <entry name="PILGRIM_REST_SHOP_TALK1">&lt;hpage&gt;这个地方是你的永久住所吗，先生，还是你只是扎营？&lt;page&gt;我们朝圣者没有家，只有道路。我们攀登，受苦，因此被审判。&lt;page&gt;我只会在这里停留片刻，为了交易。一旦我收集到足够的念珠，我就会足够神圣，可以无所畏惧地攀登。</entry>
+    <entry name="SEAMSTRESS_MET_PINSTRESS">&lt;hpage&gt;在Pharloom的远端，我偶然遇到了一只和你极为相似的虫子。&lt;hpage&gt;从她的家、她的衣着以及她的技艺来看，我猜测你们有某种关系？&lt;page&gt;是的。你见到了我的妹妹，至少是按顺序来说。很高兴听到她还活着。&lt;page&gt;她是最后一个坚持针的旧方式的人……我可不再分享那些暴力的价值观了。&lt;page&gt;我警告你，流浪者，我的妹妹可能看起来欢快迷人，但在那之下埋藏着一个杀手的灵魂。</entry>
+    <entry name="HUNTRESS_QUEST_COMPLETE_DECLINE">你会拒绝我的后代获得力量吗，蜘蛛？你真是个残酷的生物。你的小壳子肯定不需要那么多吧？</entry>
+    <entry name="PILGRIM_REST_SHOP_ITEM_DESC_COINSET_S">我会以适当的费用将你的念珠串紧。这是让它们保持在身边最安全的方法。</entry>
+    <entry name="RESTING_PILGRIM_MEET">唔哦哦... 姐妹，我疼痛的壳快要破裂了。我的声音在减弱... 我几乎无法唱出一个字。&lt;hpage&gt;我担心前方的道路对你来说不会更轻松，女士。如果你不能放弃你的朝圣之旅，至少在继续之前要好好休息。&lt;page&gt;啊... 但杂质在我们每一步都在潜行，姐妹。如果我们休息太久，它们就会抓住我们。所以... 所以这是被歌唱的...</entry>
+</entries>

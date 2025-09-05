@@ -1,0 +1,48 @@
+<entries>
+    <entry name="TRADERS_QUEST_OFFER">&lt;hpage&gt;外面的蟑螂，为什么要把它们关在围栏里？它们似乎是危险的生物，不容易驯服或圈养。&lt;page=S&gt;我们泥虫也得吃东西，不是吗？那些泥蟑螂繁殖得很快。壳硬肉韧，如果你能打开它们的话，但选择不多，所以我们也不挑剔。&lt;page=S&gt;一旦习惯了，也不算太难吃。内脏是最好的部分，但那是上等的切割，我们已经很久没吃过了。&lt;page=L&gt;哈哈，生活确实艰难！本杰就在我们面前消瘦了，可怜的家伙！&lt;page=L&gt;触动了你的情感，是吧，小姑娘？你何不把那火钳派上用场？去偷猎一些蟑螂，给我们弄些美味的内脏。会有公平的交易等着你。</entry>
+    <entry name="GRUBFARMER_DELIVERY">&lt;hpage&gt;先生，我带来了女王的蛋，应贝尔哈特的信使要求。这是一段危险的旅程，但里面的生物活着到达了这里。&lt;page&gt;嘶嘶嘶！多么崇高！想不到是我亲爱的小姐来送这珍贵的包裹！我曾担心那些无能的信使...&lt;hpage&gt;知道你和他们有联系让我很惊讶。我不禁想知道你回到黑暗中之后还去哪里，和谁交谈...&lt;page&gt;嘶嘶。我低语传得很远，小姐。你无需担心我的来去。我所做的一切...都是为了你。&lt;page&gt;现在，请...把她给我...小女王！</entry>
+    <entry name="TRADERS_TALK_GENERIC_2">&lt;hpage&gt;外面的野兽和它们的主人都被这片土地的丝绸灾祸所困。你们这些幸运的虫子没有屈服。&lt;page=L&gt;鬼魅？哦，我们已经解决了这个问题。本杰和我是一对哲学家，当我们专心思考时。&lt;page=L&gt;是信仰让你陷入困境。都是因为太虔诚了！&lt;page=S&gt;是啊！或者可能是不够虔诚！&lt;page=L&gt;或者最安全的办法就是根本不去想它。哈哈！</entry>
+    <entry name="GRUBFARMER_GROWING_ACT3">当你在黑暗侵袭的世界中潜行时，我会培育食物。为了我小姐将来的承诺...我会一直辛勤劳作...</entry>
+    <entry name="TRADERS_TALK_GENERIC_1">&lt;page=S&gt;据说在堡垒让我们去捕捉它们掉落的丝线之前，沼泽曾经种植过丰富的新鲜食物。&lt;page=S&gt;听起来很美好，是吧，小姑娘？总是吃东西，从不为肚子咕咕叫而烦恼？&lt;page=L&gt;哈哈！你就像个幼虫，本杰！如此沉溺于幻想！&lt;page=L&gt;现在养殖蟑螂是让我们不至于饿死的原因。危险的工作，不是最好的饮食，但我们不抱怨。&lt;page=L&gt;尤其是越来越多的看护者屈服于奇怪的疾病。只意味着更多的肉给我们。哈哈！</entry>
+    <entry name="TRADERS_TALK_REPEAT">&lt;page=L&gt;我们这里一切都好，小姑娘。满足，像是。或许是时候你该离开了，是吧？&lt;page=S&gt;是啊，走你的路吧！而且，嗯，谢谢你的帮助。</entry>
+    <entry name="TRADERS_PINS_PROMPT">购买钢刺？</entry>
+    <entry name="GRUBFARMER_POPPED">嘶嘶。你的饥饿背叛了你，小姐。食物还没有成熟，但别让它激怒你。我会再为你种一个...因为我是你的奴隶。</entry>
+    <entry name="GRUBFARMER_MEET_3_ACT3">嘶嘶嘶！你来是为了占有我，我是属于你的。我是你谦卑的嘶嘶奴隶！&lt;hpage&gt;我对统治你没有兴趣，先生。如果我砍下那些黑色团块帮助了你，那也只是偶然。再见。&lt;page&gt;再见...? 不... 强者占有弱者，弱者必须嘶嘶服务！我是属于你的，我的女主人，你必须保护我！&lt;page&gt;看看我在这里建造的！为迎接我的女主人准备的。我的强大女主人！&lt;page&gt;当你外出狩猎时，我会为你种植...嘶嘶一些好东西。但这工作需要时间。快回来找我，你就可以得到我种植的东西...</entry>
+    <entry name="TRADERS_TALK_REFUSE_GIVE">&lt;page=S&gt;什...为什么拖延？你是要把那些内脏留给自己吗？克鲁尔，她要违背她的承诺了！&lt;page=L&gt;哈。承诺很容易被打破。但还有很多其他东西也是如此。你不如重新考虑一下你的贪婪，小姐？</entry>
+    <entry name="TRADERS_PINS_DECLINE">&lt;page=S&gt;喂！你没有珠子？还是你不想分开它们？&lt;page=L&gt;现在可不是当守财奴的时候，小姐。你会一直病着，直到你从我们这里买下这些脊刺。</entry>
+    <entry name="GRUBFARMER_MEET_3">嘶嘶嘶！你来是为了占有我，我是属于你的。我是你谦卑的嘶嘶奴隶！&lt;hpage&gt;我对统治你没有兴趣，先生。如果我杀死这些生物帮助了你，那也只是偶然。再见。&lt;page&gt;再见...? 不... 强者占有弱者，弱者必须嘶嘶服务！我是属于你的，我的女主人，你必须保护我！&lt;page&gt;看看我在这里建造的！为迎接我的女主人准备的。我的强大女主人！&lt;page&gt;当你外出狩猎时，我会为你种植...嘶嘶一些好东西。但这工作需要时间。快回来找我，你就可以得到我种植的东西...</entry>
+    <entry name="PRINCE_CELL_INSPECT">一个带简单锁的笼子。</entry>
+    <entry name="GRUBFARMER_MEET_1">嘶嘶嘶！我看到你了。我嘶嘶看到你做了什么！</entry>
+    <entry name="GRUBFARM_MIMIC_REMEET_PRE">&lt;hpage&gt;我想再说一次。现身吧。</entry>
+    <entry name="TRADERS_PINS_OFFER">&lt;hpage&gt;好虫子们，我是应医生亚纳比的要求而来的。她需要用钢铁锻造的脊刺，用于一项重要的手术。&lt;page=L&gt;啊！看看她，班金。她病得厉害！紧紧缠绕着一些奇怪的东西。我猜那手术就是为了她自己！&lt;page=S&gt;她确实是个可怜的景象，克鲁尔，但无论她是否生病，我们的废料都是来之不易的。如果她需要，我们就得收钱！&lt;page=L&gt;啊！小家伙说得对，小姐。你可能病了，但我们不能提供慈善。&lt;page=L&gt;我们储备了你需要的脊刺。你只需要准备好分开一些珠子！</entry>
+    <entry name="GRUBFARMER_MEET_2">你很强大，女主人！嘶嘶小，但如此致命。还有你的嘶嘶气味！成熟得很好！</entry>
+    <entry name="PRINCE_CELL_REPEAT">放下吧，虫子。我接受我的位置。&lt;hpage&gt;很好，囚犯。</entry>
+    <entry name="GRUBFARMER_NEEDOLIN">嘶嘶嘶！如此嘶嘶声音，从空气中拨出并捕捉在你的丝中！真是奇迹，我的女主人...&lt;hpage&gt;这是一项任何人都可以学习的技能。如果你愿意，你也可以掌握这种声音。&lt;page&gt;不...奴隶必须为他的女主人种植食物。但这声音...如此嘶嘶令人舒缓...</entry>
+    <entry name="GRUBFARMER_DELIVERY_POST_SETUP">完成了。我们的巢穴更大了，小女王开始了她的劳作。&lt;page&gt;我现在可以为你培育更多的食物！你对我满意吗，我的女主人？&lt;hpage&gt;你工作勤奋，从未对我举爪。如果一直如此，我就没有理由不满。&lt;page&gt;嘶！那么我的工作将继续！因为我永远是你忠诚的奴仆！</entry>
+    <entry name="GRUBFARMER_OPENED1">嘶！女主人，我培育的食物值得吗？你必须消耗……消耗并变得更强。&lt;page&gt;这就是我为女主人服务的方式。当你狩猎时，我将准备食物。永远为我强大的女主人准备……&lt;hpage&gt;如果这让你高兴，就继续这项工作吧，但不要称我为你的女主人，因为我不是。&lt;page&gt;嘶……但你是……女主人。你很强大，而我很弱……一个奴仆。永远是你的奴仆……</entry>
+    <entry name="TRADERS_QUEST_COMPLETE">&lt;page=S&gt;那味道！太强烈了！我从未见过这么多蟑螂内脏！&lt;page=L&gt;本杰，我的老伙计，振作点。这些内脏还需要切割、清洗和炖煮。你还有很多工作要做。&lt;page=S&gt;对我来说没问题，克鲁尔，如果这意味着能有这样的盛宴！我们很快就能像城堡里的人那样吃饭了！&lt;page=L&gt;那你呢，小姑娘？你会加入我们享用这顿美餐吗？&lt;hpage&gt;恐怕不行，先生们。我必须继续前进，我担心这样的美味对我来说是浪费。&lt;page=L&gt;我就希望如此。两个人可以唱歌，但三个人就太多了，哈哈！&lt;page=L&gt;不过，也许这个工具足以让你记住我们？这是我自己制作的一把尖锐武器，当我自己还在对付泥蟑螂时用的。我打赌你会好好利用它。</entry>
+    <entry name="GRUBFARM_MIMIC_GIVE_POST">拿去。啊，我的奖励。给他们。</entry>
+    <entry name="GRUBFARMER_DELIVERY_POST_DELIVERY">有了这个……由女主人如此细心地送达……我们的巢穴可以扩展了！</entry>
+    <entry name="PRINCE_CELL_TALK_ACT3">让我一个人待着。这个王国的崩溃已经到来。我最好待在这里接受它。&lt;page&gt;在牢笼中死去……对于这个躯壳来说是个合适的结局，对于这些被诅咒的土地来说是个应得的命运。&lt;hpage&gt;如你所愿，囚犯。</entry>
+    <entry name="GRUBFARM_MIMIC_MEET">我能感受到你。隐藏着。</entry>
+    <entry name="TRADERS_PINS_REPEAT">&lt;page=L&gt;又一次公平的交易，哈哈。这些刺很锋利，几乎没有开始生锈。最好回到你的医生那里整理一下自己，嗯？</entry>
+    <entry name="TRADERS_QUEST_ACTIVE_REPEAT">&lt;page=L&gt;我们还在等你答应给我们的蟑螂内脏，小姑娘。耐心地，但不要太耐心，你懂我意思吧？&lt;page=S&gt;你可以在这些路上找到泥蟑螂。砍下一只，伸进它的壳里，取出美味的内脏！嗯嗯嗯！</entry>
+    <entry name="GRUBFARM_MIMIC_GIVE_DENY">给他们。拿错了。嘶……有人，救救我。</entry>
+    <entry name="GRUBFARM_MIMIC_MEET_PRE">&lt;hpage&gt;我能感受到你在那里，隐藏在黑暗中。现身吧。</entry>
+    <entry name="TRADERS_QUEST_REFUSE">&lt;page=L&gt;你拒绝我们吗，小姑娘？没关系。那么我们就慢慢饿死，哈哈！</entry>
+    <entry name="TRADERS_QUEST_CANCOMPLETE">&lt;page=L&gt;哦，有人带着美味的香气来了！是来兑现承诺的吗，小姑娘？</entry>
+    <entry name="GRUBFARM_MIMIC_GRUB">食物……给他们。拿去。</entry>
+    <entry name="TRADERS_PINS_REOFFER">&lt;page=L&gt;认真考虑那些刺，小姑娘？你的健康肯定比几颗珠子更重要！</entry>
+    <entry name="GRUBFARM_MIMIC_GIVE">是的，给我吧！</entry>
+    <entry name="TRADERS_QUEST_REOFFER">&lt;page=L&gt;小姑娘，要不你把那根火钳派上用场？去猎些蟑螂，给我们弄点美味的内脏？我们会给你个公平的交易！</entry>
+    <entry name="GRUBFARMER_RETURN">女主人，您召唤您的奴隶？我服从...因为您更强大。我的采集可以等。</entry>
+    <entry name="TRADERS_QUEST_ACCEPT">&lt;page=L&gt;哈。我猜你不知道自己刚刚给自己找了多少麻烦，小姑娘。&lt;page=L&gt;好吧，最好你赶紧去做。这些老路上到处都是泥蟑螂。只要找到几个，把它们的内脏掏出来。简单得像犯罪一样！</entry>
+    <entry name="GRUBFARM_MIMIC_NOGRUB">不对。什么都没有。走。</entry>
+    <entry name="PRINCE_CELL_TALK">让我一个人待着，旅行者。我宁愿接受这个王国的残酷，也不愿无助地对抗它。&lt;page&gt;在牢房中被遗忘地浪费。与其说是命运，不如说是束缚法鲁姆众多脆弱心灵的幽灵。&lt;hpage&gt;如你所愿，囚徒。</entry>
+    <entry name="GRUBFARMER_TENDING">照料这些小食是个精细的任务，需要很多耐心。让我在您的精美保护下为您辛劳，女主人...</entry>
+    <entry name="GRUBFARM_MIMIC_REMEET">再次展示。自己说。</entry>
+    <entry name="GRUBFARMER_GROWING">奴隶必须喂养他的女主人。我会种植小食。当您狩猎时，我在工作...永远...</entry>
+    <entry name="TRADERS_PINS_ACCEPT">&lt;page=S&gt;很高兴和您做生意，女士。我们卖的都是最好的废料。保证！&lt;page=S&gt;为了您的壳，我们希望所有的刺都能完成任务！</entry>
+    <entry name="GRUBFARMER_MEET_ACT_3">嘶！我的女主人回来了！在她的保护下，我不怕那些滑溜的黑线！&lt;page&gt;世界在它们可怕的掌握中颤抖！在这样的时刻，只有强者才能生存...以及那些忠诚地服务于他们的人...&lt;hpage&gt;我不能留在这里保护您，先生，但请知道我的目标是将这片土地从黑线中解放出来。同时，您应该关心自己的安全。&lt;page&gt;嘶。我听到的不仅仅是您的话语，女主人。我听到了您内心真实的愿望。为了实现它们，我将继续为您辛劳...永远。&lt;page&gt;</entry>
+    <entry name="TRADERS_MEET">&lt;page=L&gt;喂，你为什么走进来，踩着泥巴？旁边还带着那根看起来很凶的火钳？嗯？&lt;page=S&gt;是啊，你为什么进来？我们没做错什么。我们可不像那些蟑螂饲养员一样扭曲！&lt;page=L&gt;她是来杀我们的，本杰明！这对我们来说是个该死的结局，老朋友！哈哈！&lt;hpage&gt;我无意伤害你们，好虫子。我只砍掉那些挡我路的人。&lt;page&gt;&lt;page=L&gt;是吗？好吧，外面的那些饲养员可不愿意让陌生人通过，所以你得好好用你的火钳，小姑娘。</entry>
+</entries>

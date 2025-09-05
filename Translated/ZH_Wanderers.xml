@@ -1,0 +1,472 @@
+<entries>
+    <entry name="SNAILS_ACT3_MEET_PT2">
+            &lt;page=S&gt;你似乎不太高兴，老家伙。我们只是按照你的要求去做，不是吗？陷阱已经启动，生物被吞噬。&lt;hpage&gt;你把它绑在了那个虚空中！&lt;page=S&gt;别装傻。你应该很清楚我们家族的执着。你肯定有预感吧？&lt;page=B&gt;否则我们怎么可能希望困住你那苍白的同类？或者看到她被如此贪婪地吞噬？&lt;hpage&gt;那么你就严重误判了。白骑士，她和母亲一起陨落……&lt;page=M&gt;哦呵……地震，是吗？我们甚至在这里也感受到了它们的力量。所以母亲抵抗黑暗……是为了拯救孩子？&lt;hpage&gt;这是我的猜测。我必须下降到下面的虚空中，亲自看清这个真相。&lt;page=M&gt;哦哦哦。多么……不幸。整个Pharloom都会在她的挣扎中崩溃。&lt;hpage&gt;也许如此，但我不会袖手旁观，看着它崩溃。
+    </entry>
+    <entry name="GRINDLE_ITEM_TOOL_METAL">
+            这块金属又重又亮，肯定值点什么！
+    </entry>
+    <entry name="GRINDLE_SHOP_REPEAT_ACT3">
+            绝望的时刻造就绝望的顾客，呵呵！那么让我们开始交易吧，嗯？
+    </entry>
+    <entry name="SPRINTMASTER_HERO_WIN_PRE_2">
+            又一次……呼……呼。真是不可思议！&lt;page&gt;是赛道的问题吗？是我失去了专注？还是你就是我等待已久的虫子？她拥有如此技艺，我的愿望终于可以实现？&lt;page&gt;你的速度值得另一个奖励，灵巧的虫子。这是你应得的！
+    </entry>
+    <entry name="HUNTER_FAN_HINT_ZANGO">
+            你听说了吗，成年小姐？在苔藓之外，充满虫子的崩塌洞穴中，发生了许多变化，与外面可怕的无尽黑暗不同。&lt;page&gt;是什么带来了如此明亮而大胆的变化？是野兽？还是未见的虫子？发现它们，隐藏在某个深处角落，该是多么奇妙！&lt;page&gt;你必须去寻找，成年小姐！你和那把锋利的刀刃。想想那些等待被添加到你日志中的奇异而美味的壳？
+    </entry>
+    <entry name="SHERMA_BELLHART_MEET">
+            现在，这不是一个奇妙的地方吗！金色的钟声，为疲惫的壳响起！哈哈哈！&lt;hpage&gt;这个定居点现在提供了安全，小朝圣者。也许你应该在这里安个家？&lt;hpage&gt;你已经走到这一步，做得很好，前面的道路只会更加危险。&lt;page&gt;哦，危险它们肯定是！但我会欣然踏上任何拥有如此壮丽奇观的道路，红色少女！
+    </entry>
+    <entry name="MAPPER_MEET_BONE_1C">
+            &lt;hpage&gt;你对我的技能有敏锐的眼光，虫子，但我的童年早已过去。这里发生了什么？我看到四周都是战斗的迹象。
+    </entry>
+    <entry name="HORNET_SILENCE">
+            &lt;hpage&gt;...
+    </entry>
+    <entry name="MAPPER_WHITE_FLOWER_ACT3">
+            &lt;hpage&gt;时机已近，Shakra。代价是沉重的，挑战是艰巨的，但我已经获得了一种可以终结这场灾难的力量。&lt;page&gt;Gendaa……这很好，持针的黄蜂，至关重要。我的力量几乎达到了极限，而黑暗的壳仍在不停地攻击。&lt;page&gt;采取你的最后行动，让我们都看到这一切的终结。
+    </entry>
+    <entry name="SETH_FESTIVAL_REPEAT_POST_MEMENTO">
+            你在游戏中的成就令人鼓舞！迟早，我可能不得不挑战那些令人印象深刻的分数……
+    </entry>
+    <entry name="GARMOND_REPEAT">
+            &lt;hpage&gt;祝你在任务中好运，Garmond。如果你希望为已逝的同伴讨回公道，我怀疑你前面还有一些挑战。&lt;page&gt;是的！Zaza和我会战斗到洞穴的尽头，如果有必要的话，为了我们心中的虫子，以及我们作为骑士的荣誉！
+    </entry>
+    <entry name="GARMOND_AID_MEET_FORUM">
+            啊，你也能感觉到吗？城堡的奴仆们聚集得很近，数量压倒性！&lt;page&gt;不过，三个人在一起，我们会更具压倒性！勇敢的姐妹，你愿意让我们与你并肩作战吗？
+    </entry>
+    <entry name="GRINDLE_CITADEL_MEET">哦，哦！看看那些讨厌的恶霸虫追赶可怜的老格林德尔时会发生什么？我们认为这是应得的结局。&lt;page&gt;我们听说这个老城堡既安静又充满了宝物。那么发生了什么，嗯？为什么到处都是恶霸和多管闲事的人？&lt;hpage&gt;这个地方的幽灵正在苏醒，小偷。城堡的阶层现在在大厅中游荡。如果你想活命，最好尽快离开。&lt;page&gt;什么什么？你在开玩笑吗？我们会待在这里直到偷完为止！如果你这么害怕，应该是你离开！</entry>
+    <entry name="HUNTER_FAN_HINT_VOLTNEST">在所有地壳之上的高处，努听说有一个洞，里面充满了扭动的东西，闪烁着电光。&lt;page&gt;但好可惜！努自己看不到它。大地震动，颤抖。野蛮的线条延伸。危险太多了。&lt;page&gt;必须是你，小姐，长大了，年长了，僵硬了，少了珍贵的外壳。寻找洞穴，探索其中的事物。否则，日记如何才能完成？</entry>
+    <entry name="HUNTER_FAN_ZAPNEST_MEET">啊，小姐，努希望你会回到这里。因为聪明的努能很好地追踪你去过的地方，她看到你的切痕，嗅出你芬芳的踪迹！&lt;page&gt;看看这条踪迹把甜美的努带到了哪里！一个厚实的蠕虫住在这个巢穴里，在黑暗中隆隆作响。&lt;page&gt;它的酸性汁液仍然留在这些岩石内部，耐心的努会把它们全部收集起来！&lt;hpage&gt;在这些结壳的高地上有很多东西可以学习努，但也有很多危险。如果你必须满足你的好奇心，请保持警觉。</entry>
+    <entry name="SPRINTMASTER_HERO_LOSE">不要让失败压垮你，灵活的虫子！如果还有力量，就再次迎接挑战。让我们一起迅速翱翔！</entry>
+    <entry name="COURIER_SHORT_THANK_PT1">哦！那些可怕的野兽都消失了！非常感谢你，强大的战士！&lt;hpage&gt;这只是件小事，小虫子。我猜你是信使提普？&lt;hpage&gt;贝尔哈特商人弗雷似乎很关心你的安全……以及你携带的货物。&lt;page&gt;她派你来的？！哼！她需要学会一点耐心！我才刚离开！但还是……你来的真是太幸运了。</entry>
+    <entry name="MAPPER_ITEM_MAP_CORALCAVERNS_NAME">卡拉克沙地图</entry>
+    <entry name="COURIER_SHORT_THANK_PT2">好吧，我现在要走了。如果她没有得到她的货物，那只老虫子会亲自来找我！</entry>
+    <entry name="SPRINTMASTER_HERO_WIN_AFTER_WISH_REPEAT">现在我必须训练，并以你的榜样为目标，努力更进一步。你在这些轨道上的技能激励了我的精神，灵活的虫子。你将永远得到我的感谢。</entry>
+    <entry name="MAPPER_ITEM_MAP_BELLHART_DESC">一个建在法鲁姆核心中厚重钟声脉络中的小镇。人们不禁想知道是谁制造了这么多钟声，又是为了什么目的？</entry>
+    <entry name="MAPPER_SPAR_INTRO">持针的黄蜂！随着我师父的去世，我决心提高我的技能，以便在将来能够与她的巅峰相匹敌。&lt;page&gt;为了达到这个目标，我必须做很多工作。我发现这块宽阔的裸露石头是一个很好的训练场地。&lt;page&gt;你愿意现在和我切磋吗？举起那把剑，测试我的环！你可能是我最大的挑战。</entry>
+    <entry name="MAPPER_MAPPING">&lt;hpage&gt;你的地图和工具展现了高超的技艺，Shakra。我见过的能与你匹敌的人寥寥无几。&lt;page&gt;制图术！哼。Bakallo！在我们部落中，这是一项常见的工艺技能。在旅途中保持头脑清醒是最重要的。&lt;page&gt;洞穴的绘制，旅行的记忆，了解自己在王国中的位置，对于战士的头脑来说是一个引人入胜的任务。&lt;page&gt;遗憾的是，我伟大的导师从未学会这项技能。她迷路的天赋……我几乎应该感到佩服……</entry>
+    <entry name="GRINDLE_SLAB_REPEAT">在这个古老的监狱里藏着很多好东西……带着像Grindle这样幸运的小告密虫来这里真是个好地方！那些家伙真是帮了我们一个大忙！哦呵呵！</entry>
+    <entry name="HUNTER_FAN_JOURNAL_DECLINED_ACT3">哦，妈。大人小姐，你拒绝可怜的Nuu？真是太酸了！&lt;hpage&gt;我很抱歉，Nuu。虽然我认可你的愿望的价值，但我自己的任务太紧迫了。</entry>
+    <entry name="HUNTER_FAN_GREET">来这里休息，长大了的小姐？那就让Nuu看看我们的日志吧，因为她急切地想看到你的成果！</entry>
+    <entry name="SETH_CITADEL_MEET">这座伟大的建筑……需要多少虫子的生命才能建成。现在它的伤口很深，我能听到它最后的呻吟。&lt;page&gt;我想，所有成长的东西都必须消逝。不过，能见证它现在的状态也是一种我不愿浪费的特权。&lt;page&gt;你呢，朋友Hornet？你的旅程将带你去哪里？&lt;hpage&gt;它们已经带我深入，并将带我更深入。我有责任将这片土地从黑暗的命运中解放出来。&lt;hpage&gt;不过，这与你无关，先生。你应该继续自己的旅程，但要时刻准备好武器。</entry>
+    <entry name="SHERMA_CARETAKER_MEET_B">到我们的避风港？我们的家……这是大破坏开始后剩下的东西。&lt;page&gt;上面传来可怕的声音。一切都在震动和崩溃，黑色的线从地下涌出。许多可怜的朝圣者已经在破坏中迷失。&lt;page&gt;如果不是一些逃亡的朝圣者发现你倒下并把你带回我们这里，你可能也会迷失。&lt;hpage&gt;黑色的线……我可能理解它们的来源。&lt;hpage&gt;我必须与老看护者交谈。你知道他怎么样了吗？我看到他把他的衣服留给了你。&lt;page&gt;哦，是的。他让我负责照顾这里剩下的人，说他必须与下面的家人商议。&lt;hpage&gt;下面……那么他们已经溜走，躲在他们破败的教堂里。&lt;hpage&gt;我必须拜访他们。谢谢你，Sherma。保重，照顾好你的同胞朝圣者。</entry>
+    <entry name="SHAKRA_GRAND_FORUM">Bakkana！一场胜利的战斗！那些被困扰的虫子已经被击败，前进的道路属于你。让我们尽快在这可怕的城堡之外再见。</entry>
+    <entry name="MAPPER_ITEM_MAP_JUDGESTEPS_DESC">通向Pharloom城堡的巨大洞穴。道路正在慢慢被沙子和呼啸的风吞噬。</entry>
+    <entry name="G_PRINCE_SONG_REPEAT">&lt;hpage&gt;再见，高大的虫子，直到我们再次相遇。&lt;page&gt;或者直到死亡平静地将我们俩带走……</entry>
+    <entry name="SPRINTMASTER_EXTRA_WIN_PRE">一次又一次地证明你的掌握，灵活的虫子，但我仍然不厌倦挑战！&lt;page&gt;作为对如此令人印象深刻的耐力壮举的奖励，我只有这个小奖杯，这是我的速度老师送给我的纪念品，现在公平地传给你。</entry>
+    <entry name="SNAILS_ACT3_DEEP_MEMORY_REPEAT">&lt;page=S&gt;带给我们心脏，老人。让它们跳动，激烈而最终。亲眼看看这个虫子之地被遗忘的力量，然后我们在拯救中燃烧这些记忆。</entry>
+    <entry name="LACE_CITADEL_MEET2">啧……哈哈哈。太精彩了！所以这只蜘蛛对深不可测的存在有所了解，但它仍然希望与一位神明对抗……&lt;page&gt;你所声称的无尽力量藏在哪里，蜘蛛？我观察了你向我们挣扎的过程。你的旅程痛苦而破碎。要在神明面前站立，需要优雅。&lt;hpage&gt;那你最好继续看着，孩子。我发现那些自称为神的人很少能配得上这个称号。&lt;hpage&gt;而经验告诉我，即使是神也会陨落。</entry>
+    <entry name="MAPPER_GENERIC_WILDS">&lt;hpage&gt;Shakra，你在这片荒野中看起来很自在。&lt;page&gt;Poshanka！这些焦土提供了许多路径和战斗。是从高处跃下攻击红壳，还是正面迎战准备好戒指？这些都是值得为之而活的决定！&lt;page&gt;我很惊讶那些柔弱的朝圣者竟然能安全地攀登上这个焦灼而野蛮的地方。</entry>
+    <entry name="GREEN_PRINCE_VERDANIA_STAG_REPEAT">这里，证明了我们的威严……我们神圣权利的标志……</entry>
+    <entry name="SPRINTMASTER_OFFER_1">嘿嘿！一个敏捷的对手出现了。终于！终于！&lt;hpage&gt;如果你在寻找挑战者，先生，你应该选择一个不那么偏远的地方。很少有机会我或任何虫子会来到这个遥远的洞穴。&lt;page&gt;确实如此！不过一旦发现，还有比这更完美的地方吗？这巨大的骨骼之地，远离Pharloom的苦难。&lt;page&gt;在这里，我们可以自由地测试我们的速度和光滑的外壳。在这里我们可以竞速！&lt;page&gt;你一定渴望接受挑战，对吗？满足我的愿望！让我们一起探索我们的极限！</entry>
+    <entry name="GREEN_PRINCE_VERDANIA_UNFINISHED_MEET">我们的首都，建得如此宏伟……我们主权的座位……从我脑海中滑落……&lt;page&gt;为什么它会消退？为什么我无法回忆起那个神圣的地方？</entry>
+    <entry name="GARMOND_ENCLAVE_REPEAT">Zaza和我会在这里稍作停留……这些朝圣者需要照看，而我们致力于这一任务。</entry>
+    <entry name="LACE_MEET_4_BRIDGE">美味！我已经喜欢上你了！&lt;page&gt;但现在就把你砍倒多无聊啊，当你如此接近我们宏伟的城堡时……&lt;page&gt;爬得更高吧，小蜘蛛。我想多品味一下你的挣扎！</entry>
+    <entry name="HUNTER_FAN_ZAPNEST_SLAP3">但Nuu是明智的，她明白。小姐长大了有她的目的，她必须离开。&lt;page&gt;清理可以等到下次。Nuu是耐心的……总是耐心的。</entry>
+    <entry name="GRINDLE_SLAB_2">&lt;hpage&gt;你似乎对这个监狱和它的守卫有些熟悉。你知道逃脱的路径吗？&lt;page&gt;逃脱！像你这样的小囚虫永远无法逃脱任何东西！快走吧，别再打扰我们了！你没有什么可偷的，所以我们没有什么好谈的！</entry>
+    <entry name="GARMOND_DEFEATED_REPEAT">虽然我们的战斗尘埃尚未落定，Zaza和我必须很快离开。我们村庄的记忆不断召唤我们前行。再见，勇敢的姐妹！</entry>
+    <entry name="SPRINTMASTER_OFFER_4">&lt;page&gt;你又想挑战了吗，敏捷的虫子？你一次又一次地证明了自己。&lt;hpage&gt;你的路线仍然可以提供理解，先生。在其上，我更清晰地看到自己的极限，并学习如何进一步突破它们。&lt;page&gt;当然！当然！而且我可以在你美丽的身影后面学到很多。&lt;page&gt;我只需要片刻，赛道就会再次准备好。</entry>
+    <entry name="LACE_MEET_3">&lt;hpage&gt;你的威胁毫无价值，孩子。如果你是我的敌人，收起你的声音，举起你的剑。</entry>
+    <entry name="LACE_MEET_2">我可以拯救你，小蜘蛛。你在上面将面临的所有麻烦。所有的痛苦。如此简单。&lt;page&gt;我现在就在这里刺穿你，把那闪烁的生命从你体内拔出。</entry>
+    <entry name="LACE_MEET_1">多么可悲。一个小蜘蛛从它的笼子里掉了下来。如此迷茫，如此虚弱。可怜的小家伙。</entry>
+    <entry name="HUNTER_FAN_RESULT_1">哦，妈妈，开始得不错。许多生物已经被记录，但还有更多更多的生物需要了解！&lt;page&gt;长大的小姐，你应该快点休息，然后很快再次出发去狩猎，Nuu这样想！</entry>
+    <entry name="GARMOND_DEFEATED_GNAT">打得好，姐妹，打得好！虽然可怕而顽强，但这只野兽不是我们的对手。&lt;page&gt;要自豪！这片土地上的虫子将会把我们的胜利传唱给它们的后代，以及它们后代的后代，永远传唱下去！</entry>
+    <entry name="LACE_TOWER_DEFEAT_1">哈……哈哈哈哈哈！&lt;page&gt;恭喜你，蜘蛛。终于，我感受到了你的刺痛，你揭示了我那可悲空虚的外壳的真相。&lt;hpage&gt;你一直有那种气味，孩子。你不是虫子。你的生命完全是由丝线编织而成的。&lt;page&gt;生命？你太慷慨了！这种虚弱、消耗的存在。这不是生命，只是一个被塑造成孩子模样的空壳。&lt;hpage&gt;你的生命，苍白的存在。不要将你的独特创造与它的缺失混淆。我见过其他人犯同样的错误。&lt;page&gt;陈词滥调，蜘蛛？从你口中说出？别恶心了。&lt;page&gt;继续前进。爬上去，向上，远离。你已经赢得了与神圣的会面。&lt;page&gt;面对那位创造出如此残酷和粗鲁女儿的神圣母亲。</entry>
+    <entry name="GILLY_REPEAT">交谈是种乐趣，但我必须回到我的观察中。请尽量不要留下太多痕迹。</entry>
+    <entry name="SNAILS_ACT3_DESCEND_REPEAT">&lt;page=M&gt;聊够了，老家伙。你最好赶紧往下走。无论你计划做什么，时间都不站在你这边。</entry>
+    <entry name="MAPPER_MASTER_ITEM">为了分享这一刻，我将赠予你一份礼物，我曾以为我永远不会传递的礼物。&lt;page&gt;你将接受这些戒指，以及制造更多戒指的知识。&lt;page&gt;它们是由我的大师设计的一种巧妙方法制成的，将粉碎这个王国最坚硬的外壳。使用它们，她将被铭记！&lt;hpage&gt;谢谢你，Shakra。获得这样一件由其主人定义的工具，我非常感激。它们将在我的旅程中提供极大的帮助。</entry>
+    <entry name="HUNTER_FAN_SKULLKING_REPEAT">这些洞穴的温暖保持了许多气味的活力！这对Nuu来说很好，他总是小心翼翼地寻找知识！</entry>
+    <entry name="SHERMA_CITADEL_SPA_NOENCLAVE">&lt;hpage&gt;小朝圣者，这些浴池提供了一些来自外界危险的喘息之机，但即便如此，你也不应放松警惕。&lt;hpage&gt;你现在一定已经看到，这座城堡的虫子早已被幽灵侵袭。&lt;page&gt;啊……我的一些兄弟姐妹似乎……迷失了，是的。但迷失有时就是被找到，不是这样唱的吗？&lt;page&gt;是的……城堡会为他们提供。这确实是一个神圣的地方，拥有像这样美丽温暖的浴池这样的奇观！</entry>
+    <entry name="SPRINTMASTER_ACCEPT_SHORT">嗨！让我们强大的壳之竞赛再次开始吧！</entry>
+    <entry name="GRINDLE_SLAB_MEET">嘿！我们还以为是那些嗡嗡作响的恶霸在偷偷靠近我们，结果只是个肮脏的囚虫！&lt;page&gt;你为什么在这里？是偷东西被抓了吗？贪婪，贪婪！&lt;hpage&gt;我什么都没偷。我怀疑狱卒是堡垒的仆人。抓住我的笼子上有类似的符文，和最初把我带到这片土地的符文一样。&lt;hpage&gt;如果他们把我交给他们的主人，我会成为一个不错的礼物。&lt;page&gt;呸，你这囚虫没什么好东西。我们一看到你就认出你是个同类小偷！&lt;page&gt;现在，别在这里逗留。那些守卫会很快想把你重新关进笼子里！&lt;hpage&gt;他们不会有机会。我会夺回我的物品，迅速离开这个阴暗的地方。</entry>
+    <entry name="MAPPER_SPAR_DEFEAT">你恢复得很快。我的戒痕已经从你的外壳上消退了。如果你准备好了，让我们再来一场决斗。</entry>
+    <entry name="MRMUSH_LOC4">……是的，沟通是其中的核心。最大的夸耀和最细微的低语都有它们的意义……&lt;page&gt;……你的观点很好。即使是花朵也有它们的故事要讲。光可以投射到任何地方……&lt;hpage&gt;我无意打断你的冥想，传令官，但如果你愿意倾听，我渴望与你交谈……&lt;page&gt;……注意这一切，用线条记录下来，你会很高兴你这么做了。你可以把回家的旅程带在身边……</entry>
+    <entry name="HUNTER_FAN_COMPLETION_RESULT_2">哦，卷轴上满是美丽的兽类！难道作品快要完成了吗？成熟的小姐，你必须继续你的猎捕。没有休息的时间！</entry>
+    <entry name="GREEN_PRINCE_VERDANIA_ENTRY_MEET">我们创造的神话……凭借恩典……凭借刀锋……&lt;page&gt;所有人都向我们绿色的王子们低头……</entry>
+    <entry name="GREEN_PRINCE_VERDANIA_LAKE_REPEAT">那么多时刻，简单……快乐……自由……</entry>
+    <entry name="MAPPER_DUSTPENS_BROKENBENCH">你看到了吗？那堡垒的机器多么粗俗和脆弱！这个机器在它的存在中呻吟。&lt;hpage&gt;它的机制可能卡住了。如果齿轮解开，它的喧闹抱怨很快就会停止，并且可以成为一个有用的休息场所。&lt;page&gt;无论是否是休息场所，我只希望噪音停止！</entry>
+    <entry name="MAPPER_GENERIC_SHELLWOOD">这些根编织的道路显示了我师傅的踪迹。一个被三次压碎的虫子，凿刻的木头，锋利爪子经过的痕迹。只有我能读懂的小迹象。&lt;page&gt;虽然线索已冷，但知道她仍在这片土地上让我感到安慰。</entry>
+    <entry name="GILLY_INTRODUCE">&lt;hpage&gt;这些是危险的领域，年轻人，不适合随意漫游。是什么任务让你勇敢地面对它们？&lt;page&gt;一个危险的任务！但却是一个关键的任务！根据我父亲的最后愿望，我开始研究这些野生洞穴。&lt;page&gt;这些领域仍然展现着生命和成长，即使周围的土地正在化为尘土。&lt;page&gt;这里有一种热烈的和谐，逃避了上面的灰色荒地和旁边干燥的骨髓。随着时间和研究，我将揭示原因。</entry>
+    <entry name="MAPPER_ITEM_TOOL_COMPASS_DESC">使用骨罗盘追踪你在这些曲折土地中的位置。我们部落的每个成员都可以制作它们。我愿意以一个小价格把我的给你。</entry>
+    <entry name="HUNTER_FAN_COMPLETION_RESULT_1">哦哦，妈妈！即使年轻的努努也从未猜到法洛姆有这么多迷人的生物！软的，硬的，小的，大的！努努渴望看到剩下的！</entry>
+    <entry name="SHERMA_CORAL_NOBENCH">你看到我们面前的这个偶像了吗，红色少女？我以前见过类似的东西。它们很好地标记了我们的朝圣之旅。&lt;page&gt;如果我们对它歌唱，一个奇迹般的神殿将从地面升起，我们将有一个休息的地方！多么奇妙！&lt;hpage&gt;唤醒这个神殿的不是歌曲，而是用念珠支付。&lt;hpage&gt;没有念珠，神殿就会保持隐藏。我在法鲁姆的道路上遇到过类似的构造。这个王国不轻易给予休息。</entry>
+    <entry name="MAPPER_ITEM_MARKER_E_DESC">你可以用这些来标记地图上的重要地点或提醒。&lt;br&gt;&lt;br&gt;这些是我用旧钟壳制作的。制作起来很困难，所以成本反映了额外的努力。</entry>
+    <entry name="SHAKRA_AID_MEET_FORUM">波尚卡！我们在这扭曲的钢结构顶上相遇。我能感受到前方有凶猛的敌人。&lt;page&gt;看来你也接近了你的旅途终点。随着我自己的任务现在已解决，我的戒指呼唤战斗。&lt;page&gt;持针的黄蜂，我们一起战斗前进吧？</entry>
+    <entry name="SHERMA_HEALER_REPEAT">所有这些奇妙的治疗用品……当然，它们至少是圣城堡圣洁性质的一些证明吧？</entry>
+    <entry name="SHERMA_RESCUE_MEET1">嗨-嗨，红色少女！不要害怕，只是我，舍尔玛！&lt;page&gt;我找到了治疗用品，但回去的路塌了……我听到黑暗中的呻吟声……哦，看到你我真是太感激了！</entry>
+    <entry name="MAPPER_ITEM_MAP_CRAWL_NAME">虫道地图</entry>
+    <entry name="SHAKRA_AID_REPEAT">我们一起战斗前进吧？</entry>
+    <entry name="SHERMA_CORAL_REPEAT">伟大的圣城堡如此接近，我能听到我们兄弟姐妹朝圣者的声音在呼唤我们！</entry>
+    <entry name="GILLY_MEET_HUNTERCAMP">多么精彩的战斗，勇敢的战士！你是我见过的第一个能够匹敌红壳并取得胜利的人。&lt;hpage&gt;它们确实是致命的敌人，似乎是敏锐的猎手。你能隐藏自己不被它们发现，做得很好，年轻的虫子。&lt;page&gt;我确实做到了，不是吗？伪装和欺骗是我精心磨练的技能，都是为了我最重要的工作！</entry>
+    <entry name="GARMOND_MOORWING_INFORM">在你旅行这片阴暗土地时要小心。一只巨大的有翼兽一直在高处徘徊，毫无预警地俯冲下来，夺走了粗心旅行者的生命！&lt;hpage&gt;我相信我见过你说的生物。它可能已经把我标记为猎物，并跟随我到沼泽的低路。&lt;page&gt;什么什么！咕噜！兽已经被发现了！一旦扎扎完全休息好，我们就会开始追踪它！</entry>
+    <entry name="SHERMA_HEALER_MEET">欢迎回来，红色少女，再次感谢你来帮助我。&lt;page&gt;我不是治疗师，但有了我们在下面病房找到的用品，即使是我不熟练的爪子也能减轻我们兄弟姐妹的痛苦。&lt;page&gt;如此黑暗竟然能潜入这个最神圣的地方，尽管我们朝圣者遵守了升天的承诺……&lt;page&gt;我承认，我对这一切的意义感到困惑。但启蒙不会轻易或一下子到来……在此期间，我应该继续我的任务。</entry>
+    <entry name="SHERMA_ENCLAVE_MEET1">嗯……？哦，嗨！我希望我们能在这里相遇，红色少女。&lt;page&gt;终于升到圣城堡的高处，和我的众多兄弟姐妹在一起……这确实是一个祝福。是的，一个祝福。&lt;hpage&gt;你的声音在这种信念中透露出一些犹豫，小朝圣者。你现在已经看到了这个破碎地方的现实。你真的怎么看待它？</entry>
+    <entry name="COURIER_TALL_THANK_PT1">药丸安全获救！但是谁会如此珍惜他人的外壳？请报上名来，好虫子！&lt;hpage&gt;我是尖针，药丸。你的兄弟希望你回到贝尔哈特，他现在在那里等着。我相信他会急切地想见到你活着。&lt;page&gt;年轻的蒂普！他总是如此担心。我真是幸运，得到他的关心，还有你，尖针小姐！我真是个幸运的虫子！</entry>
+    <entry name="DICE_PILGRIM_DEPLETED_REPEAT">我祈祷我的骰子能为你最后的攀登带来好运，姐妹。我祈祷通过与它们分离，我自己的攀登将变得轻松。</entry>
+    <entry name="GILLY_HUNTERQUEEN_STATUE">看看这里，这座旧雕像。我一直在思考它可能隐藏的线索。&lt;page&gt;爪痕的工艺似乎超越了这些洞穴中的其他结构。我想知道她是谁，值得如此精致的纪念？&lt;hpage&gt;她的形象是舞者，工艺确实精美。这些蚂蚁曾经一定有过更多的东西，在被鬼魅缠住外壳和思想之前。</entry>
+    <entry name="HUNTER_FAN_JOURNAL_COMPLETE_2">啊啊啊啊... 禁忌的味道...</entry>
+    <entry name="SHERMA_CITADEL_SPA_REPEAT">圣水，温暖宜人，&lt;br&gt;是完美的游泳场所，&lt;br&gt;瞬间治愈你的烦恼，&lt;br&gt;所以跳进去吧... 哗啦哗啦哗啦！哈哈哈！</entry>
+    <entry name="GRINDLE_ITEM_ROSARY_MAGNET">我们这里有个非常非常幸运的小饰品！把那些小咔嗒咔嗒的东西直接拉到你的等待爪子里！</entry>
+    <entry name="GARMOND_MEET_CITADEL_FIRST">咕噜！一个勇敢的战士敢于挑战这个被诅咒的地方！知道你站在荣誉骑士加蒙德面前，还有勇敢的伙伴扎扎。&lt;page&gt;扎扎和我一起许愿攀登这座城堡，消灭其核心的恐怖！&lt;hpage&gt;那么祝你好运，虫子先生。很高兴遇到另一个有坚定意志和足够勇气来反击众多鬼魅躯壳的人。&lt;page&gt;是的！这些不自然的对手永无止境！这座城堡似乎是其扭曲的源头，荣誉要求我们必须继续战斗，直到我们撕裂其腐朽的核心！</entry>
+    <entry name="SNAILS_ACT3_SHAMAN_CREST">&lt;hpage&gt;我在隐藏的房间里找到了井。我已经将其底部剩余的力量据为己有。&lt;page=S&gt;你为自己绑定了一个新的本性，是吗？而且是从我们的祖先的外壳中，不少曾经称这些土地为家的。&lt;page=S&gt;你让这一切看起来如此简单。所有的学习，所有的力量... 都在丝的漩涡中吸收。&lt;page=M&gt;我们会称你为小偷，老者，并因夺取而残忍，但如果你不能阻止这一切，很快就会崩溃。&lt;page=M&gt;如果你的行为能带来优势，使这些洞穴安全，那么最好你提出你的主张。</entry>
+    <entry name="MAPPER_BELLHART_REPEAT_ACT3">最好保持你的访问简短，持针的尖针。如果不迅速采取行动，我们的世界的毁灭似乎是确定的。&lt;page&gt;如果你不能平息法鲁姆的痛苦，那么肯定没有其他虫子能够面对这个任务。&lt;hpage&gt;如你所言，沙克拉。我会尽我所能。</entry>
+    <entry name="HUNTER_FAN_HINT_GREYWARRIOR">在那些被风和沙扫过的土地边缘附近，努看到了它，一个虫子，正在观察，等待。&lt;page&gt;努太害怕爬近，担心它会醒来，它的大刀可能会在这个完美的外壳上留下印记。&lt;page&gt;为了日志的缘故，你应该寻找这个虫子，在边缘上，通过一个被地壳隐藏的高隧道。&lt;page&gt;很难找到那个，但努不担心！她知道你的成年智慧会让你很快到达那里！</entry>
+    <entry name="MAPPER_NOSTOCK_ACT3">对于我的地图库存，我们已经交换了我能提供的所有图表和工具。在这个新威胁存在期间，我不会制作更多。&lt;page&gt;我的制图可能是简单的类型，但我希望我分享的工艺能让你的旅行更轻松。</entry>
+    <entry name="GARMOND_AID_READY">带路吧，姐妹！扎扎和我会紧随其后！</entry>
+    <entry name="SHERMA_BONEGATE_OPENED">嘿！你看到了吗，红衣少女？伟大的大门听到了我的歌声，以其无尽而古老的仁慈，为我们打开了前进的道路！</entry>
+    <entry name="GARMOND_CITADEL_DEFEATED_REPEAT">&lt;hpage&gt;你们不该继续前进吗，先生们？&lt;page&gt;哦，是的！我们会立刻出发。很快。不过我担心扎扎还需要多休息一会儿……</entry>
+    <entry name="MAPPER_MEET_BONE_1A">波尚卡！边缘锋利，感知敏锐！</entry>
+    <entry name="SNAILS_ACT3_TALK2">&lt;page=M&gt;即便知道她的动机，君主能坚持这么久还是令人震惊。我们以为没有人能在那虚空中存活。&lt;hpage&gt;她一定是退缩到了她的保护形态中，那由线构成的茧。即便黑暗吞噬其外，她仍会重新纺织其丝。&lt;hpage&gt;这将是巨大的努力，会让她的灵魂变得脆弱，但还有其他选择吗？&lt;hpage&gt;这是一个垂死神明的绝望行为。一种不被挑战的反抗，将带来你们王国的毁灭。</entry>
+    <entry name="SNAILS_ACT3_TALK1">&lt;page=M&gt;地震……这次崩溃将吞噬法鲁姆的一切。&lt;hpage&gt;如果虚空不先将其占据的话。你肯定见过它们，那些在你土地上肆虐的黑色线条？黑暗在上升，附着在已陨落君主的丝上。&lt;hpage&gt;法鲁姆的道路以前就不安全。现在它们将变得无法通行。那些仍在你土地上活着的朝圣者最好蜷缩在一起祈祷。&lt;hpage&gt;如果还有其他结局，那就要靠我们去发现。</entry>
+    <entry name="SHERMA_BONEGATE_MEET_2">&lt;hpage&gt;你为什么唱歌，小家伙？这骨门似乎不是一个好的听众。</entry>
+    <entry name="SHERMA_RESCUE_END2">&lt;hpage&gt;你能安全地回到定居点吗，小家伙？如果需要，我可以护送你。&lt;page&gt;哦，不，我不会再给你添麻烦了，红衣少女。道路已清，我可以自己回去。&lt;page&gt;毕竟，又一次朝圣算什么呢？哈哈！&lt;page&gt;哦！我也有东西要给你。我在黑暗中破碎的遗物中发现了它，散发着微弱的光芒。&lt;page&gt;这是个奇怪的东西……看起来不太神圣……但如果你愿意接受，我将感到荣幸！</entry>
+    <entry name="SPRINTMASTER_HERO_WIN_POST">挑战！赛道！将会被改进。是的！是的！真正的考验还在后头。我们将再次一起快速飞驰！</entry>
+    <entry name="SETH_SHELLWOOD_REPEAT">我也学会了旅行并非没有危险……但我发现自己能相当熟练地使用武器。&lt;page&gt;我们的本能能如此精确地引导我们，真是奇妙。</entry>
+    <entry name="MAPPER_ITEM_MAP_BELLHART_NAME">贝尔哈特地图</entry>
+    <entry name="MAPPER_SPAR_VICTORY">Un-Daak……打得好。在真正的战斗中面对你武器的愤怒将是一次真正的体验。如果你有时间，我很乐意再次决斗。</entry>
+    <entry name="GARMOND_GRAND_FORUM">哈哈，姐妹，我的胡须还在颤抖！这就是你知道你经历了一场激烈战斗的方式！&lt;page&gt;你先走。扎扎和我会在这里守卫，抓住任何掉队的人。</entry>
+    <entry name="SHERMA_CARETAKER_MEET_A">嘿，红衣少女。看到你安全醒来真是祈祷得以实现。&lt;hpage&gt;小谢尔玛？这里发生了什么？</entry>
+    <entry name="MAPPER_CALLED">波尚卡！所以你找到了我的召唤铃，持针的孩子。我认出了你武器的异国金属在它上发出的声音。&lt;page&gt;在寻找我的主人时，我经常外出，但我仍然把这里当作营地。无论何时想进行交易，都可以用铃召唤我。</entry>
+    <entry name="MAPPER_ITEM_MAP_WILDS_NAME">远野地图</entry>
+    <entry name="SHAKRA_AID_ACCEPT">&lt;hpage&gt;我欣然接受你的帮助，Shakra。让我们更接近这座堡垒的幽灵之心。&lt;page&gt;Garrok！持针的黄蜂。在你身旁，我将欣然举起我的戒指！</entry>
+    <entry name="G_PRINCE_SONG_MEET">我曾希望永远不踏入这些可恨的大厅，而现在我站在这里，如同那些无助的虫子之前。&lt;hpage&gt;你从那潮湿的牢房走了很远，高大的虫子。如果你反对这座堡垒的爪牙，我对你表示敬意。&lt;page&gt;哼。那么我们共享一个罕见的立场，战士。似乎很少有人拥有足够的意志来抵抗。&lt;page&gt;如此多的弱小心灵，被吸引并串起，爱上了他们土地上那伟大的金色水蛭。</entry>
+    <entry name="GARMOND_CITADEL_MEET">嗨，勇敢的姐妹！命运写下了怎样的诗句，让我们在这座可怕的堡垒顶峰相遇！&lt;page&gt;兽类和恶魔，这里的一切都被那可怕的幽灵所迷失！而从这具金色尸体中渗出，侵害着下面土地上的好虫子。好吧，我们说不再如此！&lt;hpage&gt;你们应该小心，勇敢的先生们，指挥这诅咒的生物是一个远超虫子的敌人。我不愿看到你们的生命白白牺牲。&lt;page&gt;呸！我们什么都不怕！我们愿意一百次献出生命，最终割除紧握我们王国的邪恶！</entry>
+    <entry name="GILLY_MEET_HIDDEN">天哪！这真是太尴尬了！即使在我完美的掩护下也被发现！有什么透露了？什么错误？肯定有什么暴露了我！&lt;hpage&gt;不是某一件事，小虫子。你的伪装几乎无懈可击。我只是长久以来一直保持警惕。&lt;page&gt;哎呀！那么我只能希望周围的兽类没有如此敏锐的视力。如果我被发现，或者被吃掉，我的工作将会更难完成！</entry>
+    <entry name="SHERMA_PILGRIMSREST_REPEAT">姐妹，姐妹，疲惫而忧郁，&lt;br&gt;我们将歌唱，你可以哼唱，&lt;br&gt;一起我们将克服困难！</entry>
+    <entry name="SNAILS_ACT3_DEEP_MEMORY1">&lt;page=M&gt;哦哟！从深渊回来毫发无伤！如你所担心的那样吗？&lt;hpage&gt;是的，而且更糟。你的陷阱已将君主深深陷入，比我能安全下降的还要深。&lt;hpage&gt;要解放Pharloom，我必须潜入那液体虚无的湖面之下。&lt;page=B&gt;没有壳能在那虚空中幸存，老者，甚至连你的也不能。&lt;hpage&gt;没有援助，当然不行。虽然援助可能存在。抵抗黑暗的花。你知道它吗？&lt;page=M&gt;常青花？...我们听过传说，但以为它是个神话。如果它曾在我们的土地上萌芽，我们肯定会知道？&lt;hpage&gt;我不会在这些土地上寻找它。我需要它的全部力量，而它在这里太脆弱，无法长久维持。我会在我的记忆中寻找它。&lt;page=S&gt;哦哟哟！所以你要我们撬开你的灵魂，取回传说中的花？这种事能做到吗？&lt;hpage&gt;对于其他虫子，不行，但我足够是织者来尝试。&lt;hpage&gt;在遥远的过去，我认识这朵花。我的丝线仍然保留着它的微弱记忆。如果常青花在我的丝中被牢牢抓住，它可以被显现出来。&lt;page=M&gt;啊！所以你在请求我们施展另一个咒语？清晰地揭示花朵？...但要如此敏锐地照亮你们种族的旧记忆...即使对我们来说，这也不是件容易的事...&lt;page=M&gt;老者，你必须给我们一点时间商议...</entry>
+    <entry name="MAPPER_ITEM_MAP_HUNTERSNEST_NAME">猎人行进地图</entry>
+    <entry name="G_PRINCE_DANCERS_REPEAT">我的愿望实现了...而现在我爱的一切都失去了...</entry>
+    <entry name="MAPPER_CURSED">Gara Takana！你怎么了，持针之子，是什么让你如此虚弱？&lt;hpage&gt;你看到的是寄生虫Shakra的影响，一个被强行植入的扭动实体。它不会杀死我，至少不会很快，但它的存在对我的外壳造成了极大的磨损。&lt;page&gt;你遭受的是一种可怕的状态。努力挣脱，或迅速寻求帮助。我不愿看到你被如此欺骗的力量击败。</entry>
+    <entry name="SPRINTMASTER_ACCEPT_RETRY">Hoi！让我们的强大外壳竞赛再次开始吧！</entry>
+    <entry name="GRINDLE_ITEM_TOOL_KIT">你习惯于制作各种恶毒的工具和陷阱，不是吗？这个工具包会让你制作得更加恶毒，嘿嘿……</entry>
+    <entry name="MAPPER_GENERIC_BELLHART">Poshanka，持针之子。这个心灵之家已经摆脱了它的诅咒。&lt;page&gt;告诉我，是你的刀刃带来了它的拯救吗？如果这里的其他人能做到这一点，我会非常震惊。&lt;hpage&gt;我在镇上方杀死了一个高大的生物，我怀疑是一个编织者，虽然目的扭曲。&lt;hpage&gt;通过声音和爪子，它帮助，也许引导了编织镇的线。&lt;page&gt;编织者？那些恶毒的老东西！我们对年轻人讲述这些故事，但认为它们早已死去，只是尸体被绑在尖塔上。&lt;hpage&gt;这个仍然活着，虽然如果它是一个编织者，它已经以一种野蛮的方式破碎。&lt;hpage&gt;它自己的丝线被束缚，深深地钉在它的外壳中。我以前从未见过如此残酷的惩罚。&lt;page&gt;即使破碎，我的嫉妒仍然存在。编织者的传奇技能……与之一战意味着巨大的挑战，以及胜利中的巨大骄傲。</entry>
+    <entry name="MAPPER_GENERIC_GREYMOOR">&lt;hpage&gt;诚挚的问候，Shakra。在这些潮湿阴暗的洞穴中，你是一个受欢迎的景象。&lt;page&gt;持针之子，你的外貌仍然锋利。我的尊重依旧。请注意警告，附近有许多凶猛的虫子栖息。&lt;page&gt;在这个洞穴之外的湖上，一个破旧的群体在一个古老的水丘上筑巢。他们对飞行的掌握使他们危险。我的外壳将永远带着他们针刺的痕迹。&lt;page&gt;如果你在寻找更安全的路径，往回走，朝向这片土地的核心。</entry>
+    <entry name="HUNTER_FAN_ZAPNEST_REPEAT">Nuu离她安全的住所很远……也许她会在这个舒适、黑暗的小挤压地方多待一会儿。</entry>
+    <entry name="SHERMA_CARETAKER_DELIVERY">&lt;hpage&gt;Sherma，我带来了来自下面钟声镇的补给。既然你现在是这里的看护者，我将它们托付给你。&lt;page&gt;哦，真是个祝福！这肯定会提升我们可怜的兄弟姐妹们的希望。</entry>
+    <entry name="SHERMA_CARETAKER_FINAL">红色少女，你面前有一些伟大的任务，对吗？如果是这样，我担心我们最终的离别时刻即将到来。&lt;hpage&gt;你确实感觉到了，Sherma。我将很快下降到王国下面的黑暗中，平息Pharloom裂开的源头。&lt;hpage&gt;如果完成了这个任务，我的未来可能会远离Pharloom，但请知道我相信你会团结这些虫子，并看到它们繁荣。&lt;page&gt;啊！事实上，我仍然只是个傻瓜，但我会珍惜你对我的信任。那份温暖将帮助我忍受未来的挑战！&lt;page&gt;现在让我为你祈祷，亲爱的朋友，愿我的希望伴随你进入最深的黑暗及更远的地方！</entry>
+    <entry name="MAPPER_ITEM_PIN_SHOP_NAME">商贩图钉</entry>
+    <entry name="SHAKRA_GRAND_FORUM_REPEAT">前路是你的。让我们很快再次相见。</entry>
+    <entry name="MAPPER_MEET_GUARD_ACT3">&lt;hpage&gt;Shakra，你要与这些黑线虫对抗吗？它们是危险的敌人，即便是经验丰富的战士也难以对付。&lt;page&gt;我乐于迎接这样的危险，除此之外我别无选择。这些生物正在围攻城镇，它们无情且强大。&lt;hpage&gt;……这是虚空，延伸到这个世界及其残骸。我对这种力量及其本质非常了解。如果它感知到灵魂存在，它会贪婪地向其靠近。&lt;page&gt;如你所言！许多虫子现在都聚集在钟声之中。随着这种黑色威胁的崛起，其他地方都不安全。&lt;page&gt;至少我选择留下来是幸运的，可以提供我的戒指防御。&lt;hpage&gt;Shakra，我想要结束这场新的灾难，因为我对此负有很大责任，但请知晓，我需要时间来完成我的任务。&lt;hpage&gt;我请求你坚持到那时。这个城镇和它的虫子需要一个守护者，而我想不出比你更合适的人选。&lt;page&gt;很好，持针的黄蜂。一个坚固的契约。如果你在为消除毒素而努力，我将以重燃的信念战斗。</entry>
+    <entry name="SHAKRA_AID_READY">让我们继续前进。我的戒指将在敌人的外壳上响亮地歌唱。</entry>
+    <entry name="HUNTER_FAN_FINAL_2">现在，长大了的小姐，任务完成了！Nuu必须离开。&lt;page&gt;但不要沮丧！想想看！Pharloom只是一个地方。外面一定还隐藏着许多地方，充满了野兽、气味和味道，都在等待被发现。&lt;page&gt;对于Nuu来说，她的旅程才刚刚开始。而对于你，长大了的小姐，Nuu也希望你能快乐地狩猎，收获满满！</entry>
+    <entry name="MAPPER_MEET_BELLHART_ACT3">&lt;hpage&gt;Shakra，这里发生了什么？为何这些人群在如此破坏中聚集？&lt;page&gt;黑线虫，它们无情地围攻城镇。我一次又一次地抵御每一波攻击，但它们以邪恶的方式被赋予了力量，我已经非常疲惫。&lt;hpage&gt;……这是虚空，延伸到这个世界及其残骸。我对这种力量及其本质非常了解。如果它感知到灵魂存在，它会贪婪地向其靠近。&lt;page&gt;如你所言！所有这些虫子，紧紧聚集在钟声之中……但随着这种黑色威胁的崛起，其他地方都不安全。&lt;hpage&gt;Shakra，我想要结束这场新的灾难，因为我对此负有很大责任，但请知晓，我需要时间来完成我的任务。我请求你坚持到那时。&lt;hpage&gt;这个城镇和它的虫子需要一个守护者，而我想不出比你更合适的人选。&lt;page&gt;很好，持针的黄蜂。一个坚固的契约。如果你在为消除毒素而努力，我将以重燃的信念战斗。</entry>
+    <entry name="GRINDLE_BONEFOREST_FINAL">呃。这里是不是越来越热了？越来越霉了？Grindle在这里待得太久了。估计是时候爬回上面去了，那里有所有真正的宝藏！</entry>
+    <entry name="MAPPER_ITEM_MARKER_D_NAME">黑暗标记</entry>
+    <entry name="SPRINTMASTER_HERO_WIN_PRE_1">这就是……失败？可能吗？呼……一个如此迅捷的外壳！Pharloom的奇迹！一个速度能与我匹敌的虫子。&lt;page&gt;虽然我设定了一个简单的路线，你却证明了它的匹配性和更多。接受这个小奖励，灵活的虫子，并铭记我们伟大的比赛！</entry>
+    <entry name="SHERMA_BELLHART_WAKE">哦，嗨！为什么，我一到这里就睡着了！&lt;page&gt;当然，朝圣者的道路是疲惫的，但良好的休息本身就是一种奖励！</entry>
+    <entry name="MAPPER_GENERIC_HUNTERSNEST">那是一场打得漂亮的战斗，持针的孩子。你的师父会为你感到骄傲。&lt;hpage&gt;很久以前训练我的那个人……我从未称她为师父。她是否会为我现在的样子感到骄傲，我无法说。&lt;page&gt;Nu-Hakkata！无论她是死是活，要有信心！徒弟所做的一切都逃不过师父的眼睛！</entry>
+    <entry name="MAPPER_ITEM_MAP_GREYMOOR_DESC">宽广而昏暗的洞穴，被破布和尘埃所窒息。曾经照料这些土地的虫子显然已经迷失了方向。</entry>
+    <entry name="SHERMA_CITADEL_ENTRANCE_MEET">红衣少女！亲爱的姐妹！终于，我们伟大的朝圣之旅结束了！&lt;page&gt;我们的信仰从未动摇，现在这里等待着我们光辉的奖励，闪耀的城堡！所有人都齐声歌唱！&lt;hpage&gt;我不会告诉你回头，因为我知道你不会，但我至少敦促你要小心。可怕的东西潜伏在这座城堡中，小朝圣者。&lt;page&gt;哦，姐妹！无需谨慎，也无需恐惧。让我们在信仰的指引下前进吧！</entry>
+    <entry name="MAPPER_GENERIC_BELLHART_TALK2">这条金钟的脉络创造了一个有效防御的定居点。我可以看到它曾经给这些虫子带来了长久的和平。&lt;page&gt;然而，现在看看它们的数量。被诅咒的线所击中。只有少数幸存下来。&lt;page&gt;我们必须向它们学习，持针之子。和平是一种缓慢的毒药，即使是最坚韧的虫子也会枯萎。</entry>
+    <entry name="MAPPER_GENERIC_BELLHART_TALK1">&lt;hpage&gt;你的营地看起来很舒适，Shakra。你打算在这里待一段时间吗？&lt;page&gt;也许吧。这个心之家现在和以后都是个不错的基地。&lt;page&gt;不过！我必须小心不要休息太久。我的壳会软化，我的感官会变钝。&lt;page&gt;</entry>
+    <entry name="SETH_SHELLWOOD_MEET">哦，又见面了！这次，我绝对认出你了！在这宁静的树林深处遇见你真是太高兴了。&lt;page&gt;你有名字吗，像我一样？愿意告诉我吗？&lt;hpage&gt;当然，先生。我是Hornet。&lt;hpage&gt;我注意到你在凝视我们上方的花蕾……它们对你来说熟悉吗？&lt;page&gt;嗯？不，一点也不。不过非常美丽！也许我应该在继续前进之前收集一些……</entry>
+    <entry name="MAPPER_ITEM_MARKER_A_DESC">你可以用这些标记在地图上标记重要地点或提醒。&lt;br&gt;&lt;br&gt;这些标记我模仿了我自己壳的光泽。也许你在使用它们时会想起我。</entry>
+    <entry name="MAPPER_GENERIC_CRAWL_REPEAT">有迹象表明，朝圣者曾经也走过这些破败的小路，许久以前。现在只有贪婪的蠕虫在这里筑巢。</entry>
+    <entry name="SPRINTMASTER_REOFFER">嘿！灵活的虫子！你肯定重新考虑过了吧？让我们一起探索我们的极限吧！</entry>
+    <entry name="MAPPER_STOCKDEPLETED">你已经购买了我目前所有的地图库存。在你的旅程中活下来，当我们的道路再次相交时，我们可以再次交易。</entry>
+    <entry name="GRINDLE_RUMMAGE_REPEAT">别在这里逗留太久！我们有活要干，不喜欢有人打扰！</entry>
+    <entry name="MAPPER_GENERIC_DUSTPENS_REPEAT">如果你继续深入这些洞穴，要小心。污浊的空气只会越来越浓。</entry>
+    <entry name="SHERMA_BELLHART_REPEAT">我很快就要出发了，一旦我休息好了。越过树林就是最后的攀登，然后我们终于将到达城堡！&lt;page&gt;我们中谁会先到达大门？如果是我，我会等你，这样我们可以一起进入！</entry>
+    <entry name="SHAKRA_AID_REFUSE">如果你想独自战斗，我将不再多说。</entry>
+    <entry name="GARMOND_ENCLAVE">&lt;hpage&gt;再次相遇，骑士先生。我看到这个钟声也吸引你来到了它的安全之地。&lt;page&gt;谁能想到，姐妹！一个隐藏在Pharloom诅咒之冠高处的安全角落！&lt;page&gt;我们的美丽村庄可能已经沦陷，但对于这些同伴……这些受惊的少数，我们的荣誉要求我们保护他们。我们的角矛将为他们而举起！当然，在休息之后。&lt;hpage&gt;坚守你的新职责，Garmond。确保这些虫子存活，并知道我将很快消除这诅咒的根源。</entry>
+    <entry name="MAPPER_ITEM_MAP_DUSTPENS_NAME">罪人的道路地图</entry>
+    <entry name="GRINDLE_BONEFOREST_S1">哦呵呵！进了Grindle的口袋！给你一个秘密来记住我们……&lt;page&gt;在这里下面和更远的地方，强壮的钟头们有一个大而热的闪闪发光的蜂巢！里面满是各种美味的偷窃物！&lt;page&gt;但是他们在蜂巢的肚子里有一个大门……紧紧关闭，锁住了。如果你能钻过去，你就能拿到各种好东西！</entry>
+    <entry name="SHERMA_CORAL_NOBENCH_ALT">你看到我们面前的这个偶像了吗，红色少女？我以前见过类似的，它们很好地标记了我们的朝圣之路。&lt;page&gt;如果我们对它唱歌，一个神奇的神殿将从地面升起，我们将有一个休息的地方！多么奇妙！&lt;hpage&gt;我怀疑唤醒这个神殿的不是歌曲，而是用念珠支付。&lt;hpage&gt;我在Pharloom的道路上遇到过类似的构造。看来这个王国不轻易给予休息。</entry>
+    <entry name="GRINDLE_BONEFOREST_S3">哦呵呵！进了Grindle的口袋！给你一个秘密来记住我们……&lt;page&gt;这里有很多东西可以捡，是吧？不过，这些都比不上他们在我们上面隐藏的东西。他们称之为伟大的大城堡！&lt;page&gt;一个金色的地方，满是好东西！他们估计即使是一千个偷窃虫的生命也无法偷完！&lt;page&gt;哦，是的，那就是老Grindle要去的地方。不过你可别跟着我们！我们想要把它全留给自己！</entry>
+    <entry name="GRINDLE_BONEFOREST_S2">哦呵呵！进了Grindle的口袋！给你一个秘密来记住我们……&lt;page&gt;你知道那些破旧的家伙们在哪里扎营吗？就在老教堂附近？好吧，在那教堂的后面有一个肮脏的大墓地！&lt;page&gt;里面没什么东西，除了空壳，对吧？但是但是！我的嗅觉告诉我，在底部埋着一些值得费力的东西！</entry>
+    <entry name="SNAILS_ACT3_MEET_END_VISITED">&lt;hpage&gt;在骨骼洞穴之外的呻吟码头。我在那里看到了一艘能够下潜的船，一只为下降而建的沉重钟。&lt;hpage&gt;我只需要获得进入的权限，并找一个操作员协助。我会调查码头，并找出方法。&lt;page=M&gt;你将是一个时代以来第一个潜得如此深的人，老者。下面的空间长久以来未被看到，甚至对我们的家族也是如此。&lt;hpage&gt;对于那些深度，我比大多数人更有准备。我将到达这片土地的底部，了解我们共同造成的新灾难的真相。</entry>
+    <entry name="GREEN_PRINCE_VERDANIA_UNFINISHED_REPEAT">为什么它会消退？为什么我无法回忆起那个神圣的地方？</entry>
+    <entry name="LACE_ABYSS_LAKE_1">&lt;hpage&gt;你躺在这里，君主。沉得如此深，却仍然紧抓生命。&lt;hpage&gt;你会让你的土地被黑暗窒息……只为了保护她吗？</entry>
+    <entry name="GARMOND_EXPLORING_ACT1_REPEAT">&lt;hpage&gt;小心，Garmond。无论这些土地上有什么危险，我确信在那座城堡中等待的会更糟。&lt;page&gt;是的，姐姐！在到达那座城堡并伸张正义之前，Zaza和我绝不会倒下。</entry>
+    <entry name="LACE_ABYSS_LAKE_3">让你活着是我的反抗，蜘蛛。我已经拒绝了我母亲对你丝绸力量的需求。我赢了。&lt;page&gt;她可以挣扎，可以浪费，并知道是她那可怜、破碎的孩子造成了致命的伤口。&lt;page&gt;欢庆吧！让一切都崩溃。&lt;hpage&gt;我不会。我已经为一个垂死的土地站过岗。那个角色……我永远不会再扮演。&lt;hpage&gt;只要我活着，并拥有抵抗的力量，这个王国，以及其中的虫子，就不会倒下。</entry>
+    <entry name="LACE_ABYSS_LAKE_4">哈哈哈哈！蜘蛛。蜘蛛。你真是个奇妙的标本！你不停地战斗，毫不在意周围的世界正在崩溃。&lt;page&gt;法尔鲁姆和她的虫子将被碾成尘土，而你仍将徒劳地挥舞着你的剑。&lt;hpage&gt;……或许还有办法可以避免这种命运。我将夺取隐藏的力量，那能驱散黑暗的花朵。&lt;hpage&gt;那些蜗牛在陷阱中也有些过错，还有他们对虚空的冷酷使用。现在他们将帮助我寻找它的对策。&lt;hpage&gt;当我拥有足够的力量潜入深渊，并最终将这片土地从你母亲的掌握中解放出来时，我会回来，孩子。</entry>
+    <entry name="GRINDLE_SHOP_REPEAT">想要一些美味的好东西吗？我们从不拒绝公平交易，嘿嘿！看看我们有什么...</entry>
+    <entry name="GRINDLE_ITEM_TOOL_POCKET">我们可以在你的工具袋上加一个小口袋。这样你可以装更多的好东西！所有的碎片和尖锐的东西！</entry>
+    <entry name="MAPPER_TUBE">&lt;hpage&gt;沙克拉，如果可以的话，我想请你帮个小忙，用你的雕刻才能。&lt;hpage&gt;在城堡的大厅里，我遇到了一种对我来说新的旅行方式，一种通过蒸汽和空气推动的管道网络。&lt;hpage&gt;那座城堡是个迷宫，标记每个站点的针对我来说会很有用。&lt;page&gt;你所描述的听起来就像那地方的一切一样丑陋和不自然。不过，如果能帮助你，我会制作这些针。&lt;page&gt;不久之后来找我。针会被雕刻好，我们可以交易。</entry>
+    <entry name="MAPPER_ITEM_MAP_MOSSGROTTO_DESC">这些过度生长的洞穴对一个熟练的战士来说几乎没有挑战。也许是一个反思的地方。</entry>
+    <entry name="SHERMA_CORAL_NOBENCH_REPEAT">不要害怕，红色少女！这个神殿一定会为我们升起，我们只需耐心地祈愿！</entry>
+    <entry name="SNAILS_ACT3_HEART_HINT_SHELLWOOD">&lt;page=M&gt;在大森林的高处，深藏在它的根部、藤蔓和枝干中，找到那个播下第一颗种子的人。&lt;page=S&gt;它们是这个地方的精髓，所有的一切的核心。说实话，它并不是真正的虫子，但仍然是一个强大的存在。&lt;page=M&gt;我们听说城堡曾经与那个生物达成勉强的协议，派遣他们的仆人去崇敬，甚至在那里建造了一个神殿。也许值得你去寻找它？</entry>
+    <entry name="MAPPER_ITEM_MAP_DUSTPENS_DESC">被蟑螂及其守护者侵占的旧道路和通道。道路被厚厚的污垢覆盖。</entry>
+    <entry name="MAPPER_NOSTOCK">此刻，我没有更多的物品可以交易。或许，如果我们在前方的道路上再次相遇，我会制作新的商品出售。</entry>
+    <entry name="GRINDLE_ITEM_PSALM_CYLINDER">你喜欢我从大城堡偷来的这个闪闪发光的旋转器吗？据说有办法让它为你歌唱！</entry>
+    <entry name="MAPPER_ITEM_MAP_BONEFOREST_NAME">骨髓地图</entry>
+    <entry name="MAPPER_ITEM_MARKER_D_DESC">你可以用这些在地图上标记重要地点或提醒。&lt;br&gt;&lt;br&gt;这种黑壳材料摸起来很冷，比看起来更坚韧。</entry>
+    <entry name="MAPPER_ITEM_MAP_BONEFOREST_DESC">建在古代虫子壳上的破碎道路。整个法尔鲁姆都依靠这些脆弱的基础。</entry>
+    <entry name="MAPPER_ITEM_MAP_CORALCAVERNS_DESC">那些咆哮阶梯之上的结壳高地。迹象表明曾有伟大的战士统治过这个蜿蜒的地方，尽管沙子已经侵蚀了他们的大部分印记。</entry>
+    <entry name="MAPPER_MENTOR_MEET">&lt;hpage&gt;要如此彻底地搜寻这些土地，Shakra……我想知道，你希望找到谁？&lt;page&gt;Okklu-Din……这是个敏锐的问题。我在寻找我的导师，我部落中最伟大的人。我追随她的足迹遍及整个王国，但至今未能追上她。&lt;page&gt;她现在一定已经走得更远了，但如果我继续前进并保持警惕，我们将会重聚。</entry>
+    <entry name="MAPPER_GENERIC_SHADOW_REPEAT">这里的石头结构表明曾经有清澈的水流经此地。&lt;page&gt;如今这似乎是多么的幻想！即便是这沼泽的居民似乎也因其有毒的本质而诞生。</entry>
+    <entry name="SHERMA_BONEGATE_MEET_3">但看看这里！我们神圣的旅程刚开始就受到考验。这个巨大的门挡在我们和前进的道路之间。&lt;page&gt;只有神圣的祈祷和歌声才能打开道路！在这个王国，即使是强大的骨头也会被音乐所感动！</entry>
+    <entry name="DICE_PILGRIM_DEPLETED">你又赢了！我从未遇到过比你更幸运的朝圣者……&lt;hpage&gt;你误会了，先生。是技巧让我赢得了这场比赛。人们必须小心，不要仅仅依赖运气。&lt;page&gt;哼，说得好，姐妹。&lt;page&gt;不过我必须坦白一件事。事实上，我已经输掉了我最后的念珠。我无法支付我们最后的赌注。&lt;page&gt;至少我还有一些小东西给你。这些骰子。它们似乎对你情有独钟。拿着它们，作为我们相遇的纪念。</entry>
+    <entry name="LACE_ABYSS_LAKE_DIVE_2">&lt;page&gt;你希望在下面找到谁，蜘蛛？一个病弱的孩子和一个饥饿的丝兽？&lt;page&gt;如果是这样，恐怕我们可能会让你失望。下面等待的是不再是我。</entry>
+    <entry name="GRINDLE_BONEFOREST_INTRO">嘿，你还在这里晃悠？这里很安静。适合藏身。&lt;page&gt;你身上有那些小咔哒咔哒的东西，对吧？那些滚来滚去的？商店喜欢用来交换的东西？</entry>
+    <entry name="MAPPER_ITEM_MARKER_A_NAME">贝壳标记</entry>
+    <entry name="G_PRINCE_DANCERS_MEET">你……所以，这一切都完成了……在我到来之前，我的愿望就已实现……&lt;hpage&gt;在这个房间里跳舞的青铜双人组，很明显，高大的虫子，他们是多么地模仿你的外壳。是你给了他们灵感吗？&lt;page&gt;不是我，战士。对于这个地方，我的心中只有厌恶……&lt;page&gt;舞者们……他们是我伴侣最后的自由行为……总是充满希望。总是天真。&lt;page&gt;他全心全意地付出，绝望地交易以确保我们的洞穴安全。他的外壳和灵魂成为了模具。&lt;page&gt;很长时间，我不敢拜访……即使我们的土地陷入了线索和毁灭……相反，我浪费了，一个被囚禁的懦夫，太虚弱以至于无法目睹他的优雅被如此残酷地束缚在模仿中。&lt;hpage&gt;高大的虫子，得到一些安慰吧。他的灵魂现在从那铁壳中解放了，而降临在你们土地上的命运，这座城堡也已被完全占据。&lt;page&gt;是的……微薄的安慰，战士，现在我所爱的一切都已失去……</entry>
+    <entry name="SNAILS_ACT3_CLOVER_HEART">&lt;page=M&gt;这是什么？你手里拿着的是一个意想不到的心，老人……&lt;page=M&gt;我们可以猜到它的来源，尽管我们曾认为它早已离开这些土地。&lt;hpage&gt;一个优雅领主的心。在获取它时，我得以见证他的洞穴和王国曾经的繁荣。&lt;hpage&gt;令人惊叹的景象。独一无二。全都消失了……失落于苍白的君主……以及将她囚禁的系统。</entry>
+    <entry name="DICE_PILGRIM_NOTENOUGH">我们的赌注是一串念珠。一旦你找到足够的，我很乐意与你对弈。</entry>
+    <entry name="SPRINTMASTER_EXTRA_MEET">灵巧的小虫，你回来了，神清气爽！时机正好，因为我准备了一个新的挑战。&lt;page&gt;赛道将保持与上次相同，但长度，圈数，将大大延长。&lt;hpage&gt;你提议进行耐力测试？我曾多次经历这样的考验。&lt;page&gt;太好了！太好了！不过要知道，对于这场比赛，我只能提供微薄的胜利奖励。&lt;page&gt;你怎么说，灵巧的小虫？让我们快步向前吧！</entry>
+    <entry name="MAPPER_SPAR_DECLINE">&lt;hpage&gt;改天再说，Shakra。我总是渴望学习，但现在我的任务召唤我离开。&lt;page&gt;Bakelo！那就去完成你的任务吧。我的戒指将等待你的归来。</entry>
+    <entry name="GARMOND_MEET_ACT1">Gurrroo！战士同伴，如果你想要交锋，请知晓你正站在荣誉骑士Garmond和勇敢的伙伴Zaza面前。我们将共同面对任何挑战！&lt;hpage&gt;我无意与你战斗，虫先生。在这条道路上遇到另一个头脑清醒且有勇气反抗那些被诅咒的空壳的人，真是令人振奋。&lt;page&gt;是的！这些不自然的对手太多了！我们曾希望Pharloom的广阔土地上仍有一些地方未被那污染的线索侵染。&lt;page&gt;唉，到目前为止，我们只遇到了暴力和腐朽。我们非常担心这片王国全都受到了诅咒的影响。</entry>
+    <entry name="MAPPER_MEET_BRIEF">Poshanka！锋利的边缘和敏锐的感官！&lt;page&gt;在我的土地上，这就是战士们互相问候的方式。虽然你是一个刚孵化的孩子，但你也是一名战士。你的姿态、你的武器、你的动作都在宣告这一点。&lt;page&gt;我是我们部落中的一名导航员，一直在绘制这些土地的地图。如果你愿意，我可以与你交换地图和补给。</entry>
+    <entry name="MAPPER_GENERIC_BELLHART_REPEAT">我还有绘图用品，如果你愿意交换。</entry>
+    <entry name="MAPPER_ITEM_MAP_GREYMOOR_NAME">灰沼地图</entry>
+    <entry name="HUNTER_FAN_JOURNAL_REPEAT">&lt;hpage&gt;孩子，如果你想了解这片土地上的生物，为什么不亲自去狩猎它们呢？&lt;page&gt;Ma？Nuu，自己去狩猎？不，不！狩猎不是Nuu的天性，她是后来者，学习者。这就是事情的方式！&lt;page&gt;但你……是个捕食者！从你的气味中，聪明的Nuu能知道！所以Nuu请求你去切割和记录，这样我们都能学习！</entry>
+    <entry name="SHERMA_CITADEL_SPA_ENCLAVE">&lt;hpage&gt;小朝圣者，这些浴池提供了一些来自外界危险的喘息之机，但在城堡的另一侧还有一个更安全的地方。&lt;hpage&gt;在那里，围绕着旧神殿形成了一个定居点。里面的钟声似乎为人们提供了一些来自诅咒的庇护。&lt;hpage&gt;我相信，现在围聚在那里的你的兄弟姐妹朝圣者们会很高兴有你的陪伴。&lt;page&gt;哦，太好了！是的，我会立刻赶过去……在我多泡一会儿之后。我想以清新干净的状态到达这样一个神圣的地方！</entry>
+    <entry name="MAPPER_QUILL">你持有许多地图，持针的孩子。你应该考虑交换一支羽毛笔。&lt;page&gt;有了爪中的羽毛笔，你的地图可以通过自己的旅行进一步扩展。记录足够多，你可能最终会了解整个王国。</entry>
+    <entry name="MAPPER_GENERIC_BELLHART_ALT">波尚卡！持针的孩子。你也发现了这个钟声的避风港。&lt;page&gt;很长一段时间，我因感觉到某种奇怪而避开这个地方。现在来到这里，我发现它是自由的，剩下的少数居民提供交易和欢迎。&lt;hpage&gt;我在城镇上方杀死了一个高大的生物，我怀疑是一个织者，虽然目的扭曲。&lt;hpage&gt;你可能感受到的是她。即使年老，她也是一股强大的力量。通过声音和爪子，她帮助并可能引导了抓住这些土地的鬼魅线。&lt;page&gt;织者？那些凶狠的东西。我们给年轻人讲述这些故事，但认为它们早已死去，只是尸体被绑在塔尖。&lt;hpage&gt;这个还活着，虽然如果它是一个织者，它被以一种野蛮的方式打破。&lt;hpage&gt;它自己的丝线被绑住，深深地嵌在它的壳内。我以前未曾见过的残酷惩罚。&lt;page&gt;即使被打破，我的嫉妒仍然存在。织者的传奇技能...与一个在战斗中相遇意味着巨大的挑战，以及胜利中的巨大自豪。</entry>
+    <entry name="MAPPER_GENERIC_BONEBOTTOM">这个蹒跚的朝圣虫子为自己建造的前哨站...东达库！&lt;page&gt;武器在哪里？哨杆在哪里？我从未见过如此防御薄弱的营地！&lt;hpage&gt;这里的朝圣者似乎对战争毫无兴趣，沙克拉。我怀疑大多数人在抵达后不久就离开前往城堡。&lt;page&gt;哼。如果他们继续如此粗心大意，他们将在这些严酷的土地上只会找到死亡。</entry>
+    <entry name="LACE_CITADEL_MEET">这是什么？小蜘蛛爬得这么高，在我们惊人的城堡前站立不稳。&lt;hpage&gt;苍白的孩子，你回来只是为了嘲笑吗？无论是你还是你的土地都未能证明是我的对手。这个沉睡的城堡也不会有所不同。&lt;page&gt;亲爱的蜘蛛。为什么你总是如此令人不安地...乐观？等待在上方的力量，你无法想象，她会轻易地熄灭那希望。&lt;hpage&gt;愚蠢的孩子。你仍然认为我对你主君的形态视而不见？走到这一步？&lt;hpage&gt;这片土地的壮丽，它的虫子的奉献，以及降临在它们身上的诅咒。迹象很明显。&lt;hpage&gt;你的王国被一个超越虫子的生物所控制，属于那个更高的阶级。&lt;hpage&gt;无论它对我的丝线和壳的渴望是什么，它会发现我对两者都非常依恋。</entry>
+    <entry name="SHERMA_CORAL_JUDGE">那些庄严的审判虫子不是很好吗？他们不说话也不唱歌，但我感受到他们闪亮目光背后的巨大智慧！&lt;hpage&gt;小心他们，小家伙。无论是否聪明，他们的判决常常伴随着暴力。你的许多朝圣者同伴在这些伟大的台阶上倒下了。&lt;page&gt;哦...?但即使是倒下的人有时也会再次站起来，所有的朝圣都会完成，是吗？我就是这样听说的！</entry>
+    <entry name="MAPPER_GENERIC_HUNTERSNEST_REPEAT">这些曲折的隧道隐藏着许多值得的对手，但也有许多陷阱。仔细观察你的脚步。</entry>
+    <entry name="MAPPER_ITEM_TUBE_PIN_DESC">如你所请求，这些图钉将标记在那可怕的钢铁和蒸汽结构中的旅行站。</entry>
+    <entry name="COURIER_TALL_THANK_PT2">&lt;hpage&gt;快速前往贝尔哈特，皮尔。这些土地不适合没有锋利刀刃在爪中的旅行。&lt;page&gt;是的！是的！我将快速飞往贝尔哈特和我的兄弟。如果你再次经过那里，请停下来打个招呼！</entry>
+    <entry name="MAPPER_MENTOR">&lt;hpage&gt;你在呼唤谁，沙克拉？你的声音在洞穴中回响。&lt;page&gt;我深入法鲁姆寻找我的导师，我部落中最伟大的人。但我无法跟上，她的踪迹变得冷淡。&lt;page&gt;她现在一定已经走得更远了，但如果我继续前进并保持警觉，我将与她重聚。</entry>
+    <entry name="MAPPER_SPAR_REOFFER">我们绝不能让我们的外壳变软，否则法鲁姆的尖牙会迅速咬入。&lt;page&gt;你愿意与我决斗吗，持针的黄蜂？我们将共同磨练彼此的技艺。</entry>
+    <entry name="GILLY_CARMELITA_CORPSE_REPEAT">小姐，我祝愿你在伟大的任务中取得成功，但请原谅我因知道残酷代价而感到的悲伤...</entry>
+    <entry name="GRINDLE_TRAPPED2">快点，让我们赶紧出去！我们有地方要去，有虫子要见，有小玩意儿要偷！</entry>
+    <entry name="GREEN_PRINCE_CLOVER_MEET_1">战士...我听到了你的接近。你为何而来？你肯定不愿意看到这些早已坍塌的洞穴？&lt;hpage&gt;道路是开着的，先生。我只是沿着路径走过来。是否可以猜测您曾是这些边境地区的居民？&lt;page&gt;是的...在他们的时代，他们是辉煌的。法鲁姆的终结即将到来，但我的洞穴，这些洞穴，早在命运之前就已坍塌。&lt;page&gt;在那片美丽的土地上，我是最后一个...现在要留到最后，记住曾经的辉煌...</entry>
+    <entry name="HUNTER_FAN_ZAPNEST_SLAP1">长大的小姐，你已经长时间狩猎而几乎没有休息，努认为。&lt;page&gt;也许你被太多的汁液覆盖，被兽性的污垢压得喘不过气来？让甜美的努清理你，让你焕然一新！</entry>
+    <entry name="LACE_MEET_4">美味！我已经喜欢上你了！</entry>
+    <entry name="SNAILS_ACT3_DEEP_MEMORY2">&lt;page=M&gt;我们可以做到。只要有足够的力量，巨大的力量，等同于那个君主...&lt;hpage&gt;我不能给予你我的力量，即便它足够。我仍需力量来面对下面的她。你建议我们去哪里寻找来源？&lt;page=M&gt;从法鲁姆！哈哈哈！记住，我们的王国是愿望实现的王国。&lt;page=B&gt;法鲁姆并不是那个君主所生，老者。在她将这些土地束缚于她之下之前，这些土地上就存在力量。&lt;page=B&gt;格恩克。寻找我们王国的旧心，以及最后的继承者以承载他们的力量。&lt;page=M&gt;他们仍在那里，隐藏起来，被苍白者的长期统治大大削弱。你必须让他们苏醒。&lt;page=M&gt;我们将教你如何，以适合织者的方式，一首沉重的歌曲深入他们的记忆，最后一次唤醒他们。</entry>
+    <entry name="GRINDLE_CITADEL_SLAP_2">哦哦哦，真是个糟糕的转折！把你的讨厌垃圾留给自己吧！</entry>
+    <entry name="GRINDLE_BONEFOREST_OFFER">哦-哈哈！分享一些你的小咔嗒声给我们，帮我们填满口袋。如果你这样做，我们会与你分享一个偷偷的秘密！</entry>
+    <entry name="HUNTER_FAN_HINT_WISP">长大的小姐，为了你继续的狩猎，你应该爬上去，上到这里之上，上到最高的旋转塔！&lt;page&gt;隐藏在黑暗的灌木丛中的是奇怪的虫子，它们召唤起舞的火焰。如此美丽！如此温暖！&lt;page&gt;但当努试图爬近时，火焰变得愤怒并四处飞舞！可怜的努差点被烤熟！&lt;page&gt;努把它留给你，长大的小姐，爬上去，把那些火焰切开。为了我们的日志，必须这样做。</entry>
+    <entry name="MAPPER_GENERIC_JUDGESTEPS">波尚卡！持针的孩子，你在附近看到我师傅的踪迹了吗？我感觉她最近就在这里！&lt;hpage&gt;我不能确定，沙克拉，虽然如果她正在寻找技艺高超的对手，这些台阶将对她很有帮助。守护它们的战士非常强大。&lt;page&gt;确实！他们是令人印象深刻的守护者，防御性战斗并不愿离开他们的岗位。他们挥舞武器的冷酷无情不容小觑。</entry>
+    <entry name="MAPPER_MASTER_MEET">波尚卡，持针的黄蜂。这就是你的名字，不是吗？我在这片土地上听到人们对它的敬仰。&lt;page&gt;我希望你能接受我的召唤。在这些时刻，一个人是好的，但两个人是最好的。&lt;hpage&gt;我不会拒绝这个愿望，沙克拉。在这条路的尽头似乎有一个庄重的仪式，我很遗憾地证明了这一点。这就是你的师父吗？&lt;page&gt;我族中最凶猛的，她躺在这里。我称她为师父，没错，但她更像是母亲，比生我的虫子还要多得多。&lt;hpage&gt;在这个王国的众多奇迹中，她找到了一个合适的地方来迎接她的终结。&lt;page&gt;因年龄而结束...我的部族会称之为耻辱，但我只看到不败的力量。&lt;page&gt;即使她的外壳背叛了她，她仍然走遍了这个王国。是她的足迹让我能够见证它的尊严。&lt;page&gt;持针的黄蜂，你也走过了这些许多道路，就像我们之前的师父一样。现在加入我，为她的送魂之歌。&lt;page&gt;是时候让她的灵魂超越她的外壳了...</entry>
+    <entry name="MAPPER_GENERIC_BONEBOTTOM_REPEAT">从这个安全的视角，我可以在工作时观察威胁。这些低地脆弱而危险。保持你的武器靠近。</entry>
+    <entry name="SETH_FESTIVAL_REPEAT">你尝试过游戏吗？非常有趣，不是吗？&lt;page&gt;我想如果我再试一次，能否得分更高...</entry>
+    <entry name="LACE_TOWER_DEFEAT_2">毕竟...是她想要你...不是吗？</entry>
+    <entry name="SPRINTMASTER_ACCEPT">嘿！壮观！愿我们强大的外壳比赛开始。&lt;page&gt;但最后一个提示，灵活的虫子！如果你偏离路线或想快速聚会，只需演奏你能演奏的音乐，我的伙伴就会把你带回起点。&lt;page&gt;现在！赛道在呼唤我们。让我花点时间准备一个值得测试我们技能的赛道。&lt;page&gt;</entry>
+    <entry name="SHERMA_RESCUE_MEET2">&lt;hpage&gt;暂且收起你的感激，小家伙。死者正在苏醒。</entry>
+    <entry name="SNAILS_ACT3_HORNET_MEMORY1">&lt;hpage&gt;是时候了，萨满。我已经有足够的心脏，正如要求的那样。足够构建你的咒语，是吗？&lt;page=B&gt;是的。我们准备好了。不过，你手里拿着的是一套悲伤的东西，力量如此之强，少有人能知晓...而这一切都将为法鲁姆的拯救而燃烧。&lt;page=S&gt;我警告你，老家伙，这第一部分可能不太愉快，但我们会把你送进去，深入到需要的地方。&lt;page=M&gt;现在你只需准备好迎接接下来的事情。躺在祭坛上，我们就开始。</entry>
+    <entry name="MAPPER_GENERIC_PEAK_REPEAT">绘制这座伟大山峰的高度将是一个巨大的挑战。目前，我只看到它的底部。&lt;page&gt;一旦我完成了对师父的搜索，我想回到这里尝试完整的攀登。</entry>
+    <entry name="MAPPER_ITEM_MAP_CRAWL_DESC">虫洞遍布的洞穴，摇晃不稳。仍然有微弱的迹象表明朝圣者曾走过这些狭窄的道路。</entry>
+    <entry name="GARMOND_CITADEL_DEFEATED">呼...让我们停止决斗吧。&lt;page&gt;我...呼...希望在我的兴奋中没有...呼...把我的长矛太重地压在你身上，姐妹。&lt;hpage&gt;这是一次光荣的战斗，先生们。但现在，我们都应该继续前进。这里不会长时间保持安静。&lt;page&gt;是的，当然。我们的好工作永远不会完成，我们必须继续前进。没有时间可以浪费！</entry>
+    <entry name="SPRINTMASTER_RETRY">不要让失败压在你身上，灵活的虫子！只需迎接挑战。让我们再次迅速翱翔吧！</entry>
+    <entry name="GARMOND_TALK1_CITADEL">
+            &lt;hpage&gt;加蒙德，你最初因何原因登上这座城堡？&lt;page&gt;我的是最神圣的使命，姐妹！与我最信任的伙伴，亲爱的扎扎共享。&lt;page&gt;我们寻找这座城堡，站在它的统治者面前，要求他们的回答！必要时以武力！一切都是为了我们亲爱的村庄，我们誓以我们的外壳承诺。&lt;page&gt;可怕的线索幽灵，它压倒了我们美丽的族人……我们是仅存的，留下来承载他们的记忆，并希望看到一些正义得到伸张。
+    </entry>
+    <entry name="DICE_PILGRIM_MEET">
+            啊，一位同道朝圣者。我在这里独自祈祷太久了，只有风声伴随我。&lt;page&gt;我们离得很近。我们的朝圣几乎结束了。只剩下最后一段残酷的攀登，嗯？&lt;hpage&gt;城堡就在附近，朝圣者。你一定有些力量。很少有你的同伴能到达这些高度。&lt;page&gt;是的，路途越长越孤独，我们爬得越高。&lt;page&gt;要走到这一步需要很多运气和信仰，不过我相信我不需要告诉你这些。
+    </entry>
+    <entry name="SPRINTMASTER_HERO_WIN_POST_LAST">
+            呼……你做到了……呼。呼……呼。&lt;page&gt;我从未相信，在整个法鲁姆有如此迅速的外壳！奇迹中的奇迹！&lt;page&gt;你证明了这一点，灵活的虫子，实现了我的愿望，看到了我的速度被匹配和超越，我的极限被彻底打破。
+    </entry>
+    <entry name="GARMOND_CITADEL_OFFER">
+            古罗！我有个想法，姐妹。我们在这里交锋一下如何？在继续之前进行一些激烈的战斗？不用担心，我不会给予致命一击！
+    </entry>
+    <entry name="GARMOND_FINAL">
+            &lt;hpage&gt;骑士先生，我很抱歉……这是将你从诅咒的线索中解放出来的唯一方法。&lt;page&gt;哦……别担心……小家伙……&lt;page&gt;为自己感到骄傲……你已经变得如此强大！&lt;page&gt;扎扎……让我们稍微休息一下……然后我们就走……
+    </entry>
+    <entry name="HUNTER_FAN_JOURNAL_COMPLETE_4">
+            努的愿望，实现了。但大人小姐当然会继续切割生物并将它们添加到我们的日志中，对吧？&lt;hpage&gt;我会的。了解生物的形态和习性是决定战斗结果的优势。记录这些细节是值得的。&lt;page&gt;哦，是的！非常值得！努希望你能经常与她分享你的新发现！&lt;page&gt;并接受一份礼物来帮助你的狩猎，大人小姐！努会在你的工具袋中添加一个口袋，以便在狩猎时携带更多工具！&lt;page&gt;
+    </entry>
+    <entry name="GRINDLE_ITEM_MASK_SHARD">
+            不就是一块面具碎片吗？别问我们其他部分在哪……你得自己去找！
+    </entry>
+    <entry name="MAPPER_ITEM_MAP_PEAK_NAME">
+            菲山地图
+    </entry>
+    <entry name="HUNTER_FAN_JOURNAL_COMPLETE_1">
+            &lt;hpage&gt;努，我已经完成了你的请求，在日志中记录了法鲁姆的许多生物。&lt;page&gt;哦哦，哦！妈妈妈！看看这里的奇妙野兽和虫子，列得如此美丽！&lt;page&gt;大人小姐，如今你已经切割、击打和粉碎了这么多生物！它们的精华留在你身上，它们的气味与你的混合！&lt;page&gt;哦，妈妈……努简直必须亲自品尝一下！
+    </entry>
+    <entry name="GARMOND_GRAND_FORUM_REPEAT">
+            你先走。扎扎和我会在这里守卫，抓住任何掉队的人。
+    </entry>
+    <entry name="HUNTER_FAN_JOURNAL_COMPLETE_3">
+            努明白，妈妈。品尝如此凶猛捕食者的汁液会是神圣的……但这样做是不对的。这种行为不友好。&lt;page&gt;努希望看到许多优秀的野兽……大人小姐，你肯定实现了它！努的所有感谢都献给你！
+    </entry>
+    <entry name="MAPPER_GENERIC_BONE">我即将离开这些崩溃的道路，但如果你到下面的定居点，我们可能会再次相遇。我经常去那里与朝圣者交易。</entry>
+    <entry name="GREEN_PRINCE_VERDANIA_STAG_MEET">在这里，鹿的踪迹触及苍白...我们猎杀了她，击倒了她，前所未有...&lt;page&gt;这成为了我们威严的证明...我们神圣权利的标记...</entry>
+    <entry name="GRINDLE_ITEM_SPOOL_PIECE">这真美丽，一个发光的小东西。有点像那些可怕的爬行低语者的味道，可能很危险。你应该拿走它！给我们你的念珠，减轻我的爪子的负担！</entry>
+    <entry name="GARMOND_CITADEL_ENEMYFIGHT">哦，姐妹！又取得了一场伟大的胜利。这个地方的幽灵力量无法抵挡我们纯洁的心灵！</entry>
+    <entry name="SNAILS_ACT3_DEEP_MEMORY4">&lt;page=M&gt;你面前的任务...这是你想要获得的凡人力量，虫子的心。为了拯救这片土地，它将耗尽他们最后的力量。&lt;page=M&gt;即使我们也对此有所犹豫。尽管我们渴望触碰他们的力量，但我们从未希望看到它被如此彻底地耗尽。&lt;hpage&gt;如果意味着你的壳和你同伴的壳能保持完整，最好让你的土地在奇迹中保持虚弱。</entry>
+    <entry name="GARMOND_CITADEL_ACCEPT">咕噜！勇敢地回答了，姐妹！准备好你的武器！</entry>
+    <entry name="HUNTER_FAN_FINAL_1">哇啊啊！成熟的小姐...你的日志里充满了各种生物！满溢！当然，我们可以称之为完成了！&lt;page&gt;想想看，这样的任务竟然能完成！Nuu真聪明，竟然让这样一个凶猛的捕食者来完成这项工作！&lt;hpage&gt;这些广阔的土地蕴含着如此多的生命，记录它们让我学到了很多。即使我离开这个王国，这项努力也值得继续。&lt;page&gt;哦，妈妈，这样的渴望确实值得！你和我意见一致，成熟的小姐，我们都是猎人。我们的方式不同，但我们的胃口变得非常相似！&lt;page&gt;Nuu为你准备了这个象征，代表你所有的努力，也是你真实本性的标记。它带有她甜美的香气！</entry>
+    <entry name="GREEN_PRINCE_VERDANIA_ENTRY_REPEAT">所有人都在我们绿色王子面前低头...</entry>
+    <entry name="GARMOND_TALK1">&lt;hpage&gt;是什么原因让你在这些荒废的土地上旅行，Garmond？你也在寻找上面的城堡吗？&lt;page&gt;是的！但不要把一个勇敢的冒险者误认为是一个普通的朝圣者。我的任务是神圣的，与我最信任的伙伴，亲爱的Zaza共享。&lt;page&gt;我们寻找城堡不是为了它的礼物。不，姐妹！我们寻找它的统治者，要求他们的回答！必要时用武力！为了我们亲爱的村庄，我们承诺我们的壳。&lt;page&gt;可怕的线索幽灵，它战胜了我们美丽的族人...我们是唯一留下来的人，承载他们的记忆，希望能看到一些正义得到伸张。</entry>
+    <entry name="MAPPER_GENERIC_CRAWL">&lt;hpage&gt;问候，Shakra。听到你的呼唤在这些崩溃的隧道中回响是一个令人欢迎的惊喜。寻找你的主人进展如何？&lt;page&gt;Poshanka！在这些洞穴中追踪任何东西都是一项艰难的任务，因为蠕虫不停地搅动岩石。&lt;page&gt;不过，我可以看到我的主人曾在这里旅行。她在这片土地上的路径奇怪地蜿蜒...我想知道她的意图。&lt;page&gt;不过这没关系。再次相遇时，她可以启发我。在那之前，我会继续在她的影子中前行。</entry>
+    <entry name="GRINDLE_SAVED2">把我们锁在这样的地方...真是可耻的行为！</entry>
+    <entry name="SHERMA_BELLBEAST_REPEAT">来吧，野兽，让我们听听你的声音！和我一起唱，和我一起唱，唱唱唱！让洞穴回响，让大路鸣响！</entry>
+    <entry name="GARMOND_CITADEL_REFUSE_2">很好，姐妹。也许我们最好就在这里多休息一会儿。</entry>
+    <entry name="SPRINTMASTER_EXITED_BY_BUG">灵巧的小虫！你放弃比赛了吗？确实，有时候为了心灵和外壳的健康需要重置。&lt;page&gt;但你现在怎么说？你一定渴望重返赛道。让我们再次一起迅速飞翔吧！</entry>
+    <entry name="SETH_CITADEL_REPEAT">这些黑色的线条……它们以如此强烈的渴望向上延伸。难怪它们甚至能穿透坚固的石头！</entry>
+    <entry name="GRINDLE_ITEM_SIMPLE_KEY">我们这些告密虫可以钻进任何我们想去的地方，但有了这把钥匙，即使是你这样的大笨虫也能通过锁住的门！</entry>
+    <entry name="SNAILS_ACT3_HEART_HINT_ANT">&lt;page=M&gt;在它们的行军中，在这些低地的远边，寻找蚂蚁猎人的最后一位女王。我们仍能感受到她……仅仅是。&lt;page=B&gt;年轻时，她的声音团结了野蛮部落。给了他们抵抗苍白君主意志的力量……至少比大多数人坚持得更久。</entry>
+    <entry name="SHERMA_CITADEL_ENTRANCE_REPEAT">让我们继续前进，姐妹！在我们信仰的指引下，我们将共同迈步向前！</entry>
+    <entry name="MAPPER_GENERIC_SHELLWOOD_RAPTURED">针之子。哈克！我在附近遇到一个定居点，位于旧钟声脉络的核心。那里的虫子被困在丝网中无声无息。&lt;page&gt;似乎是某个看不见的捕食者的恶意陷阱。我迅速离开，确保避开那些闪闪发光的线。&lt;hpage&gt;我自己也经过了那个小镇。在线路上我见过类似的线病，但在那里它不分青红皂白。&lt;hpage&gt;袭击小镇的诅咒是有目的的，集中的。令人担忧的规模上冷酷地使用丝。&lt;hpage&gt;如果路径允许，我将调查其来源。</entry>
+    <entry name="SPRINTMASTER_REOFFER_FINAL">你怎么说，灵巧的小虫？虽然没有奖励可给，但我会很高兴再次与你一起飞翔！</entry>
+    <entry name="GARMOND_GRAND_FORUM_ASLEEP">呼噜... 扎扎... 呼噜呼噜... 小伙子，注意点...</entry>
+    <entry name="MAPPER_ROSARIES">你没有足够的念珠进行交易？附近的过度生长村庄里的疯狂朝圣者总是随身携带一些。&lt;page&gt;你会从他们那里拿走你需要的东西吗？让他们无休止地徘徊在自己的道路上是一种虚假的仁慈。</entry>
+    <entry name="GILLY_HUNTERTRAP_CAUGHT">呵，红壳虫为保卫他们的土地布下了多么聪明的陷阱！&lt;page&gt;你能在如此猛烈的打击下幸存下来，真是令人印象深刻。你的外壳一定非常坚硬！&lt;hpage&gt;虽然够厚，但我宁愿完全避开陷阱。&lt;hpage&gt;我会让它成为一个提醒，即使在没有敌人附近时也要保持警惕。</entry>
+    <entry name="MRMUSH_END">...哦。请原谅我。</entry>
+    <entry name="DICE_PILGRIM_REMEET">哦，真是荣幸。道路将你带回到我这里。&lt;page&gt;在这里时，来玩几局骰子游戏吗？以相同的赌注，一拍念珠？就坐在我旁边，我们就开始。</entry>
+    <entry name="MAPPER_ITEM_MAP_DOCKS_DESC">这些码头，我第一次经过时觉得它们很小。现在我觉得结构的真正庞大隐藏在熔岩湖下。</entry>
+    <entry name="MAPPER_ITEM_PIN_BELLWAY_DESC">钟道，贯穿整个土地的镀金脉络。据说，它们曾经用于旅行？&lt;br&gt;&lt;br&gt;这些图钉将在你的地图上标记车站。</entry>
+    <entry name="GREEN_PRINCE_VERDANIA_BOSS_1">再一次……看到……这片土地被遗弃……背叛……&lt;page&gt;……而我无法独自坐上的王座……&lt;hpage&gt;你们是凡虫，被困在苍白存在之下……奉献或毁灭……这些是我的种族所允许的唯一命运。</entry>
+    <entry name="HUNTER_FAN_REPEAT_ACT3">世界变得更加危险，但我们仍必须学习！切断黑色线条，成熟的小姐，猎杀法鲁姆的每一个野兽！</entry>
+    <entry name="MAPPER_GENERIC_SHADOW">&lt;hpage&gt;沙克拉，你也在这片沼泽中冒险？法鲁姆的高地给予了严酷的欢迎。&lt;page&gt;这是我师傅的道路，我亦随之而行。但你说得对！这里确实不适合我。&lt;page&gt;那座城堡的阴影在这里沉重地落下。我还能感受到它那可怕的庞然大物。&lt;page&gt;看到它窒息这些潮湿而停滞的洞穴并不奇怪。那金属和石头的怪物毫不在意它吞噬的土地。</entry>
+    <entry name="MAPPER_ITEM_QUILL_NAME">羽毛笔</entry>
+    <entry name="MAPPER_GENERIC_WILDS_REPEAT">我确信，我的师傅会找到通往这片荒野的路。她的战士直觉无与伦比。我肯定离她越来越近了！</entry>
+    <entry name="GARMOND_CITADEL_ENEMYFIGHT_REPEAT">让我们继续我们的高贵狩猎吧，姐妹！城堡扭曲的虫子仍然侵扰这些镀金的大厅。它们数量众多，但我们将看到它们的生命线被切断。</entry>
+    <entry name="MAPPER_ITEM_MARKER_C_DESC">你可以用这些在地图上标记重要地点或提醒。&lt;br&gt;&lt;br&gt;红色猎人的外壳确实是一个生动的标记。</entry>
+    <entry name="GARMOND_DUSTPENS">这些古老的道路是多么潮湿和腐臭，姐妹！我那敏感的胡须几乎被空气中的邪恶气息压倒。&lt;page&gt;那些如同可怜的扎扎一样拥有敏感感官的人真是悲哀。那座可怕城堡的阴影沉重地笼罩着这个地方！&lt;hpage&gt;我见过许多强大的建筑在我这一生中衰败。这样的地方往往成为掠食者的家园。先生们，保持警惕，注意隐藏在雾中的东西。</entry>
+    <entry name="GRINDLE_CITADEL_SLAP_1">嘿，你在这个尘土飞扬的老地方转悠了一阵子了吧？你身上一定带着不少好东西！让一个可怜的老告密虫瞧一眼吧！</entry>
+    <entry name="SHERMA_MEET_OPENED2">顺便说一下，我是谢尔玛。和你一样，只是一个谦逊的朝圣者。如果你在前行的路上需要帮助，呼唤我的名字，我一定会找到你。我和我的幸运铃铛随时为您服务！</entry>
+    <entry name="GRINDLE_CITADEL_MEET_REPEAT">我们还没偷完就不会离开！如果你害怕，就快走吧！</entry>
+    <entry name="SHERMA_CARETAKER_DELIVERY_POST">请收下这些念珠，红色少女！&lt;page&gt;尽管在这些黑暗时期，它们承诺的神圣奖励可能永远无法兑现，但它们仍然带着我们最美好的祝愿。</entry>
+    <entry name="SHERMA_BONEGATE_OPENED_2">门，门，门！我见过的最好的门！&lt;br&gt;门，门，门！迄今为止最伟大的奇迹！哈哈哈！</entry>
+    <entry name="SNAILS_ACT3_MEET_END_NOTVISITED">&lt;page=M&gt;那些码头，在火焰湖之上，仍然拥有通往下方的途径，尽管你将是数代以来第一个敢于下降的人。&lt;hpage&gt;那么我的道路已清晰。留在你的庇护所中，等待我的归来。如果这片土地能够得救，你可能还会有一份贡献。</entry>
+    <entry name="SPRINTMASTER_YESNO">与疾跑大师赛跑？</entry>
+    <entry name="GILLY_HUNTERTRAP">呵，红壳者在保卫他们的土地时布下了多么巧妙的陷阱！&lt;page&gt;我自己也险些遭遇几次厄运。这确实为我的调查增添了一丝刺激...</entry>
+    <entry name="SETH_FESTIVAL_MEMENTO">哦，天哪！多么精彩！在所有这些精彩的游戏中，你不仅匹配了我的分数，还超越了它们！&lt;page&gt;能够在这里见证如此深厚的才华，真是令人惊叹。&lt;hpage&gt;击败你的分数是个巨大的挑战，Seth，但你似乎自己轻而易举地做到了。&lt;page&gt;你真是太抬举我了！不过是的，我自己的能力也常常让我惊讶。许多技能我都不记得是怎么学会的……&lt;page&gt;但不要低估你自己的成就，因为它们同样重要，甚至令人鼓舞！&lt;page&gt;事实上，出于我深深的敬意，我坚持要你接受这枚小徽章。我在我的物品中发现了它，不知道是从哪里得来的，但它有一种非常愉悦的感觉。&lt;page&gt;让它作为我们友谊的标志，我觉得这段友谊才刚刚开始。&lt;hpage&gt;谢谢你，Seth。我会好好珍藏它。</entry>
+    <entry name="DICE_PILGRIM_MEET2">在我们为接下来的旅程休息时，愿意来一局骰子游戏试试运气吗？我相信你会玩，对吧？&lt;hpage&gt;我相信我很快就能掌握规则，先生。赌注是什么？&lt;page&gt;每次掷骰子赌一串念珠。你觉得怎么样？听起来公平吗？让我们的烦恼随着骰子滚走吧！</entry>
+    <entry name="SHERMA_ENCLAVE_MEET1_ALT">嗯……？哦，嗨！在我们漫长旅程的尽头见到你真是太高兴了，姐妹。&lt;page&gt;我是Sherma，就像你一样是个简单的朝圣者。真是奇迹，终于来到这里，不是吗？&lt;page&gt;终于登上了城堡的高处，置身于如此多的兄弟姐妹之中……这确实是一种祝福。是的，一种祝福。&lt;hpage&gt;小朝圣者，你的声音中透露出对这种信念的某种犹豫。走到这一步就是看到了这个破碎地方的现实。你真的怎么看待它？</entry>
+    <entry name="GRINDLE_RUMMAGE_SONG8">嘿！又是你？这个地方曾经很安静，但现在我们连片刻的宁静都得不到！</entry>
+    <entry name="GARMOND_CITADEL_DEFEATEDHORNET">啊，姐妹！你醒了。我希望我们的强力攻击没有让你变得太虚弱。&lt;page&gt;如果你还有力气的话，我们甚至愿意再来一场决斗！</entry>
+    <entry name="SETH_GREYMOOR_MEET">&lt;hpage&gt;守护者先生……我几乎没想到我们会在相遇后再次见面。&lt;page&gt;嗯？抱歉，朋友，我恐怕不认识你。而且我肯定会记得这样一个引人注目的人物！&lt;hpage&gt;……别在意，先生。我似乎把你误认成了另一个人。&lt;hpage&gt;你是……穿越这些震动土地的旅者，对吗？&lt;page&gt;我想我确实是！不久前我降生在这个世界，醒来时身旁只有这把武器。&lt;page&gt;我的名字是Seth，虽然我不知道是谁给我取的。&lt;page&gt;新生者的习俗是探索世界，不是吗？所以这就是我开始做的事情！我会在这里休息片刻，然后继续我的旅程。</entry>
+    <entry name="HUNTER_FAN_MEET_ACT3">长大了的小姐！对Nuu来说是多么甜美的惊喜！世界在震动，黑色的线条在延伸。现在到处游荡已不安全。&lt;page&gt;但是你！你是成年人，对吗？完全长大了吗？无论黑暗如何，都准备好狩猎了吗？&lt;hpage&gt;当然，我不是小孩子，年轻人。&lt;page&gt;那太好了！Nuu必须提出一个愿望！你能为她寻找Pharloom的许多奇妙的虫子并切割它们吗。&lt;page&gt;用你的剑切割它们！用你成熟的精神切割它们！用你狂野的成年之心切割它们！&lt;page&gt;你会帮助Nuu吗？在一切结束之前？你能接受她的卷轴，并用你的切割经验填满它的页面吗？</entry>
+    <entry name="MRMUSH_LOC2">...伟大的进步推动世界，但小步也不应被忽视...&lt;page&gt;...一个谜题引出另一个。仔细审视事物的内在将证明是有用的...&lt;hpage&gt;你思考背后的意义依旧晦涩难懂。先生，您愿意直接与我交谈吗？&lt;page&gt;...相信自己。也相信彼此。解决方案总是触手可及...</entry>
+    <entry name="MAPPER_GENERIC_SHELLWOOD_REPEAT">这片树林的生物可以伪装在众多树枝之间。注意意外的动作，并准备好攻击。</entry>
+    <entry name="LACE_ABYSS_LAKE_2">亲爱的蜘蛛，真高兴你来访！在世界的底部实在是太孤独了。&lt;hpage&gt;我无法分享你的欢乐，孩子。你在上面的微小叛逆现在导致了这个王国的崩溃。</entry>
+    <entry name="MAPPER_GENERIC_HUNTERSNEST_DEEP">&lt;hpage&gt;问候，Shakra。我感觉我会在这些曲折的隧道中找到你，因为它们充满了战斗的痕迹。&lt;page&gt;Poshanka！你正确地相信你的直觉。开辟这些道路的红壳战士确实是优秀的对手。&lt;page&gt;我很乐意在这里花费大量时间，与他们的刀刃和狡猾的陷阱较量，但我必须坚持我的任务。你也应该如此！</entry>
+    <entry name="GARMOND_BLACK_THREAD_EXHAUSTED">哈啊...哈啊...哦，姐妹。这无尽的战斗对我们造成了多大的损耗！当然，当和平终于到来时，我们会有正确的心态来欣赏它...&lt;hpage&gt;先生，您给自己施加了太多的负担。&lt;hpage&gt;虽然我与你分享解放这片土地的愿望，但我建议你休息一下，即使只是短暂的休息。&lt;page&gt;我们，休息？而你，我亲爱的姐妹，继续如此英勇地战斗？哈啊...我们不能。&lt;page&gt;如果我们放弃我们的职责，我们的老村庄会怎么看我们？不，无论你可能相信什么，这些老壳中仍然有足够的力量！</entry>
+    <entry name="LACE_ABYSS_LAKE_DIVE_1">&lt;hpage&gt;孩子，我掌握着下降的方法。让我们最后一次见面，平息我们造成的黑暗毁灭。</entry>
+    <entry name="HUNTER_FAN_JOURNAL_GIVEN">&lt;hpage&gt;了解一个土地的居民是值得的事业。也许你比自己意识到的要成熟，Nuu。&lt;page&gt;Ma！如此美味的赞美会让Nuu枯萎！现在去吧！狩猎，捕食，开始我们的学习！</entry>
+    <entry name="MAPPER_GENERIC_DOCKS">持针的孩子。你怎么看这个巨大的呻吟结构？&lt;hpage&gt;它的规模令我印象深刻。如果这仅仅是上面城堡的一个前哨站，那么他们的首都一定是无比宏伟的。&lt;page&gt;Yokkala...也许如此。他们一定非常重视这里的工作，才能在如此危险的地方建造如此庞大的东西。</entry>
+    <entry name="MAPPER_ITEM_MARKER_C_NAME">狩猎标记</entry>
+    <entry name="MAPPER_GUARD_REPEAT_ACT3">迅速寻求平息我们哭泣的土地，持针的黄蜂。并知道我将留在这里，对抗这些变暗的躯壳。</entry>
+    <entry name="SHERMA_RESCUE_END_REPEAT">我会尽快将治疗用品带到定居点，红色少女。&lt;page&gt;请不要为我担心。我的朝圣者同伴们都在为我祈祷，因此不会有任何伤害降临到我身上！</entry>
+    <entry name="SHERMA_CARETAKER_REPEAT">现在是我的职责来照顾那些留在这里的人，包括你自己。如果我能以任何方式帮助你，请告诉我！</entry>
+    <entry name="GILLY_REMEET">哦，真是震惊！又这么轻易地被发现！像个无助的小幼崽！&lt;page&gt;如果你要把追踪我当成一种运动，我就得加倍努力进行伪装！</entry>
+    <entry name="MAPPER_ITEM_MAP_PEAK_DESC">在Pharloom之上耸立的锯齿状山峰。它的狂风和刺骨的寒冷会穿透最坚固的壳。</entry>
+    <entry name="SHERMA_CORAL_BENCH">啊，闪耀的长椅为我们升起了！法鲁姆对我们朝圣者的仁慈是无尽的！&lt;page&gt;请休息，红衣少女，不要害怕。我们的王国在守护着我们所有人！</entry>
+    <entry name="SHERMA_BONEGATE_MEET_4">红衣少女，与我同声歌唱吧！你、我，还有我幸运的铃铛，我们将一起歌唱直到伟大的门打开！</entry>
+    <entry name="SHERMA_CORAL_WAKE_2">嗯？嘿！我在寻找一个可以休息我疲惫外壳的地方，结果找到了这个舒适的车站！&lt;hpage&gt;这些土地很危险。我曾以为你可能遭遇了某种伤害。&lt;page&gt;伤害？哦，红衣少女，要有信心！在这神圣的攀登中，没有伤害能降临到我们身上！我们只需保持目光向上。&lt;page&gt;这一切不是非常壮观吗？巨大的石阶，风像合唱团的声音一样将我们托起，而就在这一切的尽头是我们朝圣的终点。伟大的城堡终于到了！</entry>
+    <entry name="SHERMA_CORAL_WAKE_1">&lt;hpage&gt;小朝圣者，你在睡觉吗？</entry>
+    <entry name="HUNTER_FAN_CORALDRILLERS_REPEAT">她和她的同类有红岩般的外壳来保护她们的柔软。里面非常甜美！不过很难打开它们，所以最好等待。总是最好等待！</entry>
+    <entry name="MAPPER_SPAR_ACCEPT">&lt;hpage&gt;乐意效劳，沙克拉。在这块石头上，让我们测试我们的外壳。</entry>
+    <entry name="GARMOND_BLACK_THREAD_FIRST">见到你很高兴，姐妹。虽然那野兽般的城堡终于被击败，但它下面的土地仍在受苦！&lt;page&gt;那个被诅咒的地方长期造成的罪恶已经渗入王国的基础，现在它们像黑色的病痛一样升起。&lt;hpage&gt;这种黑暗，比幽灵更致命的诅咒……一种来自深渊的力量，如果有机会，将吞噬一切。&lt;page&gt;嗯……正是如此！而在邪恶仍在这片土地上徘徊时，我们的号角枪不会休息！</entry>
+    <entry name="SHERMA_BONEGATE_REPEAT">坚固的门，我不要求你破裂或弯曲，&lt;br&gt;只为我和我的高个子少女朋友稍微打开一点！</entry>
+    <entry name="GREEN_PRINCE_VERDANIA_LAKE_MEET">这些水域，在陆地的边缘……以及顶部的神殿……我们的秘密逃离……我们短暂的撤退……&lt;page&gt;许多时刻都是简单的……快乐的……自由的……</entry>
+    <entry name="GARMOND_AID_REPEAT">你怎么看，姐妹？我们是否应该一起加入英勇的战斗？</entry>
+    <entry name="SHERMA_RESCUE_END1">哦，红衣少女，抱歉把你引入如此危险之中！&lt;page&gt;那些可怜的虫子，被线缠住。没有罪过能值得这样的命运……&lt;hpage&gt;你的怜悯并没有错，但更适合另一个时刻。现在，你应该关注自己的安全。&lt;page&gt;啊……是的。我应该把这些治疗用品送回上面的朝圣者聚居地。我的兄弟姐妹们已经等得够久了。</entry>
+    <entry name="LACE_ABYSS_LAKE_DIVE_CURSED">&lt;hpage&gt;在我外壳内扭动的寄生虫对虚空有强烈的反感。&lt;hpage&gt;尽管有永恒之花的保护，即使现在我也能感受到那些可恶的根阻止我的下降。&lt;hpage&gt;如果我要潜入，并切断这片土地的黑线诅咒，我必须首先找到方法来驱逐体内的入侵者。</entry>
+    <entry name="GARMOND_CITADEL_REOFFER">许多敌人在等待我们。在继续之前，我们是否应该互相决斗？</entry>
+    <entry name="HUNTER_FAN_SKULLKING_MEET">&lt;hpage&gt;你好，努。你已经从你的住所走了很远，我没想到会在这些低地遇到你。&lt;page&gt;哦，又见面了，长大了的小姐！是的，努不是最快的，但她走了很远的距离去追寻学习的气息。&lt;page&gt;看看努发现了什么！一个巨大的野兽，被打开并分裂开来！从他身上有很多东西可以学习，所以努会慢慢享受这一切。</entry>
+    <entry name="MAPPER_ITEM_QUILL_DESC">有了这支羽毛笔，你可以将发现的新区域添加到你拥有的地图上。我们从部落猎杀的Golpeni身上拔下这些羽毛。它们中空的笔杆是完美的制图工具。</entry>
+    <entry name="MAPPER_GENERIC_PEAK">持针的孩子，我们的漫游带我们走了多远！这里的冷空气如同利刃般穿透我们的外壳。趁我呼唤时，在我的灯笼旁取暖吧。&lt;hpage&gt;Pharloom是一个极端严酷的土地。也许这就是为什么朝圣者如此热衷于挑战自我的部分原因。&lt;page&gt;也许吧。当我第一次遇到他们时，我对这些弱小、裹着破布的虫子毫无尊重。连武器都不敢携带！&lt;page&gt;但是... Dondakku。有时候我们判断得太快了。他们有一种微妙的力量，尽管我很难真正理解。</entry>
+    <entry name="SHERMA_CITADEL_SPA_GREET">啊，这温暖的水抚慰着我疲惫的四肢，真是令人愉悦。像圣歌般舒缓，哈哈！&lt;page&gt;红色少女，你愿意和我一起在这圣浴中嬉水吗？我们可以一起歌唱，以帮助恢复活力！</entry>
+    <entry name="GRINDLE_ITEM_ROSARY_STRING">想要你的珠子串得紧紧的吗？老Grindle会很乐意帮你，只要你让他自己偷几个...</entry>
+    <entry name="SHERMA_ENCLAVE_MEET2">不-不要认为我是怀疑者！这座城堡确实是个神圣的地方，辉煌而广阔，超出了我最狂野的希望！&lt;page&gt;但...宏伟的大厅充满了沉默，我在任何地方都能看到阴影中的痛苦。&lt;page&gt;恐惧和痛苦...为什么这些东西被允许进入我们的乐园？我的兄弟姐妹们难道还没有获得他们的神圣奖励吗？</entry>
+    <entry name="MRMUSH_LOC1">...交叉的武器，当然是沉睡的，但形状却是你从未见过的...&lt;page&gt;...在下面旅行是一回事，但在上面旅行可能需要不同的视野...&lt;hpage&gt;Herald先生... 我们在这片遥远的土地上相遇似乎是罕见的巧合。除非，也许，你是跟随我来到这里的？&lt;page&gt;...一条与自身相遇的道路确实是不祥之兆。那些侧目而视的人非常清楚...&lt;page&gt;</entry>
+    <entry name="GRINDLE_ITEM_LUCKY_DICE">我们这里有一对漂亮的小骰子。一定会为任何偷窃探险带来好运...</entry>
+    <entry name="MRMUSH_LOC3">...元素并没有与你为敌。它们有自己的愿望...&lt;page&gt;...当人们看到一座高峰时，自然的倾向是开始攀登...&lt;page&gt;...留下的小东西...你已经决定了吗？旅途中的伴侣...</entry>
+    <entry name="GREEN_PRINCE_VERDANIA_BOSS_2">&lt;hpage&gt;为你的缺席感到内疚，先生，但请知道结局是不可避免的，结果已定，无论你是否留下。&lt;page&gt;不要试图安慰我，战士... 这个记忆是我独有的... 我不容许你粗暴的干涉...&lt;page&gt;你这敢于闯入这神圣之室的人，准备好... 见证我们，了解我们，Verdania的统治者，以我们最好的状态...</entry>
+    <entry name="MAPPER_GENERIC_GREYMOOR_REPEAT">如果你选择在这里休息，我会守护着你，持针的孩子。这些图表需要长时间的关注，而我的睡眠还远未到来。</entry>
+    <entry name="SHERMA_BELLBEAST">野兽，凶猛的野兽，大而肥的野兽！强如巨石，至少像一块岩石！让我们一起唱歌，直到你被释放！&lt;page&gt;哦！看看这里，红色少女，这可怜的生物被白色的束缚缠住了！你一定知道一首解除这种粘性的歌吧？&lt;hpage&gt;需要比歌声更强大的力量来打破这些束缚，小家伙。在我目前虚弱的状态下，即使是我也无法割断它们。&lt;page&gt;好吧，不用担心！如果需要什么，道路会带给我们的！</entry>
+    <entry name="MAPPER_ITEM_PIN_BELLWAY_NAME">钟道别针</entry>
+    <entry name="SPRINTMASTER_EXITED_RETURN">敏捷的小虫！你放弃了比赛？这肯定只是个错误吧？&lt;page&gt;在追求速度的过程中，理智常常会迷失，仿佛被抛在风中。&lt;page&gt;至少你似乎已经从失误中恢复过来了。现在你一定很渴望继续吧？&lt;page&gt;我们必须继续冲刺！让我们一起快速飞翔吧！</entry>
+    <entry name="MAPPER_ITEM_PIN_BENCH_NAME">长椅标记</entry>
+    <entry name="MAPPER_GENERIC_DUSTPENS">持针的孩子。这些是陈旧的道路，不适合像我们这样的战士。&lt;page&gt;这里与蟑螂兽及其看守者有着公平的战斗，但空气病态，水中充满寄生虫。&lt;hpage&gt;这个环境确实很严酷，尽管生命似乎能适应许多艰难。你认为你的主人曾走过这些道路吗？&lt;page&gt;起初我不这么认为，但经过仔细搜索，我发现了一条蜿蜒穿过这些腐臭废墟的踪迹。&lt;page&gt;也许她在这里看到了我没有看到的东西？她的感知常常敏锐，而我的则模糊。</entry>
+    <entry name="GARMOND_AID_MEET_BEAST">站住，姐妹！一只巨兽在这片土地上徘徊，像个无礼的暴君一样俯冲和尖叫！&lt;page&gt;扎扎一直在追踪这只生物的气味，现在我确信我们几乎找到了它！我们如此接近，我的胡须都在颤动！&lt;page&gt;这样的野兽是勇敢者值得追猎的猎物，对吧？你怎么看，我们一起猎杀这只生物如何？</entry>
+    <entry name="MAPPER_ITEM_PIN_SHOP_DESC">法鲁姆的许多虫子都有有用的装备和物品可以交易。用这个标记记录它们的位置对你会很有帮助。&lt;br&gt;&lt;br&gt;这些标记会在你的地图上标出商贩的位置。</entry>
+    <entry name="GRINDLE_ITEM_THIEF_CLAW">这里是工作的基本工具。投掷你的大针，直接从目标的壳上刮下闪亮的东西！</entry>
+    <entry name="MAPPER_ITEM_MAP_MOSSGROTTO_NAME">苔藓地地图</entry>
+    <entry name="MRMUSH_LOC7_B">...哦，幼虫。你在这里遇见我并不奇怪。&lt;page&gt;你在跟随我吗？还是在召唤我？如果不是因为你在这些土地上的伟大行动，我确实不会去寻找下方的土地。&lt;page&gt;但现在，经过广泛的旅行，我看到了多么独特的景象……燃烧的湖泊、缠绕的森林、被沙子和霜冻吞噬的洞穴……&lt;page&gt;所有这些都是非凡的，尽管它们被虚空占据，看来你和我可能是最后记得这些记忆的人。&lt;hpage&gt;我不能允许这种结果，传令官。我现在的行动是为了拯救那个地方，不仅是为了我自己，也是为了那些仍然活着的虫子。&lt;hpage&gt;作为一个见过如此多的人，简单告诉我，你认为我的努力是徒劳的吗？&lt;page&gt;我吗？当然你可以问，但我无法给出好的答案。我对结果没有头绪。我的视野总是被当下所蒙蔽。&lt;page&gt;只有旅程……只有现在。对我来说，那就是目的，也是我视野所能看到的。&lt;page&gt;如果有其他人能理解这种状态，幼虫，我怀疑可能是你……&lt;page&gt;不过也许还不是现在，不是这个当下，嗯？也许在遥远的未来，当你的行动可能再次召唤我时？&lt;page&gt;唉，从这些颤抖的洞穴中，我该迅速离开了。我们的道路可能漫长而曲折，但我希望你也能在旅途中体会到许多乐趣……</entry>
+    <entry name="GARMOND_AID_REFUSE">你想独自战斗，姐妹？有我在你身边，你将是无敌的！还有扎扎！你只需开口，我们的角矛就是你的。</entry>
+    <entry name="MRMUSH_LOC7_A">...他们意识到这仅仅是开始吗？如果他们将自己解放，他们需要重新找到自己的路……</entry>
+    <entry name="SHERMA_CARETAKER_REPEAT_FINAL">我的希望与你同在，红色少女。它们将跟随你进入最深的黑暗，甚至更远！</entry>
+    <entry name="MAPPER_ITEM_MAP_WILDS_DESC">凶猛的红壳虫在这些宽广的洞穴中筑巢。与它们的战斗最为激烈。法鲁姆的战士令人印象深刻。</entry>
+    <entry name="MAPPER_ITEM_MAP_DOCKS_NAME">深码头地图</entry>
+    <entry name="LACE_ABYSS_LAKE_DIVE_3">&lt;hpage&gt;即使只有你的影子留下，为了释放你母亲的束缚，我的剑也会将其斩杀。&lt;page&gt;那么为什么坚持，甚至在这一刻？恐惧难道突然占据了你那坚硬的心？&lt;page&gt;最后一跃吧，蜘蛛。加入我们，在我沉没的宫殿中，让遗忘吞噬我们所有人。&lt;hpage&gt;遗忘可能会带走你，孩子。我的生命，我不会牺牲。&lt;hpage&gt;我已经在你的土地上幸存下来。我承受了它的刺和剑，并在其危险背后看到了奇迹。&lt;hpage&gt;但始终，孩子，我仍然是空巢的女儿。而在所有事物之下的虚空，那黑暗我将不再恐惧...</entry>
+    <entry name="GRINDLE_BONEFOREST_REFUSE">哦哦！你是贪婪的吗？对我们这些可怜的小告密虫无情吗？没有我们的秘密，你在外面无法生存，哦不不不！</entry>
+    <entry name="SPRINTMASTER_OFFER_3">我们的上一次比赛很精彩，是吗？但我现在看到我为像你这样活泼的人设定的挑战太温和了！&lt;page&gt;我只准备比赛，但你带来了命运！在你身上，我的愿望可能终于实现，速度的障碍被彻底打破！&lt;page&gt;你准备好了吗，灵活的虫子？时机已到。对迅捷和敏捷的最终考验！</entry>
+    <entry name="HUNTER_FAN_JOURNAL_COMPLETE_REPEAT">长大的小姐已经猎杀了很多，所以她认为很快就该轮到努出去冒险了。保持你的视野敏锐，因为在野外相遇将是一种乐趣！</entry>
+    <entry name="GRINDLE_SLAB_EARLY_NOTMET">哦-呵呵！你看起来有点卡住了！真可惜！&lt;hpage&gt;你也是这里的囚犯吗，小虫子？如果我们联合努力，逃跑会变得容易得多。&lt;page&gt;呵呵，你在开玩笑吗？监狱里没有盟友！就在那儿把自己扔到墙上吧，而我去寻找好东西！</entry>
+    <entry name="HUNTER_FAN_SCROLL_INSPECT">一卷详细描述法鲁姆各种虫子和野兽的气味和味道的卷轴。</entry>
+    <entry name="HUNTER_FAN_INTRO_ACT3">长大的小姐！努害怕世界的可怕震动或粘稠的黑色线把你从她身边夺走！&lt;hpage&gt;我幸存了下来，努，并将在我还有力量的时候继续战斗。&lt;hpage&gt;王国变得非常危险，但这个炉火之家似乎仍提供一些安全。我建议你现在留在这里。&lt;page&gt;当然！努会留在里面。那些扭曲线的恶心感觉已经破坏了我冒险的乐趣。&lt;page&gt;不过，你，长大的小姐……现在不是完全完成我们日志的完美时机吗？&lt;page&gt;世界的震动肯定会让许多生物从它们的藏身之处惊醒！所以去猎杀吧，向甜美的努展示你学到了什么！</entry>
+    <entry name="GARMOND_CITADEL_REFUSE">为什么拒绝小小的决斗，姐姐？这肯定会让我们在未来的考验中处于良好的状态！&lt;hpage&gt;如果我们决斗，毫无疑问会很有启发性。不幸的是，我没有时间浪费在这样的无聊事上。再见，先生们。</entry>
+    <entry name="SNAILS_ACT3_MEET_PT1">&lt;hpage&gt;懦夫。即使你们导致自己的土地毁灭，你们也躲在这里。</entry>
+    <entry name="MAPPER_MAGGOTTED">卡，哇！你的壳上满是那些可怕的蛆虫。你选择在它们恶心的池子里游泳真是愚蠢。&lt;hpage&gt;这绝不是我所愿，沙克拉。现在，我认为最好你保持距离。&lt;hpage&gt;我不会长时间忍受这种感染。通过丝或休息，我很快就会看到自己被净化。</entry>
+    <entry name="SPRINTMASTER_WRONG_GATE">灵巧的小虫！你似乎在赛道上迷失了方向。肯定只是个错误吧？你似乎已经从失误中恢复过来了。&lt;page&gt;你渴望再次奔跑，是吗，是吗？让我们一起迅速飞翔吧！</entry>
+    <entry name="MRMUSH_LOC6_C"></entry>
+    <entry name="MRMUSH_LOC6_B"></entry>
+    <entry name="MRMUSH_LOC6_A">...人可以回到过去，但记忆会变得矛盾...&lt;page&gt;...当召唤再次响起时，你会让之前的行为蒙蔽你的视线吗？&lt;page&gt;...通过爪子，通过声音... 历史总是会迎接我们...</entry>
+    <entry name="HUNTER_FAN_JOURNAL_DECLINED">哦，妈。成熟的小姐，你拒绝了可怜的努？真是酸涩！&lt;page&gt;想想我们可以从这里生活的生物中挖掘出所有美味的知识！</entry>
+    <entry name="MAPPER_ITEM_MAP_JUDGESTEPS_NAME">爆裂阶梯地图</entry>
+    <entry name="SPRINTMASTER_HERO_WIN_AFTER_WISH">但等等！在你离开之前。你的卓越技能需要一个同样精美的奖励！&lt;page&gt;这块古老面具的精美碎片是你的！拿去吧。珍惜它。并知道，你将永远拥有我的感谢。</entry>
+    <entry name="GRINDLE_ITEM_CRESTSOCKET">这是个漂亮的闪闪发光的东西，不是吗？那些肮脏破旧的家伙喜欢随身携带这些，而我们喜欢在有机会时偷走它们！哦呵呵！</entry>
+    <entry name="HUNTER_FAN_JOURNAL_GIVE">哦，妈，你让努好开心！猎杀这片土地上的生物，并将它们记录在这卷轴上！</entry>
+    <entry name="MAPPER_GENERIC_CORALCAVERNS">&lt;hpage&gt;在这些被壳和沙吞噬的漂流中，向沙克拉致以诚挚的问候。&lt;hpage&gt;这些洞穴已经回归自然，但我看到埋藏在其中的大胆结构的证据。&lt;page&gt;它们的建造者的壳体在上方的塔中休息。看起来是一个伟大的部落，我确信他们是强大的战士。可惜，他们现在只存在于坚硬的外壳中。&lt;page&gt;哀叹吧，持针的孩子！我们活得太晚，无法与他们的爪子匹敌。</entry>
+    <entry name="SHERMA_PILGRIMSREST_MEET">不要绝望，朝圣者朋友，&lt;br&gt;抬起你的视线，扬起你的声音！&lt;br&gt;不要害怕，真正的朝圣者，&lt;br&gt;相信是一个快乐的选择！&lt;page&gt;嘿！这些田野不是很美妙吗？在我们上方是丰饶的沼泽，每个朝圣者都可以填饱肚子！&lt;hpage&gt;这些热田确实是一个奇迹，但猎人在长草中徘徊。演奏你的乐器只会提醒他们你的存在。&lt;page&gt;那么，我就提醒他们吧！因为在众人聚集的地方，伟大的歌曲会被唱响！</entry>
+    <entry name="GRINDLE_CITADEL_ENCLAVE">&lt;hpage&gt;一些朝圣者在比这里更安全的地方，在城堡的另一边高处建立了一个营地。&lt;hpage&gt;如果你能抵制捣乱，他们肯定会让你在那里停留。&lt;page&gt;一个营地，嗯？听起来是个适合老格林德尔的快乐地方！也许我们稍后会去看看。&lt;page&gt;这是个好建议。你刚刚免费给了我们！哦呵呵，你脑袋里满是泥巴！</entry>
+    <entry name="DICE_PILGRIM_HORNETDEPLETED">好好！看来我赢得了你最后的念珠。据说幸运是赐予忠诚者的，所以我一定非常忠诚。&lt;page&gt;不过，如果你再找到一些念珠，我会很乐意再和你玩一次。</entry>
+    <entry name="MAPPER_ITEM_MARKER_E_NAME">青铜标记</entry>
+    <entry name="HUNTER_FAN_JOURNAL_GIVEN_ACT3">&lt;hpage&gt;我已经砍倒了许多这片土地的居民，但我同意，记录这些生物是值得的事业。&lt;hpage&gt;如果时间允许，我会按你的愿望去做。&lt;page&gt;妈！努太高兴了！现在去吧！狩猎，祈祷，开始我们的学习吧！</entry>
+    <entry name="GRINDLE_SAVED1">呵呵，终于自由了！我们被关在这里太久了。这地方可不适合像Grindle这样可怜的小告密虫。&lt;page&gt;嘿，你闻起来很高贵！你的斗篷下面有口袋吗？藏着一些好东西让我们来偷吗？&lt;hpage&gt;小心你的贪婪，盗贼。你在伸爪到我斗篷之前就会死的。&lt;page&gt;哦呵呵！那就算了，恶霸。这里有很多美味的东西等着我们。我们闻到了它们的味道！</entry>
+    <entry name="MAPPER_ITEM_MAP_SHELLWOOD_NAME">壳木地图</entry>
+    <entry name="MAPPER_MASTER_AFTER">&lt;hpage&gt;你的主人已经被找到，Shakra。你在这些土地上的任务已经完成。你现在会回到你的部落吗？&lt;page&gt;我不会回去，持针的黄蜂...我不能。离开我部落的巢原，那旅程只有一个方向。&lt;page&gt;这一直是我们的方式，我们的长久离去，为那些少数活到年龄寻求占据他们壳的人，以及那些更少选择送他们走的人。&lt;page&gt;但这些土地，Pharloom...我曾经看到的巢原如此宏伟，现在它们变得渺小。一个出生和成长的地方，但一个过于狭窄无法过完整虫生的地方。</entry>
+    <entry name="GILLY_CARMELITA_CORPSE">这只巨大的老蚂蚁...她的死亡似乎是最近的，但她在这里的存在...&lt;page&gt;是她吗？可能吗？支撑这些洞穴的力量？如果是这样，现在会发生什么？&lt;hpage&gt;它们将枯萎和消逝...你可能悲伤地知道是我的针结束了她的生命。&lt;page&gt;你，小姐？为什么？为什么要摧毁如此重要的东西？&lt;hpage&gt;这很难简单解释...她的力量是需要的，剩下的力量，用来将Pharloom从它的黑线威胁中解放出来。这无疑是一个野蛮的行为，但原因是正当的。&lt;hpage&gt;知道，随着时间的推移，这些洞穴可能会看到重新生长的机会，甚至繁荣，尽管那重生本身是一个巨大的任务...比一生还长，许多生命。&lt;hpage&gt;为了让这个任务成功，将由像你这样的虫子来播下第一颗种子。</entry>
+    <entry name="SNAILS_ACT3_HORNET_RITUAL_CURSED">&lt;page=M&gt;停下，老者！那个在你壳内扭动的入侵者...&lt;page=S&gt;我们的仪式不会奏效，因为那个残酷的生物在场。我们会拉扯它的记忆和你的记忆一样多。&lt;hpage&gt;那就解除我的痛苦。你肯定有这个技能？&lt;page=S&gt;对此不行！我们的力量都是灵魂，而那东西都是物理的。你需要更传统的治疗工具。&lt;page=B&gt;去找那个被Bellhart流放的人，小Yarnaby。她被赶到那些湿漉漉的沼泽，最后我听说。&lt;page=B&gt;她会有任务所需的工具，并且有足够的机智活到现在。</entry>
+    <entry name="MAPPER_ITEM_PIN_BENCH_DESC">在不友好的土地旅行时，记住安全的露营地点很重要。&lt;br&gt;&lt;br&gt;这些标记会在你的地图上标记长椅和其他休息点。</entry>
+    <entry name="HUNTER_FAN_SPLINTERQUEEN_REPEAT">Nuu花时间与她的生物，她必须仔细检查。粗壮的手臂，片状的毛发，精致的眼睛...Nuu会检查这一切！</entry>
+    <entry name="SHERMA_CARETAKER_FINAL_SONG">少女，强壮，红色环绕，&lt;br&gt;保护她的壳，祝福她的线！&lt;br&gt;她为我们战斗直到最后，&lt;br&gt;请保护我最亲爱的朋友！</entry>
+    <entry name="MAPPER_GENERIC_CORALCAVERNS_REPEAT">如果有机会，参观上面的塔楼。它是一个令人印象深刻的景象，没有被这些洞穴上的外壳覆盖，而是完全由材料本身形成。&lt;page&gt;如果这个地方的旧部落能够引导它的成长到如此宏伟的程度...那么他们拥有的力量甚至可以与那个城堡相媲美。</entry>
+    <entry name="MAPPER_MEET_BONE_1D">这些奇怪的、蹒跚的朝圣者……在下面的营地里，他们还算温顺，但在这里，他们似乎失去了理智。他们向黑暗呼喊，并攻击他们的同伴旅客。&lt;page&gt;雅卡内什！保持武器出鞘，保持方向正确！前方的道路曲折，迷失方向只会招来死亡。&lt;page&gt;我是我们部落中的导航员，一直在绘制这些土地的地图。如果你愿意，我可以与你交换地图和补给。</entry>
+    <entry name="HUNTER_FAN_RESULT_2">妈，妈！你已经进行了很多狩猎，还有那么多可爱的小生物在我们的记录中！&lt;page&gt;努努因学习过多而流口水！请继续努力，长大的小姐！</entry>
+    <entry name="MAPPER_MEET_BONE_1B">在我的土地上，这是战士们互相问候的方式。虽然你是一个刚孵化的孩子，但你也是一个战士。你的姿态、你的武器、你的动作都在宣告这一点。</entry>
+    <entry name="GRINDLE_SLAB_EARLY">哦-哈哈！你看起来有点卡住了！真可惜！&lt;hpage&gt;我们又见面了，小偷。你熟悉这个地方吗？&lt;hpage&gt;如果我们联合努力，我们的逃脱将变得更加容易。&lt;page&gt;哈哈，你在开玩笑吗？监狱里没有盟友！你可以在里面撞墙，而我去寻找好东西！</entry>
+    <entry name="GREENPRINCE_SIT_REPEAT">&lt;hpage&gt;旅途平安，高大的虫子。&lt;page&gt;这是法鲁姆，战士。安全只是一个神话。</entry>
+    <entry name="MAPPER_ITEM_TUBE_PIN_NAME">文特里卡针</entry>
+    <entry name="SETH_FESTIVAL_MEET">&lt;hpage&gt;问候，赛斯。在这些庆典中见到你真是个惊喜。&lt;page&gt;你好，你好！是的，我的漫游很长，我开始担心我会在下面那些黏糊糊的沼泽中遇到我的终结。&lt;page&gt;我多么幸运能偶然发现这些友好狂欢者的家！&lt;page&gt;他们说我可以在这里和他们一起做个跳蚤，所以我当然同意了。似乎这是一个不错的地方，可以称之为家，至少暂时是这样。&lt;page&gt;现在我只需要长出一点毛发和翅膀，是吧？哈哈！</entry>
+    <entry name="MAPPER_ITEM_MAP_SHADOW_DESC">在城堡阴影中诞生的沼泽。有证据表明这里的水曾经清澈。</entry>
+    <entry name="MAPPER_ITEM_MAP_SHELLWOOD_DESC">被荆棘和根系窒息的纠结道路。植物通常和称这里为家的生物一样致命。</entry>
+    <entry name="SPRINTMASTER_EXTRA_REPEAT">你怎么说，敏捷的虫子？耐力测试随时准备好！让我们快速前进吧！</entry>
+    <entry name="GARMOND_BLACK_THREAD_REPEAT">扎扎和我将穿越这些被诅咒的土地，直到每一个黑化的恶魔都被消灭！</entry>
+    <entry name="SNAILS_ACT3_HORNET_RITUAL_CURSED_REPEAT">&lt;page=M&gt;快点，老者。仪式无法开始，因为你仍然是那个扭动根系的宿主。&lt;page=B&gt;去寻找被贝尔哈特放逐的人，小雅纳比。我最后听说她被赶到了那些潮湿的沼泽中。&lt;page=B&gt;她会有完成任务的工具，并且有足够的智慧活到现在。</entry>
+    <entry name="GILLY_HUNTERCAMP">红壳，在田野中隐藏，追踪骨兽。他们是其中的一部分，不知为何，这里蓬勃发展的生命。&lt;page&gt;即使被困扰，他们似乎失去了更少的自我……是什么锚点让他们保持如此的力量？</entry>
+    <entry name="SHERMA_BONEGATE_MEET_2a">哦，当然我会唱歌！我是谢尔玛，一个和你一样的朝圣者。我和其他虔诚的灵魂一样听到了伟大城堡的召唤。</entry>
+    <entry name="GRINDLE_TRAPPED1">嘿！嘿嘿！你在那里！把我们从这里弄出去！什么时候一点小偷窃就值得终身监禁了？</entry>
+    <entry name="SHERMA_CARETAKER_TALK1">我们的伟大城堡失去了声音，现在黑色的线条升起，撕裂它的外壳。我担心神圣的法鲁姆真的在死去……&lt;page&gt;但我仍然怀有希望，红色少女！尽管王国可能会陨落，生命仍然持续，我们虫子可以重新建立我们的家园！&lt;hpage&gt;我与你分享希望，谢尔玛。请记住，无论接下来建造什么，都不属于过去，而是属于你。&lt;hpage&gt;你的本能很强。让它们引导你，而不是对王国尸体的任何敬畏。&lt;page&gt;哦，你真是恭维我！但引导我的将是我的同伴们，他们的声音仍在歌唱，即使在这些破败的时代……</entry>
+    <entry name="GARMOND_BLACK_THREAD">哈……见到你真好，姐妹。追捕这些黑色扭曲的恶魔的任务可不小，是吧？不过，我们不能休息！在王国的每个角落都回响着无辜者的哭声时，我们不能停歇！</entry>
+    <entry name="GRINDLE_ITEM_THIEF_CHARM">把自己标记为告密者！并从被打败的敌人那里获取更多的念珠。只要注意在告密时不要丢掉自己的东西……</entry>
+    <entry name="LACE_CITADEL_MEET_BATTLE_SKIPPED">这是什么？蜘蛛终于来了，站在我们惊人的城堡面前。&lt;hpage&gt;苍白的孩子，你回来只是为了嘲笑吗？你的土地尚未证明能与我匹敌。这个沉睡的城堡也不会有所不同。&lt;page&gt;亲爱的蜘蛛。你为何如此令人不安地……乐观？上方等待的力量，你无法想象，她只需一瞥便能熄灭那希望。&lt;hpage&gt;愚蠢的孩子。你还认为我对你的君主的形态视而不见吗？走到这一步？&lt;hpage&gt;这片土地的壮丽，虫子的奉献，以及降临在他们身上的诅咒。迹象是显而易见的。&lt;hpage&gt;你的王国被一个超越虫子的生物控制，属于更高的阶级。&lt;hpage&gt;无论它对我的丝线和外壳有什么欲望，它会发现我对两者都十分依恋。</entry>
+    <entry name="HUNTER_FAN_REPEAT">学习从生物中获取如此多的知识是艰苦的工作，但对努来说非常有意义。现在去狩猎，去猎杀，小姐长大了！</entry>
+    <entry name="GRINDLE_SHOP_INTRO_ACT3">嘿，华丽的虫子！在这个世界在我们周围嘎吱作响、崩裂的时候，你过得怎么样？我敢打赌你急需一些补给品！嘿嘿！&lt;hpage&gt;你似乎精神不错，盗贼。你不为王国的巨大裂变感到困扰吗？&lt;page&gt;嘿，世界末日对老格林德尔来说无所谓。我们只会去寻找另一个世界来掠夺，不是吗？</entry>
+    <entry name="SNAILS_ACT3_HORNET_MEMORY_REOFFER">&lt;page=M&gt;我们的咒语已经编织好，我们的部分已准备好。只要你准备好了，就躺在祭坛上，我们就会开始。&lt;page=M&gt;最好现在不要拖延。法鲁姆的时间不多了，那些心脏不会永远跳动。</entry>
+    <entry name="GREEN_PRINCE_CLOVER_MEET_2">不再多说，战士。请允许我这最后的纪念时刻。&lt;hpage&gt;如你所愿，先生。我将不再打扰你。</entry>
+    <entry name="SPRINTMASTER_DECLINE">&lt;hpage&gt;也许下次吧，先生。我自己的任务无法轻易忽视。&lt;page&gt;那么我将继续训练，期待那未来的时刻！&lt;page&gt;既然相遇，这是不可避免的。命运召唤我们竞争！</entry>
+    <entry name="HUNTER_FAN_CORALDRILLERS_MEET">哦，欢迎，小姐长大了！像努一样来检查红岩生物吗？我们发现了一个非常大的。新鲜，但不太新鲜！&lt;hpage&gt;这里有一对野兽袭击了我，用它们的螺旋壳在石头中钻洞。我砍倒了这个，另一个逃跑了。&lt;page&gt;哦，真的吗？努希望她能有这对！她可以研究很多。真不幸，错过了如此大的学习盛宴！</entry>
+    <entry name="GARMOND_BLACK_THREAD_EXHAUSTED_REPEAT">我们必须继续前进……我们还有太多事情要做……</entry>
+    <entry name="MAPPER_GENERIC_DOCKS_REPEAT">我在这些码头上看到许多徒劳的努力。这里的形式过于繁琐。其他人的方式确实很奇怪……</entry>
+    <entry name="SPRINTMASTER_OFFER_2">灵巧的虫子！我们都知道之前的跑步只是热身，对吧？只是为真正的比赛做准备的小测试，嗨嗨！&lt;page&gt;现在比赛开始了！一个值得你和我技能的新赛道。不再仅仅是测试！&lt;page&gt;迎接挑战，展现我的全部速度。让我们突破极限，看看等待我们的是什么！</entry>
+    <entry name="MAPPER_ITEM_MARKER_B_DESC">你可以用这些在地图上标记重要地点或提醒。&lt;br&gt;&lt;br&gt;我经常用这些标记值得一战的敌人的位置。</entry>
+    <entry name="SPRINTMASTER_ALREADY_ACCEPTED">嗨嗨！一个灵巧的对手出现了。终于！终于！&lt;hpage&gt;先生，我对您在钟声聚落的愿望墙上发出的挑战很感兴趣，虽然到达这个地方后，我对您选择的位置感到疑惑。&lt;hpage&gt;如果您寻找挑战者，应该选择一个不那么偏远的地方。很少有虫子会旅行到如此遥远的洞穴。&lt;page&gt;也许是这样。不过一旦被发现，这里能有更完美的地点吗？这个巨大的骨骼身体，远离法洛姆的痛苦。&lt;page&gt;在这里，我们可以自由地测试我们的速度和光滑的外壳。在这里我们可以比赛！&lt;page&gt;挑战者，您一定渴望接受任务吧？实现我的愿望！让我们一起发现我们的极限！</entry>
+    <entry name="HUNTER_FAN_ZAPNEST_SLAP2">呜啊……好接近……努几乎能品尝到它。</entry>
+    <entry name="GILLY_ACT3">嗨！猎人，你也在观察它们吗？红壳虫在这里很丰富，潜伏在这片广阔的草原和最后的骨兽中。&lt;page&gt;与下面的洞穴相比，这片茂盛的生长感觉更加伟大。我们是否爬近了它们的营养来源？&lt;page&gt;我必须发现它的秘密！我会的！为了我父亲的愿望，也为了希望我们的垂死之地能找到生存的方法。&lt;hpage&gt;年轻的，我劝你要小心。你已经到达了蚂蚁的核心领域。&lt;hpage&gt;可能有值得探索的发现，但一个错误就会让你的壳尖端受损。</entry>
+    <entry name="SHERMA_MEET_OPENED">嗨！你看到了吗，红色少女？伟大的门听到了我的歌声，在它无限古老的仁慈中，为我们打开了前进的道路！&lt;page&gt;我们在这个时刻相遇真是幸运！我们可以一起踏上伟大的道路！&lt;page&gt;或者我可能会在这里稍作停留。我想为这高贵的门唱一首感恩的歌！</entry>
+    <entry name="MAPPER_MEET_BONE_2">在这些土地上名字是随意给予的，不是吗？我是Shakra，持环者。如果我们的狩猎再次交织，我会有新的地图来交换。&lt;page&gt;在那之前，告别，持针的孩子。</entry>
+    <entry name="SHERMA_ENCLAVE_HEALING">这个地方是神圣的，是的……但我担心我们的朝圣者同胞的痛苦。许多人受伤或疲惫！&lt;hpage&gt;你的疑虑和担忧不会治愈他们，小家伙。&lt;hpage&gt;如果你想帮助你的同胞，可以从包扎他们的伤口开始。聚落周围找到的简单布条可以用作绷带。&lt;page&gt;哦，这是个好主意，红色少女！通常我会认为一首歌就足够了，但……是的，确实需要更直接的行动。&lt;page&gt;而城堡本身将提供材料！赞美这最神圣的地方！</entry>
+    <entry name="SHERMA_ENCLAVE_REPEAT">不要害怕，兄弟姐妹们！如果我们努力工作并保持信仰，城堡会为我们提供……我毫不怀疑！</entry>
+    <entry name="SNAILS_ACT3_DEEP_MEMORY3">&lt;page=M&gt;你所寻找的心，我们会尽力分享它们的位置。&lt;page=M&gt;需要三个心来构建我们的咒语，并从你的丝中清晰地提取花的记忆。&lt;page=S&gt;带来这些心，古老者。让它们跳动，激烈而最终。亲眼看看这个虫子之地被遗忘的力量，然后我们将在拯救中燃烧这些记忆。</entry>
+    <entry name="MAPPER_ITEM_MARKER_B_NAME">环标记</entry>
+    <entry name="GARMOND_AID_ACCEPT">&lt;hpage&gt;前方的战斗可能确实艰难。我接受你们的援助，先生们。&lt;page&gt;Gurrrro！是的！王国中没有力量能抵挡我们的威力！继续前进，姐妹！Zaza和我会紧随其后！</entry>
+    <entry name="MAPPER_ITEM_MAP_HUNTERSNEST_DESC">红壳虫的挖掘路径。它们的储藏和神殿在整个地区频繁出现。这些隧道一定能让它们迅速通过下面的田野。</entry>
+    <entry name="LACE_ABYSS_LAKE_DIVE_CURSED_REPEAT">&lt;hpage&gt;如果我要潜入，并切断这个土地的黑色线索诅咒，我必须首先找到方法来提取其中的入侵者。</entry>
+    <entry name="GREENPRINCE_SIT_MEET">所以我被释放了，尽管我没有请求过援助。&lt;hpage&gt;我不要求感激。钥匙只是适合锁。如果你愿意，留在这里，等待你的壳硬化成地壳。&lt;page&gt;不。我将很快离开。我的道路清晰，我的愿望再次推动我，尽管我试图避免它。&lt;hpage&gt;那么，旅途平安，高大的虫子。我不会再探究。显然你有自己的负担。</entry>
+    <entry name="SHERMA_CORAL_REWAKE">嗯，mrm？哦，再次见面！&lt;page&gt;我本不打算这样打盹。在如此舒适的地方很难保持清醒，不是吗？</entry>
+    <entry name="SHERMA_BONEGATE_MEET">哦，请听我祈祷，请听我歌唱，&lt;br&gt;我的道路在前，但问题是，&lt;br&gt;我无法挤过，哦骨门，&lt;br&gt;所以请醒来，帮忙...哦？</entry>
+    <entry name="SNAILS_ACT3_HEART_HINT_CORAL">&lt;page=M&gt;在那些被风和沙遗忘的洞穴顶端，休息着一位陈旧的统治者，曾经伟大的战士王。&lt;page=M&gt;在他们的巅峰时期，他们和他们的命令曾经以坚硬的爪子掌控着Pharloom的一半。一些虫子喜爱那种力量。大多数则生活在恐惧中。</entry>
+    <entry name="HUNTER_FAN_MEET">哦，妈！给Nuu的甜蜜惊喜！你是成年人，是吗？完全成熟？准备狩猎？&lt;hpage&gt;我当然不是孩子，年轻的虫子。&lt;page&gt;那就完美了！Nuu必须提出一个愿望！为了她，你会寻找Pharloom的许多奇妙虫子并斩杀它们。&lt;page&gt;用你的刀斩杀它们！用你的成熟精神斩杀它们！用你狂野的成年心斩杀它们！&lt;page&gt;你会帮助Nuu吗？你能拿她的卷轴，并用你的斩杀学习填满它的页面吗？</entry>
+    <entry name="GARMOND_MEET">Guurroooo！恶棍！恶魔！是谁敢从他急需的休息中唤醒勇敢的Garmond？&lt;hpage&gt;我无意打扰，虫子先生。我只是路过这些塔楼，想更好地了解这个地方的布局。&lt;page&gt;哼！了解战场？战士的理由！看看你！你的姿态和刀几乎单独宣告了一场战斗。&lt;page&gt;作为最勇敢的骑士，如果直接挑战被提出，荣誉将使高贵的Garmond接受！&lt;page&gt;幸运的是，这似乎不是你的意图。事实上，我自己还在睡掉一些争斗。若我们的会面要求骑士决斗，你将没有运气看到我最好的状态。</entry>
+    <entry name="GRINDLE_SHOP_INTRO">嘿，那么，一个花里胡哨的小虫子像你这样偷偷摸摸地溜进Grindle舒适的小角落是为了什么呢？&lt;page&gt;听说我们这里有些不错的东西，是吧？哦-哈哈！各种美味的好东西都会找到这里，那是肯定的。&lt;hpage&gt;我对你如何获取你的商品毫不关心，盗贼。如果你有值得交易的东西，我可能会舍弃我的念珠。&lt;page&gt;好吧，我们从来不拒绝公平交换，呵呵！现在看看我们有什么...</entry>
+    <entry name="SPRINTMASTER_EXTRA_WIN_POST">现在我将留下来，训练。要知道！虽然我没有更多的奖励可以给予，但欢迎你随时来我的赛道。</entry>
+    <entry name="SETH_GREYMOOR_REPEAT">这些潮湿洞穴里的尖脸虫子喜欢俯冲和玩耍，不是吗？如果我能理解他们美丽的语言就好了...</entry>
+    <entry name="MRMUSH_LOC5">...在井底，你只能向上看。过去对那些向前看的人隐藏着...&lt;page&gt;...那些回声仍然可能引导你。是的，那是真的。对于善良的人来说，武器也可以是朋友...&lt;page&gt;...你如此渴望追随她的脚步。但你为那些后来者留下了什么呢？</entry>
+    <entry name="MAPPER_ITEM_MAP_SHADOW_NAME">胆汁水地图</entry>
+    <entry name="SPRINTMASTER_HERO_WIN_REPEAT">呼... 你总是令人印象深刻... 灵活的小虫子...&lt;page&gt;无论多少次，让我们加速前进！我乐意努力追赶你的轻盈优雅。</entry>
+    <entry name="SHERMA_PILGRIMSREST_TALK1">这个可怜的旅行者发现她的决心在减弱。当我第一次向她问候时，她的声音沙哑得我几乎听不见！&lt;page&gt;不过，这没有什么好担心的。我的歌声会让她从沉睡中醒来！红色少女，加入我的声音，我们将一起唤醒我们的同胞朝圣者！</entry>
+    <entry name="MAPPER_GENERIC_JUDGESTEPS_REPEAT">随着时间的推移，即使这些伟大的阶梯也会被沙子扫去。没有什么是不可移动的。</entry>
+    <entry name="HUNTER_FAN_SPLINTERQUEEN_MEET">哦妈妈！看看这里，小姐长大了！这里有个非常有趣的生物，现在已经碎成了片，但仍然不错！&lt;page&gt;她以树林的形态为身体，头发如苦涩的叶子！聪明，Nuu认为！&lt;hpage&gt;这个生物在这里划定了它的领地，并在我经过时攻击了。&lt;hpage&gt;你不应该久留。她的部落仍然隐藏在树枝之间，伪装并等待攻击。&lt;page&gt;哦哦！所以是你切割的吗？Nuu表示热烈感谢！现在Nuu可以好好检查这个生物，所有黏糊糊的内脏和脆壳！</entry>
+</entries>

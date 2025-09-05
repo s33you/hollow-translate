@@ -1,0 +1,11 @@
+<entries>
+<entry name="GATE_PILGRIM_REMEET_NO_SHRINES">城堡在召唤我们，姐姐！我们站得如此接近。我们只需要那些钟声的祝福，就能看到宏伟之门打开。&lt;hpage&gt;我会唤醒这些钟声，朝圣者。希望你不会等待太久。</entry>
+<entry name="GATE_PILGRIM_REPEAT_NO_SHRINES">只有伟大路径上的圣钟才能开启道路！&lt;page&gt;我们恳求你，旅行者，唤醒钟声，让我们能跨越这最后的门槛。</entry>
+<entry name="GATE_PILGRIM_REMEET_GOT_SHRINES">啊...大门！钟声已经唤醒！沿着整个路径。现在我们只需要音乐，让它们协调！&lt;hpage&gt;我最近学会了通过拨弦丝绸来制作歌曲的艺术，虽然我承认这是一项需要更多练习的技能。&lt;page&gt;哦！哦哦！不要怀疑，姐姐！真诚地演奏。任何音乐都足够甜美！为我们演奏，钟声必定会响起！演奏，我们将歌唱！</entry>
+<entry name="GATE_PILGRIM_REMEET_SHRINES">啊...宏伟之门！钟声已经唤醒！&lt;page&gt;我们恳求你，姐姐。演奏或歌唱，我们将跟随。呼唤路径上的钟声，看到大门打开！</entry>
+<entry name="GATE_PILGRIM_REPEAT_SHRINES">我们恳求你，姐姐。不要再拖延！为我们演奏。呼唤路径上的钟声，看到宏伟之门打开！</entry>
+<entry name="GATE_PILGRIM_MEET">大门...大门！哦，城堡的宏伟之门就在我们面前！&lt;page&gt;我们如此接近！哦，门后的伟大者，我们恳求你！开启道路，让我们这些卑微、微不足道的小朝圣者爬入光明中...&lt;hpage&gt;我看不到任何门卫来回应你的请求，朝圣者，虽然我也寻求进入城堡。你听说过开启这个大门的方法吗？&lt;page&gt;啊...武器无法击破它。没有钥匙孔。据说是钟声！路径上的圣钟开启道路！</entry>
+<entry name="GATE_PILGRIM_MEET_NO_SHRINES">&lt;hpage&gt;我经过了几个这样的钟声，朝圣者。我知道如何唤醒它们。告诉我你知道的它们的位置，我将寻找那些仍然沉默的钟声。&lt;page&gt;姐姐？这是你愿意执行的伟大服务！你将给予你的同伴一个多么美妙的礼物。&lt;page&gt;我将急切地告诉你我们听到的神殿及其位置...</entry>
+<entry name="GATE_PILGRIM_MEET_ALT">大门...大门！哦，城堡的宏伟之门就在我们面前！&lt;page&gt;我们如此接近！哦，门后的伟大者，我们恳求你！开启道路，让我们这些卑微、微不足道的小朝圣者爬入光明中...&lt;hpage&gt;我看不到任何门卫来回应你的请求，朝圣者，虽然我也会从它的开启中受益。你听说过通过的方法吗？&lt;page&gt;啊...武器无法击破它。没有钥匙孔。据说是钟声！路径上的圣钟开启道路！</entry>
+<entry name="GATE_PILGRIM_MEET_SHRINES">&lt;hpage&gt;在我向上行进的旅途中，我经过了许多古老神殿中的大钟。每一个我都唤醒了，但这个大门仍然关闭。还需要完成什么任务才能让我们通过？&lt;page&gt;钟声已经响起？那么这个神圣的门槛现在可以跨越，因为最后的任务很简单！只有音乐，演奏得公正而真实。音乐将使钟声协调，并看到大门下降。&lt;page&gt;必须由你来领导我们，姐姐！你，带来了这个祝福！演奏或歌唱，我们将跟随。</entry>
+</entries>
