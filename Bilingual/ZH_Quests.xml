@@ -1,0 +1,361 @@
+<entries>
+    <entry name="COURIER_SUPPLIES_ITEM_DESC">沉重的布袋，内含工具、小饰品和医疗用品。&lt;br&gt;&lt;size=70%&gt;Heavy cloth sack containing tools, trinkets and medical aids.&lt;/size&gt;</entry>
+    <entry name="COURIER_SUPPLIES_ITEM_NAME">信使的行囊&lt;br&gt;&lt;size=70%&gt;Courier’s Swag&lt;/size&gt;</entry>
+    <entry name="COURIER_SUPPLIES_ITEM_TARGET_BONEBOTTOM">送达骨底。&lt;br&gt;&lt;size=70%&gt;Deliver to Bone Bottom.&lt;/size&gt;</entry>
+    <entry name="COURIER_SUPPLIES_ITEM_TARGET_FIXER">送至髓地的幸存者营地。&lt;br&gt;&lt;size=70%&gt;Deliver to the Survivors’ Camp in the Marrow.&lt;/size&gt;</entry>
+    <entry name="COURIER_SUPPLIES_ITEM_TARGET_FLEATOPIA">送到跳蚤之地。&lt;br&gt;&lt;size=70%&gt;Deliver to Fleatopia.&lt;/size&gt;</entry>
+    <entry name="COURIER_SUPPLIES_ITEM_TARGET_PILGRIMSREST">送达朝圣者之休。&lt;br&gt;&lt;size=70%&gt;Deliver to Pilgrim’s Rest.&lt;/size&gt;</entry>
+    <entry name="COURIER_SUPPLIES_ITEM_TARGET_SONGCLAVE">送到歌咏之地。&lt;br&gt;&lt;size=70%&gt;Deliver to Songclave.&lt;/size&gt;</entry>
+    <entry name="COURIER_SUPPLIES_MASK_DESC">用于制备和保护骨面具的苍白釉料。&lt;br&gt;&lt;size=70%&gt;Pale glaze used in the preparation and protection of bone masks.&lt;/size&gt;</entry>
+    <entry name="COURIER_SUPPLIES_MASK_NAME">液体漆&lt;br&gt;&lt;size=70%&gt;Liquid Lacquer&lt;/size&gt;</entry>
+    <entry name="COURIER_SUPPLIES_MEAT_DESC">来源不明的肥肉。一旦准备好，如果不妥善储存，很快就会变质。&lt;br&gt;&lt;size=70%&gt;Fatty meat of indeterminate origin. Once prepared it will quickly spoil if not stored properly.&lt;/size&gt;</entry>
+    <entry name="COURIER_SUPPLIES_MEAT_NAME">信使的肉片&lt;br&gt;&lt;size=70%&gt;Courier’s Rasher&lt;/size&gt;</entry>
+    <entry name="COURIER_SUPPLIES_MEAT_TARGET_GOURMAND">送至合唱厅的梅尔格温。&lt;br&gt;&lt;size=70%&gt;Deliver to Mergwin in Choral Chambers.&lt;/size&gt;</entry>
+    <entry name="COURIER_SUPPLIES_MEAT_TARGET_MASK">送至费山的面具匠。&lt;br&gt;&lt;size=70%&gt;Deliver to Mask Maker on Mount Fay.&lt;/size&gt;</entry>
+    <entry name="COURIER_SUPPLIES_MEAT_TARGET_SLAVE">交给罪人之路的斯蒂克斯。&lt;br&gt;&lt;size=70%&gt;Deliver to Styx of Sinner’s Road.&lt;/size&gt;</entry>
+    <entry name="COURIER_SUPPLIES_SLAVE_DESC">脆弱的卵，内含一只年轻的食丝者女王。虽然女王无法自行收集丝线，但经过时间和照料，可以培养出更多的食丝者。&lt;br&gt;&lt;size=70%&gt;Fragile egg containing a young Silkeater Queen. Though the Queen cannot gather Silk itself, with time and care it could be raised to breed more Silkeaters.&lt;/size&gt;</entry>
+    <entry name="COURIER_SUPPLIES_SLAVE_NAME">女王之卵&lt;br&gt;&lt;size=70%&gt;Queen’s Egg&lt;/size&gt;</entry>
+    <entry name="GARMOND_BLACK_THREADED_DESC">在爆破阶梯钟道附近寻找那只受困的虫子。&lt;br&gt;&lt;size=70%&gt;Seek out the distressed bug near the Blasted Steps Bellway.&lt;/size&gt;</entry>
+    <entry name="GARMOND_BLACK_THREADED_LOC">钟心居民&lt;br&gt;&lt;size=70%&gt;Residents of Bellhart&lt;/size&gt;</entry>
+    <entry name="GARMOND_BLACK_THREADED_NAME">英雄的召唤&lt;br&gt;&lt;size=70%&gt;Hero’s Call&lt;/size&gt;</entry>
+    <entry name="GARMOND_BLACK_THREADED_WALL">在大沙阶顶的钟道附近听到一只困扰的虫子在呼救。难道没有人来帮助这个可怜的家伙吗？&lt;br&gt;&lt;size=70%&gt;A distressed bug was heard calling for help near the Bellway atop the great sandy steps. Will no one come to the sad wretch’s aid?&lt;/size&gt;</entry>
+    <entry name="INV_TOGGLE_COMPLETED_OFF">隐藏已完成&lt;br&gt;&lt;size=70%&gt;Hide Completed&lt;/size&gt;</entry>
+    <entry name="INV_TOGGLE_COMPLETED_ON">显示已完成&lt;br&gt;&lt;size=70%&gt;Show Completed&lt;/size&gt;</entry>
+    <entry name="ITEM_EXTRACTOR_PINS_DESC">坚硬锻造的脊柱，旨在用于重型机械，能够穿透最坚硬的外壳。&lt;br&gt;&lt;size=70%&gt;Hard forged spines, intended for use in heavy machinery and able to pierce through even the toughest shell.&lt;/size&gt;</entry>
+    <entry name="ITEM_EXTRACTOR_PINS_NAME">钢刺&lt;br&gt;&lt;size=70%&gt;Steel Spines&lt;/size&gt;</entry>
+    <entry name="MQ_BELLSHRINES_DESC">唤醒遍布大地的古老钟声。&lt;br&gt;&lt;size=70%&gt;Awaken the old bells throughout the lands.&lt;/size&gt;</entry>
+    <entry name="MQ_BELLSHRINES_DESC_READY">返回大门并打开通往城堡的道路。&lt;br&gt;&lt;size=70%&gt;Return to the Grand Gate and open the way to the Citadel.&lt;/size&gt;</entry>
+    <entry name="MQ_BELLSHRINES_LOC">Pharloom</entry>
+    <entry name="MQ_BELLSHRINES_NAME">宏伟之门&lt;br&gt;&lt;size=70%&gt;Grand Gate&lt;/size&gt;</entry>
+    <entry name="MQ_BLACKTHREAD_0_DESC">揭示法鲁姆的命运。&lt;br&gt;&lt;size=70%&gt;Discover the fate of Pharloom.&lt;/size&gt;</entry>
+    <entry name="MQ_BLACKTHREAD_0_NAME">陨落之后&lt;br&gt;&lt;size=70%&gt;After the Fall&lt;/size&gt;</entry>
+    <entry name="MQ_BLACKTHREAD_1_DESC">在骨底旁的废弃教堂面对看护者及其家人。&lt;br&gt;&lt;size=70%&gt;Confront the Caretaker and his family in the Ruined Chapel beside Bone Bottom.&lt;/size&gt;</entry>
+    <entry name="MQ_BLACKTHREAD_1_NAME">等待终结&lt;br&gt;&lt;size=70%&gt;Awaiting the End&lt;/size&gt;</entry>
+    <entry name="MQ_BLACKTHREAD_2_DESC">到达深渊中黑色线头的源头。&lt;br&gt;&lt;size=70%&gt;Reach the source of the black threads within the Abyss.&lt;/size&gt;</entry>
+    <entry name="MQ_BLACKTHREAD_2_NAME">黑暗深渊&lt;br&gt;&lt;size=70%&gt;The Dark Below&lt;/size&gt;</entry>
+    <entry name="MQ_BLACKTHREAD_3_DESC">逃离深渊。&lt;br&gt;&lt;size=70%&gt;Escape the Abyss.&lt;/size&gt;</entry>
+    <entry name="MQ_BLACKTHREAD_3_NAME">重返法鲁姆&lt;br&gt;&lt;size=70%&gt;Return to Pharloom&lt;/size&gt;</entry>
+    <entry name="MQ_BLACKTHREAD_4_DESC">返回骨底旁边废弃教堂的蜗牛萨满那里。&lt;br&gt;&lt;size=70%&gt;Return to the Snail Shamans in the Ruined Chapel beside Bone Bottom.&lt;/size&gt;</entry>
+    <entry name="MQ_BLACKTHREAD_4_NAME">法术探索者&lt;br&gt;&lt;size=70%&gt;Spell Seeker&lt;/size&gt;</entry>
+    <entry name="MQ_BLACKTHREAD_5_DESC">激活并获取法鲁姆的古老之心。&lt;br&gt;&lt;size=70%&gt;Enliven and acquire the old hearts of Pharloom.&lt;/size&gt;</entry>
+    <entry name="MQ_BLACKTHREAD_5_DESC_END">将旧心脏带到骨底旁的废弃教堂中的蜗牛萨满处。&lt;br&gt;&lt;size=70%&gt;Bring the old hearts to the Snail Shamans in the Ruined Chapel beside Bone Bottom.&lt;/size&gt;</entry>
+    <entry name="MQ_BLACKTHREAD_5_NAME">古老之心&lt;br&gt;&lt;size=70%&gt;The Old Hearts&lt;/size&gt;</entry>
+    <entry name="MQ_BLACKTHREAD_6_DESC">潜入虚空，解放法鲁姆。&lt;br&gt;&lt;size=70%&gt;Dive into the void and cut Pharloom free.&lt;/size&gt;</entry>
+    <entry name="MQ_BLACKTHREAD_6_NAME">最后的潜水&lt;br&gt;&lt;size=70%&gt;Last Dive&lt;/size&gt;</entry>
+    <entry name="MQ_CITADEL_ASCENT_DESC">攀登城堡，面对那个困扰法鲁姆之地的人。&lt;br&gt;&lt;size=70%&gt;Scale the Citadel and confront the one who haunts the lands of Pharloom.&lt;/size&gt;</entry>
+    <entry name="MQ_CITADEL_ASCENT_DESC_LIFT">升至城堡之上，面对困扰法鲁姆之地的幽灵。&lt;br&gt;&lt;size=70%&gt;Rise above the Citadel and confront the one who haunts the lands of Pharloom.&lt;/size&gt;</entry>
+    <entry name="MQ_CITADEL_ASCENT_DESC_MELODY">学习三重旋律，开启通往城堡顶峰的道路。&lt;br&gt;&lt;size=70%&gt;Learn the Threefold Melody and open the path to the Citadel’s crest.&lt;/size&gt;</entry>
+    <entry name="MQ_CITADEL_ASCENT_DESC_MELODY_COMPLETABLE">在城堡中心的雕像前演奏三重旋律。&lt;br&gt;&lt;size=70%&gt;Play the Threefold Melody before the statues at the Citadel’s heart.&lt;/size&gt;</entry>
+    <entry name="MQ_CITADEL_ASCENT_DESC_SILK">面对困扰法鲁姆土地的那个人。&lt;br&gt;&lt;size=70%&gt;Confront the one who haunts the lands of Pharloom.&lt;/size&gt;</entry>
+    <entry name="MQ_CITADEL_ASCENT_NAME">法鲁姆之冠&lt;br&gt;&lt;size=70%&gt;Pharloom’s Crown&lt;/size&gt;</entry>
+    <entry name="MQ_CITADEL_ASCENT_NAME_SILK">苍白君主&lt;br&gt;&lt;size=70%&gt;Pale Monarch&lt;/size&gt;</entry>
+    <entry name="MQ_CITADEL_INVESTIGATE_DESC">进入城堡并面对隐藏的虫子。&lt;br&gt;&lt;size=70%&gt;Venture inside the Citadel and confront the veiled bugs.&lt;/size&gt;</entry>
+    <entry name="MQ_CITADEL_INVESTIGATE_NAME">寂静大厅&lt;br&gt;&lt;size=70%&gt;Silent Halls&lt;/size&gt;</entry>
+    <entry name="MQ_CITADEL_SEEKER_DESC">穿越法鲁姆的土地，抵达王国顶峰的堡垒。&lt;br&gt;&lt;size=70%&gt;Ascend through the lands of Pharloom and reach the Citadel at the kingdom’s peak.&lt;/size&gt;</entry>
+    <entry name="MQ_CITADEL_SEEKER_LOC">法鲁姆&lt;br&gt;&lt;size=70%&gt;Pharloom&lt;/size&gt;</entry>
+    <entry name="MQ_CITADEL_SEEKER_NAME">伟大城堡&lt;br&gt;&lt;size=70%&gt;The Great Citadel&lt;/size&gt;</entry>
+    <entry name="MQ_DIVINGBELL_1_DESC">在深港，寻找一种方法潜入法鲁姆之下。&lt;br&gt;&lt;size=70%&gt;In Deep Docks, find a way to descend beneath Pharloom.&lt;/size&gt;</entry>
+    <entry name="MQ_DIVINGBELL_1_NAME">黑暗之下&lt;br&gt;&lt;size=70%&gt;The Dark Below&lt;/size&gt;</entry>
+    <entry name="MQ_DIVINGBELL_2_DESC">在深港寻找帮助，使用潜水钟下潜至法鲁姆之下。&lt;br&gt;&lt;size=70%&gt;Find aid in Deep Docks to access its diving bell and descend beneath Pharloom.&lt;/size&gt;</entry>
+    <entry name="MQ_DIVINGBELL_2_NAME">黑暗深渊&lt;br&gt;&lt;size=70%&gt;The Dark Below&lt;/size&gt;</entry>
+    <entry name="MQ_DIVINGBELL_3_DESC">使用深港的潜水钟下降到法鲁姆之下。&lt;br&gt;&lt;size=70%&gt;Use the diving bell in Deep Docks to descend beneath Pharloom.&lt;/size&gt;</entry>
+    <entry name="MQ_DIVINGBELL_3_NAME">黑暗深渊&lt;br&gt;&lt;size=70%&gt;The Dark Below&lt;/size&gt;</entry>
+    <entry name="MQ_PROMPT_BEGIN">新目标&lt;br&gt;&lt;size=70%&gt;New Objective&lt;/size&gt;</entry>
+    <entry name="MQ_PROMPT_COMPLETE">目标已完成&lt;br&gt;&lt;size=70%&gt;Objective Completed&lt;/size&gt;</entry>
+    <entry name="MQ_PROMPT_PROGRESS">目标已更新&lt;br&gt;&lt;size=70%&gt;Objective Updated&lt;/size&gt;</entry>
+    <entry name="MQ_RESCUE_BELLBEAST_DESC">深入钟道并击败其中的敌对生物。&lt;br&gt;&lt;size=70%&gt;Descend into the bellway and defeat the hostile creature within.&lt;/size&gt;</entry>
+    <entry name="MQ_RESCUE_BELLBEAST_NAME">钟声中的野兽&lt;br&gt;&lt;size=70%&gt;Beast in the Bells&lt;/size&gt;</entry>
+    <entry name="MQ_SILK_SNARE_DESC">攀登城堡，将其君主困在致命的陷阱中。&lt;br&gt;&lt;size=70%&gt;Scale the Citadel and ensnare its monarch in a deadly trap.&lt;/size&gt;</entry>
+    <entry name="MQ_SILK_SNARE_NAME">灵魂陷阱&lt;br&gt;&lt;size=70%&gt;Soul Snare&lt;/size&gt;</entry>
+    <entry name="MQ_THREADSPUN_TOWN_DESC_INV">打破缠绕贝尔哈特镇的丝绸诅咒。&lt;br&gt;&lt;size=70%&gt;Break the silken curse ensnaring the town of Bellhart.&lt;/size&gt;</entry>
+    <entry name="MQ_THREADSPUN_TOWN_LOC">贝尔哈特&lt;br&gt;&lt;size=70%&gt;Bellhart&lt;/size&gt;</entry>
+    <entry name="MQ_THREADSPUN_TOWN_NAME">纺线镇&lt;br&gt;&lt;size=70%&gt;The Threadspun Town&lt;/size&gt;</entry>
+    <entry name="MQ_TYPE_ASCEND">升华&lt;br&gt;&lt;size=70%&gt;Ascend&lt;/size&gt;</entry>
+    <entry name="MQ_TYPE_BELLSHRINES">开放&lt;br&gt;&lt;size=70%&gt;Open&lt;/size&gt;</entry>
+    <entry name="MQ_TYPE_DEFEAT">击败&lt;br&gt;&lt;size=70%&gt;Defeat&lt;/size&gt;</entry>
+    <entry name="MQ_TYPE_DESCEND">下降&lt;br&gt;&lt;size=70%&gt;Descend&lt;/size&gt;</entry>
+    <entry name="MQ_TYPE_DESTROY">摧毁&lt;br&gt;&lt;size=70%&gt;Destroy&lt;/size&gt;</entry>
+    <entry name="MQ_TYPE_INVESTIGATE">搜索&lt;br&gt;&lt;size=70%&gt;Search&lt;/size&gt;</entry>
+    <entry name="MQ_TYPE_SAVE">保存&lt;br&gt;&lt;size=70%&gt;Save&lt;/size&gt;</entry>
+    <entry name="MQ_TYPE_SEEK">寻找&lt;br&gt;&lt;size=70%&gt;Seek&lt;/size&gt;</entry>
+    <entry name="QUESTBOARD_PROMPT">许愿&lt;br&gt;&lt;size=70%&gt;Promise Wish&lt;/size&gt;</entry>
+    <entry name="QUESTBOARD_TITLE">愿望墙&lt;br&gt;&lt;size=70%&gt;Wishwall&lt;/size&gt;</entry>
+    <entry name="QUEST_ANT_TRAPPER_DESC">追踪在深港和远野之间的钟庙附近偷走吉莉纪念品的人。&lt;br&gt;&lt;size=70%&gt;Track the one who stole Gilly’s keepsake near the Bellshrine between Deep Docks and Far Fields.&lt;/size&gt;</entry>
+    <entry name="QUEST_ANT_TRAPPER_DESC_READY">将草娃娃交给贝尔哈特的许愿墙并领取奖励。&lt;br&gt;&lt;size=70%&gt;Turn in the Grass Doll to Bellhart’s wishwall and collect the reward.&lt;/size&gt;</entry>
+    <entry name="QUEST_ANT_TRAPPER_DESC_WALL">一个巨大的红壳偷走了我珍贵的纪念品并消失在田野中！请追赶小偷并找回我的宝物！&lt;br&gt;&lt;size=70%&gt;A huge red-shell stole my precious keepsake and disappeared into the fields! Please chase down the thief and recover my treasure!&lt;/size&gt;</entry>
+    <entry name="QUEST_ANT_TRAPPER_LOC">远野的吉莉&lt;br&gt;&lt;size=70%&gt;Gilly of Far Fields&lt;/size&gt;</entry>
+    <entry name="QUEST_ANT_TRAPPER_TITLE">隐秘猎手&lt;br&gt;&lt;size=70%&gt;The Hidden Hunter&lt;/size&gt;</entry>
+    <entry name="QUEST_BEASTFLY_DESC">在远域追踪并击败野蛮兽蝇。&lt;br&gt;&lt;br&gt;可以通过其壳脱落物和爪痕追踪兽蝇。&lt;br&gt;&lt;size=70%&gt;Track down the Savage Beastfly in the Far Fields and defeat it.&lt;br&gt;&lt;br&gt;The Beastfly can be tracked by its shell sheddings and claw marks.&lt;/size&gt;</entry>
+    <entry name="QUEST_BEASTFLY_DESC_READY">将角片交给钟心的愿望墙并领取奖励。&lt;br&gt;&lt;size=70%&gt;Turn in the Horn Fragment to Bellhart’s wishwall and collect the reward.&lt;/size&gt;</entry>
+    <entry name="QUEST_BEASTFLY_DESC_WALL">哦，野兽飞虫，在下面炙热的荒野中肆虐！愿你不再阻碍善良的朝圣者！愿你被神圣的愤怒击倒！&lt;br&gt;&lt;size=70%&gt;O Beastfly, raging through the scorching wildlands below! May you hinder good pilgrims no longer! May you be struck down by a holy fury!&lt;/size&gt;</entry>
+    <entry name="QUEST_BEASTFLY_LOC">钟心的居民&lt;br&gt;&lt;size=70%&gt;Residents of Bellhart&lt;/size&gt;</entry>
+    <entry name="QUEST_BEASTFLY_TITLE">野蛮兽蝇&lt;br&gt;&lt;size=70%&gt;Savage Beastfly&lt;/size&gt;</entry>
+    <entry name="QUEST_BELLHART_DONATION_CONT_LOC">贝尔哈特的帕沃&lt;br&gt;&lt;size=70%&gt;Pavo of Bellhart&lt;/size&gt;</entry>
+    <entry name="QUEST_BELLHART_DONATION_START_LOC">贝尔哈特的帕沃&lt;br&gt;&lt;size=70%&gt;Pavo of Bellhart&lt;/size&gt;</entry>
+    <entry name="QUEST_BELLHART_LOC">贝尔哈特的居民&lt;br&gt;&lt;size=70%&gt;Residents of Bellhart&lt;/size&gt;</entry>
+    <entry name="QUEST_BELL_HOUSE_CONT_DESC">恢复我们神圣家园的工作几乎完成！愿那些被祝福拥有念珠的人与我们分享，以实现这一神圣目的！&lt;br&gt;&lt;size=70%&gt;The work of restoring our sacred home is almost complete! May those blessed with rosaries share them with us for this holy purpose!&lt;/size&gt;</entry>
+    <entry name="QUEST_BELL_HOUSE_CONT_DESC_INV">捐赠念珠以完成贝尔哈特的重建。&lt;br&gt;&lt;size=70%&gt;Donate rosaries to complete the rebuilding of Bellhart.&lt;/size&gt;</entry>
+    <entry name="QUEST_BELL_HOUSE_CONT_TITLE">钟心的荣耀&lt;br&gt;&lt;size=70%&gt;Bellhart’s Glory&lt;/size&gt;</entry>
+    <entry name="QUEST_BELL_HOUSE_START_DESC">听啊，圣者们！我们的家园已被邪恶清除，但现在我们要恢复它昔日的辉煌！与我们分享你的念珠，让工作开始。&lt;br&gt;&lt;size=70%&gt;Harken, ye holy! Our home has been cleansed of evil, but now we are tasked with restoring its former glory! Share your rosaries with us, that the work may begin.&lt;/size&gt;</entry>
+    <entry name="QUEST_BELL_HOUSE_START_DESC_INV">捐赠念珠以帮助贝尔哈特的重建。&lt;br&gt;&lt;size=70%&gt;Donate rosaries to aid the rebuilding of Bellhart.&lt;/size&gt;</entry>
+    <entry name="QUEST_BELL_HOUSE_START_TITLE">贝尔哈特的复兴&lt;br&gt;&lt;size=70%&gt;Restoration of Bellhart&lt;/size&gt;</entry>
+    <entry name="QUEST_BROLLY_GET_DESC">在远野狩猎霍克斯并收集脊核。&lt;br&gt;&lt;size=70%&gt;Hunt Hokers in the Far Fields and collect Spine Cores.&lt;/size&gt;</entry>
+    <entry name="QUEST_BROLLY_GET_DESC_READY">将脊椎核心交给在远田等待的裁缝。&lt;br&gt;&lt;size=70%&gt;Give the Spine Cores to the Seamstress waiting in Far Fields.&lt;/size&gt;</entry>
+    <entry name="QUEST_BROLLY_GET_LOC">远野的女裁缝&lt;br&gt;&lt;size=70%&gt;Seamstress of Far Fields&lt;/size&gt;</entry>
+    <entry name="QUEST_BROLLY_GET_TITLE">柔韧的脊柱&lt;br&gt;&lt;size=70%&gt;Flexile Spines&lt;/size&gt;</entry>
+    <entry name="QUEST_BROODMOTHER_DESC">追踪石板中的哀嚎生物并杀死它。&lt;br&gt;&lt;br&gt;可以通过它的粘液痕迹来追踪该生物。&lt;br&gt;&lt;size=70%&gt;Track down the wailing creature in the Slab and slay it.&lt;br&gt;&lt;br&gt;The creature can be tracked by its slime trail.&lt;/size&gt;</entry>
+    <entry name="QUEST_BROODMOTHER_DESC_READY">将育母之眼交给颂歌之壁的愿望墙，并领取奖励。&lt;br&gt;&lt;size=70%&gt;Turn in the Broodmother’s Eye to Songclave’s wishwall and collect the reward.&lt;/size&gt;</entry>
+    <entry name="QUEST_BROODMOTHER_DESC_WALL">从城堡旁边的监狱中传来了可怕的哭声。里面到底发生了什么亵渎的事情才会导致如此可怕的声音？&lt;br&gt;&lt;size=70%&gt;Horrible cries have been heard from that prison beside the Citadel. What profanities must be happening within to cause such awful sound?&lt;/size&gt;</entry>
+    <entry name="QUEST_BROODMOTHER_LOC">歌声之巢的居民&lt;br&gt;&lt;size=70%&gt;Residents of Songclave&lt;/size&gt;</entry>
+    <entry name="QUEST_BROODMOTHER_TITLE">哀嚎的母亲&lt;br&gt;&lt;size=70%&gt;The Wailing Mother&lt;/size&gt;</entry>
+    <entry name="QUEST_COURIER_BONEBOTTOM_DESC">将补给品送到骨底的修理工弗里克处。&lt;br&gt;&lt;size=70%&gt;Deliver supplies to the fixer Flick in Bone Bottom.&lt;/size&gt;</entry>
+    <entry name="QUEST_COURIER_BONEBOTTOM_LOC">骨底&lt;br&gt;&lt;size=70%&gt;Bone Bottom&lt;/size&gt;</entry>
+    <entry name="QUEST_COURIER_BONEBOTTOM_NAME">骨底补给&lt;br&gt;&lt;size=70%&gt;Bone Bottom Supplies&lt;/size&gt;</entry>
+    <entry name="QUEST_COURIER_FIXER_DESC">将补给品送到幸存者营地的弗里克。&lt;br&gt;&lt;size=70%&gt;Deliver supplies to Flick at the Survivors’ Camp.&lt;/size&gt;</entry>
+    <entry name="QUEST_COURIER_FIXER_LOC">骨髓&lt;br&gt;&lt;size=70%&gt;The Marrow&lt;/size&gt;</entry>
+    <entry name="QUEST_COURIER_FIXER_NAME">幸存者营地物资&lt;br&gt;&lt;size=70%&gt;Survivor’s Camp Supplies&lt;/size&gt;</entry>
+    <entry name="QUEST_COURIER_FLEATOPIA_DESC">将补给品送到跳蚤之地的跳蚤大师穆什卡那里。&lt;br&gt;&lt;size=70%&gt;Deliver supplies to the Fleamaster Mooshka in Fleatopia.&lt;/size&gt;</entry>
+    <entry name="QUEST_COURIER_FLEATOPIA_LOC">跳蚤乐园&lt;br&gt;&lt;size=70%&gt;Fleatopia&lt;/size&gt;</entry>
+    <entry name="QUEST_COURIER_FLEATOPIA_NAME">跳蚤之乡补给&lt;br&gt;&lt;size=70%&gt;Fleatopia Supplies&lt;/size&gt;</entry>
+    <entry name="QUEST_COURIER_MASKMAKER_DESC">将液体漆送到费山上的面具制作者处。&lt;br&gt;&lt;size=70%&gt;Deliver Liquid Lacquer to the Mask Maker upon Mount Fay.&lt;/size&gt;</entry>
+    <entry name="QUEST_COURIER_MASKMAKER_LOC">Fay山&lt;br&gt;&lt;size=70%&gt;Mount Fay&lt;/size&gt;</entry>
+    <entry name="QUEST_COURIER_MASKMAKER_NAME">液体漆&lt;br&gt;&lt;size=70%&gt;Liquid Lacquer&lt;/size&gt;</entry>
+    <entry name="QUEST_COURIER_PILGRIMSREST_DESC">将物资送到朝圣者休息处的Mort。&lt;br&gt;&lt;size=70%&gt;Deliver supplies to Mort in Pilgrim’s Rest.&lt;/size&gt;</entry>
+    <entry name="QUEST_COURIER_PILGRIMSREST_LOC">朝圣者之息&lt;br&gt;&lt;size=70%&gt;Pilgrim’s Rest&lt;/size&gt;</entry>
+    <entry name="QUEST_COURIER_PILGRIMSREST_NAME">朝圣者的休憩补给&lt;br&gt;&lt;size=70%&gt;Pilgrim’s Rest Supplies&lt;/size&gt;</entry>
+    <entry name="QUEST_COURIER_SLAVE_DESC">将女王的蛋送到罪人之路的斯提克斯。&lt;br&gt;&lt;size=70%&gt;Deliver the Queen’s Egg to Styx of Sinner’s Road.&lt;/size&gt;</entry>
+    <entry name="QUEST_COURIER_SLAVE_LOC">罪人之路&lt;br&gt;&lt;size=70%&gt;Sinner’s Road&lt;/size&gt;</entry>
+    <entry name="QUEST_COURIER_SLAVE_NAME">女王的卵&lt;br&gt;&lt;size=70%&gt;Queen’s Egg&lt;/size&gt;</entry>
+    <entry name="QUEST_COURIER_SONGCLAVE_DESC">将补给品送到歌咏之地的看护者那里。&lt;br&gt;&lt;size=70%&gt;Deliver supplies to the Caretaker in Songclave.&lt;/size&gt;</entry>
+    <entry name="QUEST_COURIER_SONGCLAVE_LOC">歌颂会&lt;br&gt;&lt;size=70%&gt;Songclave&lt;/size&gt;</entry>
+    <entry name="QUEST_COURIER_SONGCLAVE_NAME">歌声之地补给&lt;br&gt;&lt;size=70%&gt;Songclave Supplies&lt;/size&gt;</entry>
+    <entry name="QUEST_CROW_INV_DESC">在灰沼猎杀爬虫并收集它们的破布皮。&lt;br&gt;&lt;size=70%&gt;Hunt Crawbugs in Greymoor and collect their Ragpelt.&lt;/size&gt;</entry>
+    <entry name="QUEST_CROW_INV_DESC_READY">将破布皮交给灰沼的半途之家克雷格。&lt;br&gt;&lt;size=70%&gt;Give the Ragpelt to Creige of the Halfway Home in Greymoor.&lt;/size&gt;</entry>
+    <entry name="QUEST_CROW_LOC">半途之家克雷格&lt;br&gt;&lt;size=70%&gt;Creige of the Halfway Home&lt;/size&gt;</entry>
+    <entry name="QUEST_CROW_PRE_DESC">与灰沼的中途之家克雷格交谈。&lt;br&gt;&lt;size=70%&gt;Speak to Creige of the Halfway Home in Greymoor.&lt;/size&gt;</entry>
+    <entry name="QUEST_CROW_PRE_DESC_WALL">那些该死的爬虫正在弄脏我的屋顶！我想出了一个聪明的解决方案来赶走它们，但我需要一些帮助。如果你适合这项任务，请在中途之家询问。&lt;br&gt;&lt;size=70%&gt;Those blasted crawbugs are fouling up my roof! I’ve come up with a clever solution to keep them away, but I’ll need some help. Enquire at the Halfway Home if you’re fit for the task.&lt;/size&gt;</entry>
+    <entry name="QUEST_CROW_TITLE">爬虫清理&lt;br&gt;&lt;size=70%&gt;Crawbug Clearing&lt;/size&gt;</entry>
+    <entry name="QUEST_DOCTOR_CURSE_CURE_DESC">从罪人之路的克鲁尔和本金那里获取钢脊，以便亚纳比可以移除寄生虫。&lt;br&gt;&lt;size=70%&gt;Acquire Steel Spines from Crull and Benjin in Sinner’s Road so Yarnaby can remove the parasite.&lt;/size&gt;</entry>
+    <entry name="QUEST_DOCTOR_CURSE_CURE_DESC_READY">将钢脊交给灰沼的亚纳比，以便他们可以移除寄生虫。&lt;br&gt;&lt;size=70%&gt;Deliver the Steel Spines to Yarnaby in Greymoor so they can remove the parasite.&lt;/size&gt;</entry>
+    <entry name="QUEST_DOCTOR_CURSE_CURE_LOC">灰沼的亚纳比&lt;br&gt;&lt;size=70%&gt;Yarnaby of Greymoor&lt;/size&gt;</entry>
+    <entry name="QUEST_DOCTOR_CURSE_CURE_NAME">感染行动&lt;br&gt;&lt;size=70%&gt;Infestation Operation&lt;/size&gt;</entry>
+    <entry name="QUEST_EXTRACTOR_B2_DESC_INV">从虫道中的感染生物收集等离子化血液。&lt;br&gt;&lt;br&gt;等离子化血液可以通过完全充能的针瓶工具刺取。&lt;br&gt;&lt;size=70%&gt;Collect Plasmified Blood from infected creatures in the Wormways.&lt;br&gt;&lt;br&gt;Plasmified Blood can be extracted with a fully charged stab from the Needle Phial tool.&lt;/size&gt;</entry>
+    <entry name="QUEST_EXTRACTOR_B2_DESC_READY">将等离子化的血液交给虫道顶端的炼金术士。&lt;br&gt;&lt;size=70%&gt;Give the Plasmified Blood to the Alchemist at the top of the Wormways.&lt;/size&gt;</entry>
+    <entry name="QUEST_EXTRACTOR_B2_NAME">高级炼金术&lt;br&gt;&lt;size=70%&gt;Advanced Alchemy&lt;/size&gt;</entry>
+    <entry name="QUEST_EXTRACTOR_B_DESC_INV">从下虫道的浆液芽中收集浆液。&lt;br&gt;&lt;br&gt;浆液可以通过使用完全充能的针瓶工具从芽中提取。&lt;br&gt;&lt;size=70%&gt;Collect Plasmium from Plasmium buds in the lower Wormways.&lt;br&gt;&lt;br&gt;Plasmium can be extracted from buds using a fully charged stab from the Needle Phial tool.&lt;/size&gt;</entry>
+    <entry name="QUEST_EXTRACTOR_B_DESC_READY">将收集的Plasmium交给Wormways顶端的炼金术士。&lt;br&gt;&lt;size=70%&gt;Give the collected Plasmium to the Alchemist at the top of the Wormways.&lt;/size&gt;</entry>
+    <entry name="QUEST_EXTRACTOR_B_NAME">炼金术士助手&lt;br&gt;&lt;size=70%&gt;Alchemist’s Assistant&lt;/size&gt;</entry>
+    <entry name="QUEST_EXTRACTOR_LOC">虫道的炼金术士齐洛托尔&lt;br&gt;&lt;size=70%&gt;Alchemist Zylotol of the Wormways&lt;/size&gt;</entry>
+    <entry name="QUEST_FINEPINS_DESC_INV">猎杀城堡的持针合唱虫并收集精细针。&lt;br&gt;&lt;size=70%&gt;Hunt pin-wielding choirbugs of the Citadel and collect Fine Pins.&lt;/size&gt;</entry>
+    <entry name="QUEST_FINEPINS_DESC_READY">将精致针交给歌声之巢的许愿墙并领取奖励。&lt;br&gt;&lt;size=70%&gt;Turn in the Fine Pins to Songclave’s wishwall and collect the reward.&lt;/size&gt;</entry>
+    <entry name="QUEST_FINEPINS_DESC_WALL">我们的定居点毫无防备！不能再这样了！当最坏的情况来临时，我们必须做好准备。带给我们合唱虫的针，那些刀刃依然锋利坚固。&lt;br&gt;&lt;size=70%&gt;Our settlement sits defenceless! No more! When the worst comes we must stand ready. Bring us pins of the choirbugs, those blades still sharp and strong.&lt;/size&gt;</entry>
+    <entry name="QUEST_FINEPINS_TITLE">精致针&lt;br&gt;&lt;size=70%&gt;Fine Pins&lt;/size&gt;</entry>
+    <entry name="QUEST_FIXER1_DESC_INV">捐赠贝壳碎片以帮助修复骨底周围的区域。&lt;br&gt;&lt;size=70%&gt;Donate shell shards to aid repairs around Bone Bottom.&lt;/size&gt;</entry>
+    <entry name="QUEST_FIXER1_DESC_WALL">这里有很多修理工作要做，但我需要更多的材料！我只希望能有一些贝壳碎片让我开始工作。我要求不多，对吧？&lt;br&gt;&lt;size=70%&gt;A lotta repairs to be done around here, but I need more materials! All I wish for is some shell shards so I can get to work. Not asking too much, am I?&lt;/size&gt;</entry>
+    <entry name="QUEST_FIXER1_LOC">骨底闪光&lt;br&gt;&lt;size=70%&gt;Flick of Bone Bottom&lt;/size&gt;</entry>
+    <entry name="QUEST_FIXER1_TITLE">骨底修复&lt;br&gt;&lt;size=70%&gt;Bone Bottom Repairs&lt;/size&gt;</entry>
+    <entry name="QUEST_FIXER2_DESC_INV">捐赠贝壳碎片以帮助建造希望的象征。&lt;br&gt;&lt;size=70%&gt;Donate shell shards to aid the construction of an icon of hope.&lt;/size&gt;</entry>
+    <entry name="QUEST_FIXER2_DESC_WALL">对我们朝圣者来说，道路艰难。我想建造一个美丽的希望象征，矗立在骨底旁，欢迎所有即将开始漫长旅程的人。&lt;br&gt;&lt;size=70%&gt;The road is hard for we pilgrims. I want to build a beautiful symbol of hope, to stand beside Bone Bottom and welcome all those who are about to begin their long journey.&lt;/size&gt;</entry>
+    <entry name="QUEST_FIXER2_LOC">骨底闪光&lt;br&gt;&lt;size=70%&gt;Flick of Bone Bottom&lt;/size&gt;</entry>
+    <entry name="QUEST_FIXER2_TITLE">希望的象征&lt;br&gt;&lt;size=70%&gt;An Icon of Hope&lt;/size&gt;</entry>
+    <entry name="QUEST_FIXER3_DESC_INV">捐赠贝壳碎片以帮助桥梁建设。&lt;br&gt;&lt;size=70%&gt;Donate shell shards to aid the building of a bridge.&lt;/size&gt;</entry>
+    <entry name="QUEST_FIXER3_DESC_WALL">我听说有时朝圣者会掉进定居点旁边的大洞里。在旅程开始前就这样结束，真是个糟糕的方式。如果我有材料，我可以建一座桥！&lt;br&gt;&lt;size=70%&gt;I’ve heard tell pilgrims sometimes fall down that big hole beside the settlement. Nasty way to end your journey, before it even begins. I could build a bridge, if I only had the materials!&lt;/size&gt;</entry>
+    <entry name="QUEST_FIXER3_LOC">骨底闪光&lt;br&gt;&lt;size=70%&gt;Flick of Bone Bottom&lt;/size&gt;</entry>
+    <entry name="QUEST_FIXER3_TITLE">救命的桥梁&lt;br&gt;&lt;size=70%&gt;A Lifesaving Bridge&lt;/size&gt;</entry>
+    <entry name="QUEST_FLEAGAMES_DESC">在所有跳蚤游戏中取得高分并成为总冠军。&lt;br&gt;&lt;size=70%&gt;Achieve the high score in all Flea Games and become the Grand Champion.&lt;/size&gt;</entry>
+    <entry name="QUEST_FLEAGAMES_DESC_READY">与跳蚤大师穆什卡交谈并开始最后的仪式。&lt;br&gt;&lt;size=70%&gt;Speak to Fleamaster Mooshka and commence the final ceremony.&lt;/size&gt;</entry>
+    <entry name="QUEST_FLEAGAMES_LOC">跳蚤之乡的穆什卡&lt;br&gt;&lt;size=70%&gt;Mooshka of Fleatopia&lt;/size&gt;</entry>
+    <entry name="QUEST_FLEAGAMES_PRE_DESC">与跳蚤乐园的跳蚤大师穆什卡对话。&lt;br&gt;&lt;size=70%&gt;Speak to Fleamaster Mooshka of Fleatopia.&lt;/size&gt;</entry>
+    <entry name="QUEST_FLEAGAMES_PRE_DESC_WALL">正如很久以前所警告的，黑暗时代已经来临。还有最后一幕要上演。与我们在曾经被称为跳蚤之地的地方会面。&lt;br&gt;&lt;size=70%&gt;As was warned long ago, the black times have come. There is one last act to perform. Meet us at what was once called Fleatopia.&lt;/size&gt;</entry>
+    <entry name="QUEST_FLEAGAMES_TITLE">终焉的狂喜&lt;br&gt;&lt;size=70%&gt;Ecstasy of the End&lt;/size&gt;</entry>
+    <entry name="QUEST_FLEAS_DESC">在法鲁姆的土地上寻找跳蚤，并引导它们到跳蚤大篷车。&lt;br&gt;&lt;size=70%&gt;Seek fleas across the lands of Pharloom and guide them to the Flea Caravan.&lt;/size&gt;</entry>
+    <entry name="QUEST_FLEAS_DESC_READY">返回跳蚤商队的跳蚤大师穆什卡，在骨髓中。&lt;br&gt;&lt;size=70%&gt;Return to Fleamaster Mooshka of the Flea Caravan, in the Marrow.&lt;/size&gt;</entry>
+    <entry name="QUEST_FLEAS_LOC">跳蚤商队的穆什卡&lt;br&gt;&lt;size=70%&gt;Mooshka of the Flea Caravan&lt;/size&gt;</entry>
+    <entry name="QUEST_FLEAS_PRE_DESC">在骨髓中与跳蚤商队的Mooshka交谈。&lt;br&gt;&lt;size=70%&gt;Speak to Fleamaster Mooshka of the Flea Caravan, in the Marrow.&lt;/size&gt;</entry>
+    <entry name="QUEST_FLEAS_PRE_DESC_WALL">我是Mooshka，这片土地的谦卑陌生人，也是跳蚤商队的主人！我希望得到帮助，让所有跳蚤可以安全地一起旅行！&lt;br&gt;&lt;size=70%&gt;I am Mooshka, humble stranger to this land and master of the Flea Caravan! I wish for aid, that all fleas may travel safely together!&lt;/size&gt;</entry>
+    <entry name="QUEST_FLEAS_TITLE">失落的跳蚤&lt;br&gt;&lt;size=70%&gt;The Lost Fleas&lt;/size&gt;</entry>
+    <entry name="QUEST_GOURMAND_DESC">收集法鲁姆的稀有美食。&lt;br&gt;&lt;size=70%&gt;Collect rare delicacies of Pharloom.&lt;/size&gt;</entry>
+    <entry name="QUEST_GOURMAND_DESC_READY">将稀有美食送到城堡的餐厅给Mergwin。&lt;br&gt;&lt;size=70%&gt;Deliver the rare delicacies to Mergwin in the dining chamber of the Citadel.&lt;/size&gt;</entry>
+    <entry name="QUEST_GOURMAND_LOC">城堡的梅尔格温&lt;br&gt;&lt;size=70%&gt;Mergwin of the Citadel&lt;/size&gt;</entry>
+    <entry name="QUEST_GOURMAND_TITLE">Pharloom的美味&lt;br&gt;&lt;size=70%&gt;Great Taste of Pharloom&lt;/size&gt;</entry>
+    <entry name="QUEST_HUNTRESS_DESC">使用工具获取各种类型的器官，以便猎女喂养她的后代。&lt;br&gt;&lt;size=70%&gt;Use tools to acquire organs of various types so Huntress may feed her brood.&lt;/size&gt;</entry>
+    <entry name="QUEST_HUNTRESS_DESC_READY">带着器官返回猎人处。&lt;br&gt;&lt;size=70%&gt;Return to Huntress with the organs.&lt;/size&gt;</entry>
+    <entry name="QUEST_HUNTRESS_GIVE_NAME">器官&lt;br&gt;&lt;size=70%&gt;Organs&lt;/size&gt;</entry>
+    <entry name="QUEST_HUNTRESS_LOC">猎人在腐化管道中。&lt;br&gt;&lt;size=70%&gt;Huntress, in the Putrified Ducts.&lt;/size&gt;</entry>
+    <entry name="QUEST_HUNTRESS_NAME">孵化盛宴&lt;br&gt;&lt;size=70%&gt;Broodfeast&lt;/size&gt;</entry>
+    <entry name="QUEST_JOURNAL_DESC">击败法鲁姆的众多生物，填写猎人日志。&lt;br&gt;&lt;size=70%&gt;Defeat the many creatures of Pharloom and fill out the Hunter’s Journal.&lt;/size&gt;</entry>
+    <entry name="QUEST_JOURNAL_DESC_READY">将填写好的猎人日志交给灰沼半途之家里的努乌。&lt;br&gt;&lt;size=70%&gt;Present the filled out Hunter’s Journal to Nuu at the Halfway Home in Greymoor.&lt;/size&gt;</entry>
+    <entry name="QUEST_JOURNAL_LOC">半途之家努&lt;br&gt;&lt;size=70%&gt;Nuu at the Halfway Home&lt;/size&gt;</entry>
+    <entry name="QUEST_JOURNAL_TITLE">法鲁姆的虫子&lt;br&gt;&lt;size=70%&gt;Bugs of Pharloom&lt;/size&gt;</entry>
+    <entry name="QUEST_MOSSBERRY1_DESC">从法鲁姆低地的苔藓覆盖区域收集苔藓莓。&lt;br&gt;&lt;size=70%&gt;Collect Mossberries from the moss-covered areas of Pharloom’s lowlands.&lt;/size&gt;</entry>
+    <entry name="QUEST_MOSSBERRY1_DESC_READY">将苔莓交给苔家德鲁伊。&lt;br&gt;&lt;size=70%&gt;Give the Mossberries to the Druid of Mosshome.&lt;/size&gt;</entry>
+    <entry name="QUEST_MOSSBERRY1_PRE_DESC">与苔藓之家的德鲁伊交谈。&lt;br&gt;&lt;size=70%&gt;Speak to the Druid in Mosshome.&lt;/size&gt;</entry>
+    <entry name="QUEST_MOSSBERRY1_PRE_DESC_WALL">甜味！酸味！苦味！我急需这些！如果你有珍贵的水果，来苔藓之家与我分享你所有的！&lt;br&gt;&lt;size=70%&gt;Sweetness! Sourness! Bitterness! I need it all with hastiness! If you have the precious fruits, come to me in Mosshome and share all you have! &lt;/size&gt;</entry>
+    <entry name="QUEST_MOSSBERRY1_PRE_LOC">苔家之地的德鲁伊&lt;br&gt;&lt;size=70%&gt;Druid of Mosshome&lt;/size&gt;</entry>
+    <entry name="QUEST_MOSSBERRY1_TITLE">采摘浆果&lt;br&gt;&lt;size=70%&gt;Berry Picking&lt;/size&gt;</entry>
+    <entry name="QUEST_MRMUSHROOM_DESC_1">在被君主力量摧毁的教堂下，&lt;br&gt;&lt;size=70%&gt;Under chapel fallen to the monarch’s might,&lt;/size&gt;</entry>
+    <entry name="QUEST_MRMUSHROOM_DESC_2">在坍塌的营地上，面对黑线困境，&lt;br&gt;&lt;size=70%&gt;Over camp collapsed to the black thread plight,&lt;/size&gt;</entry>
+    <entry name="QUEST_MRMUSHROOM_DESC_3">边缘的焦土，贝壳黑而烧焦，&lt;br&gt;&lt;size=70%&gt;Scorched field on edge, shells black and burned,&lt;/size&gt;</entry>
+    <entry name="QUEST_MRMUSHROOM_DESC_4">旋转的塔楼之上，靠近被遗弃的外科医生，&lt;br&gt;&lt;size=70%&gt;Up towers spinning, near the surgeon spurned,&lt;/size&gt;</entry>
+    <entry name="QUEST_MRMUSHROOM_DESC_5">一个对丝绸谎言愤怒的人之笼，&lt;br&gt;&lt;size=70%&gt;Cage of one who raged against the silken lie,&lt;/size&gt;</entry>
+    <entry name="QUEST_MRMUSHROOM_DESC_6">冰霜的堕落之心，翱翔于高空，&lt;br&gt;&lt;size=70%&gt;Fell heart of frost, who soars on high,&lt;/size&gt;</entry>
+    <entry name="QUEST_MRMUSHROOM_DESC_7">摇篮之巅，最后的体能测试，&lt;br&gt;&lt;size=70%&gt;Past cradle’s peak, last test of fitness,&lt;/size&gt;</entry>
+    <entry name="QUEST_MRMUSHROOM_DESC_END">为了让时代流逝，这个蘑菇见证一切。&lt;br&gt;&lt;size=70%&gt;That the age may pass, this shroom its witness.&lt;/size&gt;</entry>
+    <entry name="QUEST_MRMUSHROOM_LOC">法鲁姆&lt;br&gt;&lt;size=70%&gt;Pharloom&lt;/size&gt;</entry>
+    <entry name="QUEST_MRMUSHROOM_TITLE">时代的更迭&lt;br&gt;&lt;size=70%&gt;Passing of the Age&lt;/size&gt;</entry>
+    <entry name="QUEST_PILGRIM_RAGS_DESC_INV">猎杀法鲁姆的幽灵朝圣者，并从他们的尸体上收集朝圣者披肩。&lt;br&gt;&lt;size=70%&gt;Hunt haunted pilgrims of Pharloom and collect Pilgrim Shawls from their bodies.&lt;/size&gt;</entry>
+    <entry name="QUEST_PILGRIM_RAGS_DESC_READY">将朝圣者披肩交给骨底的许愿墙并领取奖励。&lt;br&gt;&lt;size=70%&gt;Turn in the Pilgrim Shawls to Bone Bottom’s wishwall and collect the reward.&lt;/size&gt;</entry>
+    <entry name="QUEST_PILGRIM_RAGS_DESC_WALL">那些在伟大道上徘徊的疯狂而暴力的朝圣者……我们可以在骨底利用他们的披肩。而击倒他们无疑是一种仁慈！&lt;br&gt;&lt;size=70%&gt;Those mad, violent pilgrims who haunt the great path... we could make use of their shawls here in Bone Bottom. And felling them would surely be a mercy!&lt;/size&gt;</entry>
+    <entry name="QUEST_PILGRIM_RAGS_LOC">骨底之地的居民&lt;br&gt;&lt;size=70%&gt;Residents of Bone Bottom&lt;/size&gt;</entry>
+    <entry name="QUEST_PILGRIM_RAGS_TITLE">朝圣者的衣装&lt;br&gt;&lt;size=70%&gt;Garb of the Pilgrims&lt;/size&gt;</entry>
+    <entry name="QUEST_PINSMITHTOOLS_DESC_INV">从城堡中取回苍白油。&lt;br&gt;&lt;size=70%&gt;Retrieve Pale Oil from the Citadel.&lt;/size&gt;</entry>
+    <entry name="QUEST_PINSMITHTOOLS_DESC_READY">将苍白油交给贝尔哈特的普林尼。&lt;br&gt;&lt;size=70%&gt;Give Pale Oil to Plinney of Bellhart.&lt;/size&gt;</entry>
+    <entry name="QUEST_PINSMITHTOOLS_LOC">城堡&lt;br&gt;&lt;size=70%&gt;The Citadel&lt;/size&gt;</entry>
+    <entry name="QUEST_PINSMITHTOOLS_NAME">针匠的油&lt;br&gt;&lt;size=70%&gt;Pinmaster’s Oil&lt;/size&gt;</entry>
+    <entry name="QUEST_PINSTRESS_BATTLE_DESC">在Fay山的风暴侧找到针女，并在战斗中击败她。&lt;br&gt;&lt;size=70%&gt;Find Pinstress on the stormward side of Mount Fay and defeat her in battle.&lt;/size&gt;</entry>
+    <entry name="QUEST_PINSTRESS_BATTLE_LOC">爆破阶梯的针师&lt;br&gt;&lt;size=70%&gt;Pinstress of Blasted Steps&lt;/size&gt;</entry>
+    <entry name="QUEST_PINSTRESS_BATTLE_PRE_DESC">前往爆裂阶地尽头的针女之家，接受她的挑战。&lt;br&gt;&lt;size=70%&gt;Travel to Pinstress’s home at the far edge of Blasted Steps and accept her challenge.&lt;/size&gt;</entry>
+    <entry name="QUEST_PINSTRESS_BATTLE_PRE_DESC_WALL">如果世界真的要结束，我想在战斗中最后一次测试我的针。到我家边缘来接受我的挑战！&lt;br&gt;&lt;size=70%&gt;If the world is truly ending, I would test my pin in combat one last time. Come to my home at border’s edge and accept my challenge!&lt;/size&gt;</entry>
+    <entry name="QUEST_PINSTRESS_BATTLE_TITLE">致命决心&lt;br&gt;&lt;size=70%&gt;Fatal Resolve&lt;/size&gt;</entry>
+    <entry name="QUEST_ROACH_KILL_DESC">猎杀罪人之路的污虫，并从它们的尸体上收集虫肠。&lt;br&gt;&lt;size=70%&gt;Hunt the Muckroaches of Sinner’s Road and collect Roach Guts from their bodies.&lt;/size&gt;</entry>
+    <entry name="QUEST_ROACH_KILL_DESC_READY">将蟑螂内脏交给罪人之路的克鲁尔和本金。&lt;br&gt;&lt;size=70%&gt;Deliver the Roach Guts to Crull and Benjin of Sinner’s Road.&lt;/size&gt;</entry>
+    <entry name="QUEST_ROACH_KILL_LOC">罪人之路的克鲁尔和本金&lt;br&gt;&lt;size=70%&gt;Crull and Benjin of Sinner’s Road&lt;/size&gt;</entry>
+    <entry name="QUEST_ROACH_KILL_TITLE">蟑螂内脏&lt;br&gt;&lt;size=70%&gt;Roach Guts&lt;/size&gt;</entry>
+    <entry name="QUEST_ROCK_ROLLERS_DESC_INV">追踪髓地的燧甲虫，击败它们以收集燧石宝石。&lt;br&gt;&lt;br&gt;燧甲虫可以通过它们的石屑和芳香粪便来追踪。&lt;br&gt;&lt;size=70%&gt;Track down Flintbeetles in the Marrow and defeat them to collect Flintgems.&lt;br&gt;&lt;br&gt;Flintbeetles can be tracked by their stone-sheddings and their aromatic dung.&lt;/size&gt;</entry>
+    <entry name="QUEST_ROCK_ROLLERS_DESC_READY">将燧石宝石交给骨底之地的许愿墙并领取奖励。&lt;br&gt;&lt;size=70%&gt;Turn in the Flintgems to Bone Bottom’s wishwall and collect the reward.&lt;/size&gt;</entry>
+    <entry name="QUEST_ROCK_ROLLERS_DESC_WALL">燧甲虫在骨髓中苏醒。它们腹中生长的宝石提供纯净、恒定的温暖。收获这些珍宝将获得奖励！&lt;br&gt;&lt;size=70%&gt;Flintbeetles have awoken in the Marrow. The gems that grow in their bellies provide a pure, constant warmth. Harvest these treasures and be rewarded!&lt;/size&gt;</entry>
+    <entry name="QUEST_ROCK_ROLLERS_LOC">骨底居民&lt;br&gt;&lt;size=70%&gt;Residents of Bone Bottom&lt;/size&gt;</entry>
+    <entry name="QUEST_ROCK_ROLLERS_TITLE">不稳定的燧甲虫&lt;br&gt;&lt;size=70%&gt;Volatile Flintbeetles&lt;/size&gt;</entry>
+    <entry name="QUEST_RUNTRESS_DESC">使用工具获取各种类型的器官以供小跑者食用。&lt;br&gt;&lt;size=70%&gt;Use tools to acquire organs of various types so Runt may feed.&lt;/size&gt;</entry>
+    <entry name="QUEST_RUNTRESS_DESC_READY">带着器官返回给伦特。&lt;br&gt;&lt;size=70%&gt;Return to Runt with the organs.&lt;/size&gt;</entry>
+    <entry name="QUEST_RUNTRESS_NAME">盛宴&lt;br&gt;&lt;size=70%&gt;Runtfeast&lt;/size&gt;</entry>
+    <entry name="QUEST_SAVE CITYMERCHANT_BRIDGE_LOC">Songclave居民&lt;br&gt;&lt;size=70%&gt;Residents of Songclave&lt;/size&gt;</entry>
+    <entry name="QUEST_SAVE CITYMERCHANT_LOC">Residents of Songclave</entry>
+    <entry name="QUEST_SAVE COURIER_SHORT_LOC">贝尔哈特的弗雷&lt;br&gt;&lt;size=70%&gt;Frey of Bellhart&lt;/size&gt;</entry>
+    <entry name="QUEST_SAVE COURIER_TALL_LOC">贝尔哈特的Tipp&lt;br&gt;&lt;size=70%&gt;Tipp of Bellhart&lt;/size&gt;</entry>
+    <entry name="QUEST_SAVE_CITYMERCHANT_BRIDGE_DESC">寻找商人Jubilana的踪迹，并追踪她的位置。&lt;br&gt;&lt;br&gt;Jubilana最后一次出现在城堡的纪念馆附近。&lt;br&gt;&lt;size=70%&gt;Search for traces of the merchant, Jubilana, and track her location.&lt;br&gt;&lt;br&gt;Jubilana was last seen near the Citadel’s Memorium.&lt;/size&gt;</entry>
+    <entry name="QUEST_SAVE_CITYMERCHANT_BRIDGE_DESC_WALL">我们亲爱的商人离开去城堡的纪念馆搜寻宝藏。她已经离开太久了。请确保她的安全！&lt;br&gt;&lt;size=70%&gt;Our dear merchant left to scavenge treasures from the Citadel’s Memorium. She’s been gone far too long. Please make sure she’s safe!&lt;/size&gt;</entry>
+    <entry name="QUEST_SAVE_CITYMERCHANT_BRIDGE_NAME">失落的商人&lt;br&gt;&lt;size=70%&gt;The Lost Merchant&lt;/size&gt;</entry>
+    <entry name="QUEST_SAVE_CITYMERCHANT_DESC">寻找商人朱比拉娜的踪迹，并追踪她的位置。&lt;br&gt;&lt;br&gt;朱比拉娜最后一次出现在下合唱厅。&lt;br&gt;&lt;size=70%&gt;Search for traces of the merchant, Jubilana, and track her location.&lt;br&gt;&lt;br&gt;Jubilana was last seen in the lower Choral Chambers.&lt;/size&gt;</entry>
+    <entry name="QUEST_SAVE_CITYMERCHANT_DESC_WALL">老商人朝圣者Jubilana被看到在合唱大厅中徘徊，但她从未到达这里。是否有不幸降临于她？&lt;br&gt;&lt;size=70%&gt;The old merchant pilgrim, Jubilana, was seen wandering down in the Choral Chambers, but she never made it up here. Has some foul fortune befallen her?&lt;/size&gt;</entry>
+    <entry name="QUEST_SAVE_CITYMERCHANT_NAME">流浪商人&lt;br&gt;&lt;size=70%&gt;The Wandering Merchant&lt;/size&gt;</entry>
+    <entry name="QUEST_SAVE_COURIER_SHORT_DESC">寻找信使Tipp的踪迹，并追踪他的下落。&lt;br&gt;&lt;br&gt;Tipp最后一次出现在下壳木。&lt;br&gt;&lt;size=70%&gt;Search for traces of the courier, Tipp, and track his location.&lt;br&gt;&lt;br&gt;Tipp was last seen in lower Shellwood.&lt;/size&gt;</entry>
+    <entry name="QUEST_SAVE_COURIER_SHORT_DESC_WALL">我亲爱的小信使最后一次出现在壳木。请，谁能找到提普，把他和他所有珍贵的货物送回家！&lt;br&gt;&lt;size=70%&gt;My dear little courier was last seen in Shellwood. Please, someone find Tipp and send him home, along with all of his precious stock!&lt;/size&gt;</entry>
+    <entry name="QUEST_SAVE_COURIER_SHORT_NAME">我失踪的信使&lt;br&gt;&lt;size=70%&gt;My Missing Courier&lt;/size&gt;</entry>
+    <entry name="QUEST_SAVE_COURIER_TALL_DESC">寻找快递员皮尔的踪迹，并追踪他的所在位置。&lt;br&gt;&lt;br&gt;皮尔最后一次出现是在灰沼下层。&lt;br&gt;&lt;size=70%&gt;Search for traces of the courier, Pill, and track his location.&lt;br&gt;&lt;br&gt;Pill was last seen in lower Greymoor.&lt;/size&gt;</entry>
+    <entry name="QUEST_SAVE_COURIER_TALL_DESC_WALL">需要帮助-帮助快！我兄弟皮尔失踪了，消失在灰沼的某个地方！请帮我找-找他！&lt;br&gt;&lt;size=70%&gt;Need help-help quick! Me brother Pill is gone missing, vanished somewhere in Greymoor! Please, to help me find-find him!&lt;/size&gt;</entry>
+    <entry name="QUEST_SAVE_COURIER_TALL_NAME">我失踪的兄弟&lt;br&gt;&lt;size=70%&gt;My Missing Brother&lt;/size&gt;</entry>
+    <entry name="QUEST_SAVE_SHERMA_DESC">寻找朝圣者谢尔玛的踪迹，并追踪他的行踪。&lt;br&gt;&lt;br&gt;谢尔玛正在前往城堡的白域。&lt;br&gt;&lt;size=70%&gt;Search for traces of the pilgrim, Sherma, and track his location.&lt;br&gt;&lt;br&gt;Sherma was travelling to the Citadel’s Whiteward.&lt;/size&gt;</entry>
+    <entry name="QUEST_SAVE_SHERMA_DESC_WALL">为了我们生病的兄弟姐妹，我将降入神圣的白境寻找治疗用品。如果你能，请加入我！有伴同行会让工作更加愉快。&lt;br&gt;&lt;size=70%&gt;For the sake of our ailing brothers and sisters, I will descend into the holy Whiteward and search for healing supplies. If you are able, please join me! Company will make the work much merrier.&lt;/size&gt;</entry>
+    <entry name="QUEST_SAVE_SHERMA_LOC">歌声之地的谢尔玛&lt;br&gt;&lt;size=70%&gt;Sherma of Songclave&lt;/size&gt;</entry>
+    <entry name="QUEST_SAVE_SHERMA_NAME">伤者的药膏&lt;br&gt;&lt;size=70%&gt;Balm for the Wounded&lt;/size&gt;</entry>
+    <entry name="QUEST_SHAKRA_FINAL_DESC_INV">在胆水中寻找沙克拉及其主人。&lt;br&gt;&lt;br&gt;可以通过她的戒指踪迹追踪沙克拉。&lt;br&gt;&lt;size=70%&gt;Search for Shakra and her master in Bilewater.&lt;br&gt;&lt;br&gt;Shakra can be tracked by her trail of rings.&lt;/size&gt;</entry>
+    <entry name="QUEST_SHAKRA_FINAL_DESC_WALL">持针之子，我在城堡旁边那些受灾的沼泽中嗅到了我主人的新鲜气息。我现在请求你跟随，在小径尽头相会。&lt;br&gt;&lt;size=70%&gt;Child Wielding Needle, I have caught fresh scent of my master in those stricken swamps beside the Citadel. I ask you now to follow, to meet together at trail’s end.&lt;/size&gt;</entry>
+    <entry name="QUEST_SHAKRA_FINAL_LOC">沙克拉&lt;br&gt;&lt;size=70%&gt;Shakra&lt;/size&gt;</entry>
+    <entry name="QUEST_SHAKRA_FINAL_TITLE">旅途的终点&lt;br&gt;&lt;size=70%&gt;Trail’s End&lt;/size&gt;</entry>
+    <entry name="QUEST_SHELL_FLOWER_DESC_INV">从Shellwood的紫色花朵中收集Pollip之心。&lt;br&gt;&lt;size=70%&gt;Collect Pollip Hearts from the purple flowers of Shellwood.&lt;/size&gt;</entry>
+    <entry name="QUEST_SHELL_FLOWER_DESC_READY">将Pollip之心交给Shellwood的Greyroot。&lt;br&gt;&lt;size=70%&gt;Give the Pollip Hearts to Greyroot of Shellwood.&lt;/size&gt;</entry>
+    <entry name="QUEST_SHELL_FLOWER_LOC">壳木的灰根&lt;br&gt;&lt;size=70%&gt;Greyroot of Shellwood&lt;/size&gt;</entry>
+    <entry name="QUEST_SHELL_FLOWER_TITLE">波利普的仪式&lt;br&gt;&lt;size=70%&gt;Rite of the Pollip&lt;/size&gt;</entry>
+    <entry name="QUEST_SHININGCOGS_DESC_INV">在齿轮核心猎杀齿轮工并收集闪亮齿轮。&lt;br&gt;&lt;size=70%&gt;Hunt Cogworks in Cogwork Core and collect Shining Cogs.&lt;/size&gt;</entry>
+    <entry name="QUEST_SHININGCOGS_DESC_READY">将闪亮齿轮交给歌咏之地的许愿墙并领取奖励。&lt;br&gt;&lt;size=70%&gt;Turn in the Shining Cogs to Songclave’s wishwall and collect the reward.&lt;/size&gt;</entry>
+    <entry name="QUEST_SHININGCOGS_DESC_WALL">(闪亮齿轮墙描述)&lt;br&gt;&lt;size=70%&gt;(shining cogs wall desc)&lt;/size&gt;</entry>
+    <entry name="QUEST_SHININGCOGS_TITLE">闪亮齿轮&lt;br&gt;&lt;size=70%&gt;Shining Cogs&lt;/size&gt;</entry>
+    <entry name="QUEST_SHINY_BELL_GOOMBAS_DESC_INV">在钟心上方和下方的钟脉隧道中收集银钟。&lt;br&gt;&lt;size=70%&gt;Collect Silver Bells in the bellvein tunnels above and below Bellhart.&lt;/size&gt;</entry>
+    <entry name="QUEST_SHINY_BELL_GOOMBAS_DESC_READY">将银铃交给贝尔哈特的许愿墙并领取奖励。&lt;br&gt;&lt;size=70%&gt;Turn in the Silver Bells to Bellhart’s wishwall and collect the reward.&lt;/size&gt;</entry>
+    <entry name="QUEST_SHINY_BELL_GOOMBAS_DESC_WALL">仔细搜索钟脉时，有时可以找到稀有的银钟。如果我们能回收一些，这些材料将非常有用！&lt;br&gt;&lt;size=70%&gt;When searching the bellveins carefully, you can sometimes find rare, silver bells. If we can salvage some, the material would be of great use!&lt;/size&gt;</entry>
+    <entry name="QUEST_SHINY_BELL_GOOMBAS_LOC">钟心居民&lt;br&gt;&lt;size=70%&gt;Residents of Bellhart&lt;/size&gt;</entry>
+    <entry name="QUEST_SHINY_BELL_GOOMBAS_TITLE">银铃&lt;br&gt;&lt;size=70%&gt;Silver Bells&lt;/size&gt;</entry>
+    <entry name="QUEST_SKULL_KING_DESC">猎杀骨髓的骷髅暴君。&lt;br&gt;&lt;size=70%&gt;Hunt a Skull Tyrant of the Marrow.&lt;/size&gt;</entry>
+    <entry name="QUEST_SKULL_KING_DESC_READY">将王冠碎片交给骨底的愿望墙并领取奖励。&lt;br&gt;&lt;size=70%&gt;Turn in the Crown Fragment to Bone Bottom’s wishwall and collect the reward.&lt;/size&gt;</entry>
+    <entry name="QUEST_SKULL_KING_DESC_WALL">一个骷髅暴君，骨髓中最令人厌恶的骨质掠食者，正在大路上的洞穴中徘徊。杀死这只野兽，确保我们的安全！&lt;br&gt;&lt;size=70%&gt;A Skull Tyrant, largest of the Marrow’s loathsome boney predators, prowls the caves above the great path. Slay the beast and keep us all safe!&lt;/size&gt;</entry>
+    <entry name="QUEST_SKULL_KING_LOC">骨底的居民&lt;br&gt;&lt;size=70%&gt;Residents of Bone Bottom&lt;/size&gt;</entry>
+    <entry name="QUEST_SKULL_KING_TITLE">可怕的暴君&lt;br&gt;&lt;size=70%&gt;The Terrible Tyrant&lt;/size&gt;</entry>
+    <entry name="QUEST_SONGCLAVE_DONATE_1_DESC_INV">捐赠念珠以支持不断壮大的歌颂会。&lt;br&gt;&lt;size=70%&gt;Donate rosaries to aid the growing Songclave.&lt;/size&gt;</entry>
+    <entry name="QUEST_SONGCLAVE_DONATE_1_DESC_WALL">如果这个地方必须为每个流浪进来的破败虫子提供庇护，我们需要补给和货币。所以如果你在读这篇文章，掏空你的口袋吧！&lt;br&gt;&lt;size=70%&gt;If this place must provide shelter for every ragged bug who wanders in, we’ll need supplies and currency. So if you’re reading this, empty your pockets!&lt;/size&gt;</entry>
+    <entry name="QUEST_SONGCLAVE_DONATE_1_TITLE">建设歌声之巢&lt;br&gt;&lt;size=70%&gt;Building Up Songclave&lt;/size&gt;</entry>
+    <entry name="QUEST_SONGCLAVE_DONATE_2_DESC_INV">捐赠念珠以帮助颂歌之地的居民。&lt;br&gt;&lt;size=70%&gt;Donate rosaries to aid the Songclave’s residents.&lt;/size&gt;</entry>
+    <entry name="QUEST_SONGCLAVE_DONATE_2_DESC_WALL">这些可怜的、迷失的虫子怎么总是找到这里？！每一个都饥饿地哭喊着寻求庇护！我们需要更多的念珠，快把你的口袋掏空。&lt;br&gt;&lt;size=70%&gt;How do all of these wretched, lost bugs keep finding their way here?! Each hungry and squalling for shelter! We need more rosaries, so empty your pockets.&lt;/size&gt;</entry>
+    <entry name="QUEST_SONGCLAVE_DONATE_2_TITLE">强化歌声之地&lt;br&gt;&lt;size=70%&gt;Strengthening Songclave&lt;/size&gt;</entry>
+    <entry name="QUEST_SONGCLAVE_DONATE_LOC">颂歌之壁的看护者&lt;br&gt;&lt;size=70%&gt;Caretaker of Songclave&lt;/size&gt;</entry>
+    <entry name="QUEST_SONGCLAVE_LOC">歌咏之地的居民&lt;br&gt;&lt;size=70%&gt;Residents of Songclave&lt;/size&gt;</entry>
+    <entry name="QUEST_SONGPILGRIM_CLOAKS_DESC_INV">猎杀城堡中的隐蔽合唱虫，并从它们的尸体上收集合唱斗篷。&lt;br&gt;&lt;size=70%&gt;Hunt cloaked choirbugs of the Citadel and collect Choir Cloaks from their bodies.&lt;/size&gt;</entry>
+    <entry name="QUEST_SONGPILGRIM_CLOAKS_DESC_READY">将合唱团的斗篷交给歌声之地的愿望墙并领取奖励。&lt;br&gt;&lt;size=70%&gt;Turn in the Choir Cloaks to Songclave’s wishwall and collect the reward.&lt;/size&gt;</entry>
+    <entry name="QUEST_SONGPILGRIM_CLOAKS_DESC_WALL">在大殿中游荡的幽灵兄弟仍然穿着他们精美的白色斗篷。这个定居点将从他们的保护中大大受益。请为我们取一些来！&lt;br&gt;&lt;size=70%&gt;Our haunted brethren wandering the great halls still wear their fine white cloaks. This settlement would greatly benefit from their protection. Please fetch some for us!&lt;/size&gt;</entry>
+    <entry name="QUEST_SONGPILGRIM_CLOAKS_LOC">歌声之巢的居民&lt;br&gt;&lt;size=70%&gt;Residents of Songclave&lt;/size&gt;</entry>
+    <entry name="QUEST_SONGPILGRIM_CLOAKS_TITLE">合唱团的斗篷&lt;br&gt;&lt;size=70%&gt;Cloaks of the Choir&lt;/size&gt;</entry>
+    <entry name="QUEST_SONG_KNIGHT_DESC">通过他们在歌声之地附近留下的标记追踪第二哨兵。&lt;br&gt;&lt;size=70%&gt;Track the Second Sentinel by their markers left near Songclave.&lt;/size&gt;</entry>
+    <entry name="QUEST_SONG_KNIGHT_DESC_WALL">回应这位哨兵的请求，红衣猎人。在高厅中与其同伴的房间会面。道路将被标记。&lt;br&gt;&lt;size=70%&gt;Attend this Sentinel’s request, Hunter in Red. Meet in halls high, the chamber of its fellows. The way shall be marked.&lt;/size&gt;</entry>
+    <entry name="QUEST_SONG_KNIGHT_LOC">第二哨兵&lt;br&gt;&lt;size=70%&gt;Second Sentinel&lt;/size&gt;</entry>
+    <entry name="QUEST_SONG_KNIGHT_TITLE">最终会面&lt;br&gt;&lt;size=70%&gt;Final Audience&lt;/size&gt;</entry>
+    <entry name="QUEST_SPRINT_KILL_DESC">与疾跑大师斯威夫特竞速，寻找法鲁姆最快的虫子。&lt;br&gt;&lt;size=70%&gt;Race Sprintmaster Swift to discover Pharloom’s fastest bug.&lt;/size&gt;</entry>
+    <entry name="QUEST_SPRINT_KILL_LOC">远域的疾跑大师斯威夫特&lt;br&gt;&lt;size=70%&gt;Sprintmaster Swift of Far Fields&lt;/size&gt;</entry>
+    <entry name="QUEST_SPRINT_KILL_TITLE">法鲁姆最快&lt;br&gt;&lt;size=70%&gt;Fastest in Pharloom&lt;/size&gt;</entry>
+    <entry name="QUEST_SPRINT_PRE_DESC">在远域的最远边界与疾跑大师斯威夫特会面。&lt;br&gt;&lt;size=70%&gt;Meet with Sprintmaster Swift at the furthest border of the Far Fields.&lt;/size&gt;</entry>
+    <entry name="QUEST_SPRINT_PRE_DESC_WALL">你敏捷吗？你快速吗？如果你想证明自己是法鲁姆最快的虫子，请在远域的最远边界与我会面！全速前进！&lt;br&gt;&lt;size=70%&gt;Be you nimble? Be you quick? If you would prove yourself Pharloom’s fastest bug, meet me at the furthest border of the Far Fields! With all haste!&lt;/size&gt;</entry>
+    <entry name="QUEST_STEELSENTINEL_DESC">调查钢铁先知子标记的休息地点以揭示她的附庸位置。&lt;br&gt;&lt;size=70%&gt;Investigate the resting sites marked by Steel Seer Zi to uncover the location of her vassal.&lt;/size&gt;</entry>
+    <entry name="QUEST_STEELSENTINEL_DESC_2">返回钢铁先知子并告知她苏拉的逃脱。&lt;br&gt;&lt;size=70%&gt;Return to Steel Seer Zi and inform her of Sula’s escape.&lt;/size&gt;</entry>
+    <entry name="QUEST_STEELSENTINEL_DESC_READY">调查骨冢旁的仪式场地。&lt;br&gt;&lt;size=70%&gt;Investigate the ritual site beside Bonegrave.&lt;/size&gt;</entry>
+    <entry name="QUEST_STEELSENTINEL_TITLE">失落的附庸&lt;br&gt;&lt;size=70%&gt;A Vassal Lost&lt;/size&gt;</entry>
+    <entry name="QUEST_THREADCORES_DESC">摧毁法鲁姆各处的虚空团块。&lt;br&gt;&lt;size=70%&gt;Destroy Void Masses throughout Pharloom.&lt;/size&gt;</entry>
+    <entry name="QUEST_THREADCORES_DESC_READY">返回贝尔哈特的愿望墙领取奖励。&lt;br&gt;&lt;size=70%&gt;Return to Bellhart’s wishwall to collect the reward.&lt;/size&gt;</entry>
+    <entry name="QUEST_THREADCORES_DESC_WALL">道路上充满了恐怖！那些由外壳和虫子形成的黑色土丘，腐蚀着周围的一切。要是有人能将它们砍倒，让可怜的灵魂安息就好了！&lt;br&gt;&lt;size=70%&gt;Such horror upon the roads! Those black mounds formed of husks and bugs, corrupting everything around. If only someone would cut them down and grant the poor souls their rest!&lt;/size&gt;</entry>
+    <entry name="QUEST_THREADCORES_TITLE">黑暗之心&lt;br&gt;&lt;size=70%&gt;Dark Hearts&lt;/size&gt;</entry>
+    <entry name="QUEST_TROBBIO_2_DESC_INV">返回堡垒的舞台，靠近低语秘室。&lt;br&gt;&lt;size=70%&gt;Return to the Citadel’s Stage, beside the Whispering Vaults.&lt;/size&gt;</entry>
+    <entry name="QUEST_TROBBIO_2_DESC_WALL">在最黑暗的阴影中，一切都变得清晰。法鲁姆正在喘息最后一口气，我们这些剩下的人必须承受它的临终痛苦。来城堡的舞台，让我们一起受苦。&lt;br&gt;&lt;size=70%&gt;In the darkest of shadows, all is made clear. Pharloom draws its final breath, and we few remaining must bear its dying pain. Come to the Citadel’s Stage and let us suffer together.&lt;/size&gt;</entry>
+    <entry name="QUEST_TROBBIO_2_LOC">受折磨者&lt;br&gt;&lt;size=70%&gt;The Tormented One&lt;/size&gt;</entry>
+    <entry name="QUEST_TROBBIO_2_TITLE">痛苦、折磨与悲惨&lt;br&gt;&lt;size=70%&gt;Pain, Anguish and Misery&lt;/size&gt;</entry>
+    <entry name="QUEST_WITCH_CURSE_DESC">束缚扭曲的芽。&lt;br&gt;&lt;size=70%&gt;Bind the Twisted Bud.&lt;/size&gt;</entry>
+    <entry name="QUEST_WITCH_CURSE_LOC"></entry>
+    <entry name="QUEST_WITCH_CURSE_TITLE">重生仪式&lt;br&gt;&lt;size=70%&gt;Rite of Rebirth&lt;/size&gt;</entry>
+    <entry name="Q_SOUL_SNARE_DESC">获取必要的组件以制造强力陷阱。&lt;br&gt;&lt;size=70%&gt;Acquire the necessary components to build a powerful trap.&lt;/size&gt;</entry>
+    <entry name="Q_SOUL_SNARE_DESC_GOT">将收集的组件交给歌声之地的看护人。&lt;br&gt;&lt;size=70%&gt;Give the collected components to the Caretaker of Songclave.&lt;/size&gt;</entry>
+    <entry name="Q_SOUL_SNARE_LOC">歌声之巢的看护者&lt;br&gt;&lt;size=70%&gt;Caretaker of Songclave&lt;/size&gt;</entry>
+    <entry name="Q_SOUL_SNARE_NAME">丝与魂&lt;br&gt;&lt;size=70%&gt;Silk and Soul&lt;/size&gt;</entry>
+    <entry name="Q_SOUL_SNARE_PRE_DESC">在歌声之地与看护者会面。&lt;br&gt;&lt;size=70%&gt;Meet with Caretaker in Songclave.&lt;/size&gt;</entry>
+    <entry name="Q_SOUL_SNARE_PRE_DESC_WALL">喂！我在找那个烦人的钟声响者！你在看这个吗？那就去神龛旁边的顶部。也许我们俩应该聊聊...&lt;br&gt;&lt;size=70%&gt;Oi! I’m wishin’ for that bothersome bellringer! That you readin’ this? Then head up top beside the shrine. Might be we two should have a little chat...&lt;/size&gt;</entry>
+    <entry name="SQ_BLACKTHREAD_5_ANT_DESC">夺取猎人的心。&lt;br&gt;&lt;size=70%&gt;Claim the Hunter’s Heart.&lt;/size&gt;</entry>
+    <entry name="SQ_BLACKTHREAD_5_ANT_DESC_END">猎人的心已从伤歌者卡梅丽塔处索取。&lt;br&gt;&lt;size=70%&gt;The Hunter’s Heart has been claimed from Skarrsinger Karmelita.&lt;/size&gt;</entry>
+    <entry name="SQ_BLACKTHREAD_5_ANT_NAME">荒野之心&lt;br&gt;&lt;size=70%&gt;Heart of the Wild&lt;/size&gt;</entry>
+    <entry name="SQ_BLACKTHREAD_5_CORAL_DESC">获取镶嵌之心。&lt;br&gt;&lt;size=70%&gt;Claim the Encrusted Heart.&lt;/size&gt;</entry>
+    <entry name="SQ_BLACKTHREAD_5_CORAL_DESC_END">从甲壳王卡恩那里夺取了结壳之心。&lt;br&gt;&lt;size=70%&gt;The Encrusted Heart has been claimed from Crust King Khann.&lt;/size&gt;</entry>
+    <entry name="SQ_BLACKTHREAD_5_CORAL_NAME">力量之心&lt;br&gt;&lt;size=70%&gt;Heart of Might&lt;/size&gt;</entry>
+    <entry name="SQ_BLACKTHREAD_5_FLOWER_DESC">获取花粉之心。&lt;br&gt;&lt;size=70%&gt;Claim the Pollen Heart.&lt;/size&gt;</entry>
+    <entry name="SQ_BLACKTHREAD_5_FLOWER_DESC_END">花粉之心已从奈莱丝那里获得。&lt;br&gt;&lt;size=70%&gt;The Pollen Heart has been claimed from Nyleth.&lt;/size&gt;</entry>
+    <entry name="SQ_BLACKTHREAD_5_FLOWER_NAME">森林之心&lt;br&gt;&lt;size=70%&gt;Heart of the Woods&lt;/size&gt;</entry>
+    <entry name="SQ_MELODY_ARCHITECT_DESC">在城堡的机械核心中寻找建筑师的旋律。&lt;br&gt;&lt;size=70%&gt;Search the mechanised core of the Citadel for the melody of the Architects.&lt;/size&gt;</entry>
+    <entry name="SQ_MELODY_ARCHITECT_DESC_GOT">建筑师的旋律已被学会。&lt;br&gt;&lt;size=70%&gt;The Architect’s Melody has been learned.&lt;/size&gt;</entry>
+    <entry name="SQ_MELODY_ARCHITECT_LOC">齿轮核心&lt;br&gt;&lt;size=70%&gt;Cogwork Core&lt;/size&gt;</entry>
+    <entry name="SQ_MELODY_ARCHITECT_NAME">建筑师的旋律&lt;br&gt;&lt;size=70%&gt;Architect’s Melody&lt;/size&gt;</entry>
+    <entry name="SQ_MELODY_ARCHITECT_PROMPT">三重旋律的一部分，托付给勤奋的建筑师。&lt;br&gt;&lt;size=70%&gt;One part of the Threefold Melody, entrusted to the industrious Architects.&lt;/size&gt;</entry>
+    <entry name="SQ_MELODY_CONDUCTOR_DESC">在城堡的镀金高地寻找指挥家的旋律。&lt;br&gt;&lt;size=70%&gt;Search the gilded heights of the Citadel for the melody of the Conductors.&lt;/size&gt;</entry>
+    <entry name="SQ_MELODY_CONDUCTOR_DESC_GOT">指挥家的旋律已被学会。&lt;br&gt;&lt;size=70%&gt;The Conductor’s Melody has been learned.&lt;/size&gt;</entry>
+    <entry name="SQ_MELODY_CONDUCTOR_LOC">高厅&lt;br&gt;&lt;size=70%&gt;High Halls&lt;/size&gt;</entry>
+    <entry name="SQ_MELODY_CONDUCTOR_NAME">指挥家的旋律&lt;br&gt;&lt;size=70%&gt;Conductor’s Melody&lt;/size&gt;</entry>
+    <entry name="SQ_MELODY_CONDUCTOR_PROMPT">三重旋律的一部分，托付给指挥者。&lt;br&gt;&lt;size=70%&gt;One part of the Threefold Melody, entrusted to the Conductors.&lt;/size&gt;</entry>
+    <entry name="SQ_MELODY_LIBRARIAN_DESC">在城堡的隐秘翼寻找地窖守护者的旋律。&lt;br&gt;&lt;size=70%&gt;Search the cloistered wing of the Citadel for the melody of the Vaultkeepers.&lt;/size&gt;</entry>
+    <entry name="SQ_MELODY_LIBRARIAN_LOC">低语之库&lt;br&gt;&lt;size=70%&gt;Whispering Vaults&lt;/size&gt;</entry>
+    <entry name="SQ_MELODY_LIBRARIAN_NAME">库管的旋律&lt;br&gt;&lt;size=70%&gt;Vaultkeeper’s Melody&lt;/size&gt;</entry>
+    <entry name="SQ_MELODY_LIBRARIAN_PROMPT">三重旋律的一部分，交由秘密的保管者保管。&lt;br&gt;&lt;size=70%&gt;One part of the Threefold Melody, entrusted to the secretive Vaultkeepers.&lt;/size&gt;</entry>
+    <entry name="SQ_MELODY_LIBRARIAN_RETURN_DESC">寻找在耳语地窖中播放神圣圆柱的方法。&lt;br&gt;&lt;size=70%&gt;Find a means to play the Sacred Cylinder within the Whispering Vaults.&lt;/size&gt;</entry>
+    <entry name="SQ_MELODY_LIBRARIAN_RETURN_DESC_GOT">金库守护者的旋律已被学会。&lt;br&gt;&lt;size=70%&gt;The Vaultkeeper’s Melody has been learned.&lt;/size&gt;</entry>
+    <entry name="SQ_TYPE_BLACKTHREAD_5">索取&lt;br&gt;&lt;size=70%&gt;Claim&lt;/size&gt;</entry>
+    <entry name="SQ_TYPE_MELODY">学习&lt;br&gt;&lt;size=70%&gt;Learn&lt;/size&gt;</entry>
+    <entry name="TYPE_COURIER_TITLE">快递&lt;br&gt;&lt;size=70%&gt;Delivery&lt;/size&gt;</entry>
+    <entry name="TYPE_DONATE_1_TITLE">捐赠&lt;br&gt;&lt;size=70%&gt;Donate&lt;/size&gt;</entry>
+    <entry name="TYPE_GATHER_1_TITLE">收集&lt;br&gt;&lt;size=70%&gt;Gather&lt;/size&gt;</entry>
+    <entry name="TYPE_HERALD_TITLE">见证&lt;br&gt;&lt;size=70%&gt;Witness&lt;/size&gt;</entry>
+    <entry name="TYPE_HUNT_1_TITLE">狩猎&lt;br&gt;&lt;size=70%&gt;Hunt&lt;/size&gt;</entry>
+    <entry name="TYPE_HUNT_2_TITLE">盛大狩猎&lt;br&gt;&lt;size=70%&gt;Grand Hunt&lt;/size&gt;</entry>
+    <entry name="TYPE_JOURNAL_TITLE">学习&lt;br&gt;&lt;size=70%&gt;Learn&lt;/size&gt;</entry>
+    <entry name="TYPE_SPRINT_TITLE">冲刺&lt;br&gt;&lt;size=70%&gt;Sprint&lt;/size&gt;</entry>
+    <entry name="TYPE_STEELSENTINEL_TITLE">钢铁&lt;br&gt;&lt;size=70%&gt;Steel&lt;/size&gt;</entry>
+    <entry name="TYPE_WAYFARER_1_TITLE">旅人&lt;br&gt;&lt;size=70%&gt;Wayfarer&lt;/size&gt;</entry>
+    <entry name="UI_BOARD_DELIVER_TITLE">交付&lt;br&gt;&lt;size=70%&gt;Deliver&lt;/size&gt;</entry>
+    <entry name="UI_BOARD_DONATE_TITLE">捐赠&lt;br&gt;&lt;size=70%&gt;Donation&lt;/size&gt;</entry>
+    <entry name="UI_BOARD_REWARD_TITLE">奖励&lt;br&gt;&lt;size=70%&gt;Reward&lt;/size&gt;</entry>
+    <entry name="UI_PROMPT_ACCEPT">承诺愿望？&lt;br&gt;&lt;size=70%&gt;Promise Wish?&lt;/size&gt;</entry>
+    <entry name="UI_PROMPT_ACCEPTED">愿望已许&lt;br&gt;&lt;size=70%&gt;Wish Promised&lt;/size&gt;</entry>
+    <entry name="UI_PROMPT_PROGRESS">愿望已更新&lt;br&gt;&lt;size=70%&gt;Wish Updated&lt;/size&gt;</entry>
+    <entry name="UI_TITLE_QUESTS_COMPLETE">已完成&lt;br&gt;&lt;size=70%&gt;Completed&lt;/size&gt;</entry>
+</entries>

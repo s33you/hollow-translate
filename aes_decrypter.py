@@ -1,5 +1,6 @@
 import base64
 import os
+import argparse
 from pathlib import Path
 from Crypto.Cipher import AES
 from Crypto.Util.Padding import unpad, pad
@@ -27,13 +28,24 @@ def aes_decrypt(b64_data):
         return f"解密失败: {str(e)}"
 
 
-def process_text_assets():
+def process_text_assets(source_dir=None, target_dir=None):
     # 获取当前脚本所在目录
     base_path = Path(os.path.dirname(os.path.abspath(__file__)))
     
-    # 源文件夹和目标文件夹
-    source_dir = base_path / "TextAsset"
-    target_dir = base_path / "Decrypted"
+    # 默认文件夹配置
+    DEFAULT_DECRYPT_SOURCE = "TextAsset"
+    DEFAULT_DECRYPT_TARGET = "Decrypted"
+    
+    # 如果没有指定路径，使用默认路径或询问用户
+    if source_dir is None:
+        source_dir = base_path / DEFAULT_DECRYPT_SOURCE
+    else:
+        source_dir = Path(source_dir)
+        
+    if target_dir is None:
+        target_dir = base_path / DEFAULT_DECRYPT_TARGET
+    else:
+        target_dir = Path(target_dir)
     
     # 创建输出目录（如果不存在）
     if not target_dir.exists():
@@ -95,13 +107,24 @@ def aes_encrypt(plaintext):
 
     except Exception as e:
         return f"加密失败: {str(e)}"
-def process_encrypt_files():
+def process_encrypt_files(source_dir=None, target_dir=None):
     # 获取当前脚本所在目录
     base_path = Path(os.path.dirname(os.path.abspath(__file__)))
     
-    # 源文件夹和目标文件夹
-    source_dir = base_path / "Translated"
-    target_dir = base_path / "Encrypted"
+    # 默认文件夹配置
+    DEFAULT_ENCRYPT_SOURCE = "Translated"
+    DEFAULT_ENCRYPT_TARGET = "Encrypted"
+    
+    # 如果没有指定路径，使用默认路径或询问用户
+    if source_dir is None:
+        source_dir = base_path / DEFAULT_ENCRYPT_SOURCE
+    else:
+        source_dir = Path(source_dir)
+        
+    if target_dir is None:
+        target_dir = base_path / DEFAULT_ENCRYPT_TARGET
+    else:
+        target_dir = Path(target_dir)
     
     # 创建输出目录（如果不存在）
     if not target_dir.exists():
@@ -141,26 +164,110 @@ def process_encrypt_files():
     print("\n加密完成!")
     print(f"加密后的文件已保存到: {target_dir}")
 
-# 主程序
-if __name__ == "__main__":
+
+def get_user_input_paths(operation_type):
+    """获取用户输入的路径"""
+    base_path = Path(os.path.dirname(os.path.abspath(__file__)))
+    
+    if operation_type == "decrypt":
+        default_source = base_path / "TextAsset"
+        default_target = base_path / "Decrypted"
+        print(f"\n默认源文件夹: {default_source}")
+        print(f"默认输出文件夹: {default_target}")
+    else:  # encrypt
+        default_source = base_path / "Translated"
+        default_target = base_path / "Encrypted"
+        print(f"\n默认源文件夹: {default_source}")
+        print(f"默认输出文件夹: {default_target}")
+    
+    print("\n按回车键使用默认路径，或输入自定义路径:")
+    
+    # 获取源文件夹路径
+    source_input = input(f"源文件夹路径 (默认: {default_source.name}): ").strip()
+    if source_input:
+        source_dir = Path(source_input)
+        if not source_dir.is_absolute():
+            source_dir = base_path / source_input
+    else:
+        source_dir = default_source
+    
+    # 获取输出文件夹路径
+    target_input = input(f"输出文件夹路径 (默认: {default_target.name}): ").strip()
+    if target_input:
+        target_dir = Path(target_input)
+        if not target_dir.is_absolute():
+            target_dir = base_path / target_input
+    else:
+        target_dir = default_target
+    
+    # 验证源文件夹是否存在
+    if not source_dir.exists():
+        print(f"\n警告: 源文件夹不存在: {source_dir}")
+        create = input("是否创建该文件夹? (y/n): ").strip().lower()
+        if create == 'y':
+            source_dir.mkdir(parents=True, exist_ok=True)
+            print(f"已创建文件夹: {source_dir}")
+        else:
+            print("操作已取消")
+            return None, None
+    
+    return str(source_dir), str(target_dir)
+
+
+def interactive_mode():
+    """交互式模式"""
     print("Hollow Knight 文本资源处理工具")
     print("=" * 40)
     
     while True:
         print("\n请选择操作:")
-        print("1. 解密TextAsset中的文件")
-        print("2. 加密Translated中的文件")
+        print("1. 解密文件 (TextAsset -> Decrypted)")
+        print("2. 加密文件 (Translated -> Encrypted)")
         print("3. 退出")
         
-        choice = input("\n请输入选项 (1-3): ")
+        choice = input("\n请输入选项 (1-3): ").strip()
         
         if choice == "1":
-            process_text_assets()
+            paths = get_user_input_paths("decrypt")
+            if paths[0] and paths[1]:
+                process_text_assets(paths[0], paths[1])
         elif choice == "2":
-            process_encrypt_files()
+            paths = get_user_input_paths("encrypt")
+            if paths[0] and paths[1]:
+                process_encrypt_files(paths[0], paths[1])
         elif choice == "3":
             print("\n感谢使用!")
             break
         else:
             print("\n无效选项，请重新选择")
+
+
+def main():
+    parser = argparse.ArgumentParser(description='Hollow Knight 文本资源加密/解密工具')
+    parser.add_argument('operation', nargs='?', choices=['decrypt', 'encrypt'], 
+                       help='操作类型: decrypt(解密) 或 encrypt(加密)')
+    parser.add_argument('-s', '--source', help='源文件夹路径')
+    parser.add_argument('-t', '--target', help='输出文件夹路径')
+    parser.add_argument('-i', '--interactive', action='store_true', 
+                       help='启动交互式模式')
+    
+    args = parser.parse_args()
+    
+    # 如果没有参数或指定了交互模式，启动交互式界面
+    if not args.operation or args.interactive:
+        interactive_mode()
+        return
+    
+    # 命令行模式
+    if args.operation == 'decrypt':
+        print("开始解密操作...")
+        process_text_assets(args.source, args.target)
+    elif args.operation == 'encrypt':
+        print("开始加密操作...")
+        process_encrypt_files(args.source, args.target)
+
+
+# 主程序
+if __name__ == "__main__":
+    main()
 

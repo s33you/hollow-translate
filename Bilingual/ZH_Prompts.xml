@@ -1,0 +1,151 @@
+<entries>
+    <entry name="ABANDONED_TOWN_DOWN">一个通往下方的小隧道。&lt;br&gt;下到法鲁姆？&lt;br&gt;&lt;size=70%&gt;A small tunnel leading downward.&lt;br&gt;Descend to Pharloom?&lt;/size&gt;</entry>
+    <entry name="ABANDONED_TOWN_UP">一个通往上方的小隧道。&lt;br&gt;升到地表？&lt;br&gt;&lt;size=70%&gt;A small tunnel leading upward.&lt;br&gt;Ascend to the surface?&lt;/size&gt;</entry>
+    <entry name="ACCEPT">接受&lt;br&gt;&lt;size=70%&gt;ACCEPT&lt;/size&gt;</entry>
+    <entry name="ASCEND">上升&lt;br&gt;&lt;size=70%&gt;ASCEND&lt;/size&gt;</entry>
+    <entry name="ATTACK">攻击&lt;br&gt;&lt;size=70%&gt;ATTACK&lt;/size&gt;</entry>
+    <entry name="BELLWAY_UNLOCK_NAME">钟兽&lt;br&gt;&lt;size=70%&gt;Bell Beast&lt;/size&gt;</entry>
+    <entry name="BUTTON_DESC_AIR">在空中&lt;br&gt;&lt;size=70%&gt;in air&lt;/size&gt;</entry>
+    <entry name="BUTTON_DESC_HOLD">按住&lt;br&gt;&lt;size=70%&gt;Hold&lt;/size&gt;</entry>
+    <entry name="BUTTON_DESC_HOLD_FOCUS">按住&lt;br&gt;&lt;size=70%&gt;Hold&lt;/size&gt;</entry>
+    <entry name="BUTTON_DESC_NONE"></entry>
+    <entry name="BUTTON_DESC_PRESS">按下&lt;br&gt;&lt;size=70%&gt;Press&lt;/size&gt;</entry>
+    <entry name="BUTTON_DESC_RELEASE">释放&lt;br&gt;&lt;size=70%&gt;Release&lt;/size&gt;</entry>
+    <entry name="BUTTON_DESC_TAP">轻触&lt;br&gt;&lt;size=70%&gt;Tap&lt;/size&gt;</entry>
+    <entry name="BUTTON_DESC_WALLJUMP">按下&lt;br&gt;&lt;size=70%&gt;Press&lt;/size&gt;</entry>
+    <entry name="CALL">召唤&lt;br&gt;&lt;size=70%&gt;CALL&lt;/size&gt;</entry>
+    <entry name="CHALLENGE">挑战&lt;br&gt;&lt;size=70%&gt;CHALLENGE&lt;/size&gt;</entry>
+    <entry name="CLAIM">领取&lt;br&gt;&lt;size=70%&gt;CLAIM&lt;/size&gt;</entry>
+    <entry name="CONSTRUCT_FARSIGHT">组装远视？&lt;br&gt;&lt;size=70%&gt;Assemble Farsight?&lt;/size&gt;</entry>
+    <entry name="CONSTRUCT_MATERIUM">组装物质？&lt;br&gt;&lt;size=70%&gt;Assemble Materium?&lt;/size&gt;</entry>
+    <entry name="CONSUME">消耗&lt;br&gt;&lt;size=70%&gt;CONSUME&lt;/size&gt;</entry>
+    <entry name="DESCEND">下降&lt;br&gt;&lt;size=70%&gt;DESCEND&lt;/size&gt;</entry>
+    <entry name="DIVE">下潜&lt;br&gt;&lt;size=70%&gt;DIVE&lt;/size&gt;</entry>
+    <entry name="DONATE">捐赠&lt;br&gt;&lt;size=70%&gt;Donate&lt;/size&gt;</entry>
+    <entry name="ENTER">进入&lt;br&gt;&lt;size=70%&gt;ENTER&lt;/size&gt;</entry>
+    <entry name="EXIT">退出&lt;br&gt;&lt;size=70%&gt;EXIT&lt;/size&gt;</entry>
+    <entry name="GET_BELLBEAST_MELODY_1">模仿钟兽的歌声。&lt;br&gt;&lt;size=70%&gt;Mimic the song of the Bell Beast.&lt;/size&gt;</entry>
+    <entry name="GET_BELLBEAST_MELODY_2">召唤小兽并一同返回它们的母亲身边。&lt;br&gt;&lt;size=70%&gt;Summon the Beastlings and return together to their mother.&lt;/size&gt;</entry>
+    <entry name="GET_BROLLY_1">展开斗篷以乘风而行或优雅滑翔。&lt;br&gt;&lt;size=70%&gt;Flare the cloak to ride strong winds or glide gracefully.&lt;/size&gt;</entry>
+    <entry name="GET_BROLLY_2"></entry>
+    <entry name="GET_CHARGESLASH_1">在针上蓄力，然后释放出致命攻击。&lt;br&gt;&lt;size=70%&gt;Charge power in the needle, then release as a deadly attack.&lt;/size&gt;</entry>
+    <entry name="GET_CHARGESLASH_2"></entry>
+    <entry name="GET_DESC_HEART_CLOVER">它跳动得尖锐而清晰。&lt;br&gt;&lt;size=70%&gt;It beats sharp and clear.&lt;/size&gt;</entry>
+    <entry name="GET_DESC_HEART_CORAL">它跳动得深沉而缓慢。&lt;br&gt;&lt;size=70%&gt;It beats deep and slow.&lt;/size&gt;</entry>
+    <entry name="GET_DESC_HEART_FLOWER">它跳动得微弱而快速。&lt;br&gt;&lt;size=70%&gt;It beats faint and fast.&lt;/size&gt;</entry>
+    <entry name="GET_DESC_HEART_HUNTER">它跳动得稳健而有力。&lt;br&gt;&lt;size=70%&gt;It beats steady and strong.&lt;/size&gt;</entry>
+    <entry name="GET_DESC_WHITE_FLOWER_1">从遥远而深邃的记忆中取来的脆弱花朵。&lt;br&gt;&lt;size=70%&gt;Fragile flower taken from a deep and distant memory. &lt;/size&gt;</entry>
+    <entry name="GET_DESC_WHITE_FLOWER_2">它的苍白光芒抵御虚空。&lt;br&gt;&lt;size=70%&gt;Its pale light wards against the void.&lt;/size&gt;</entry>
+    <entry name="GET_DOUBLEJUMP_1">传说中的羽毛，层叠在斗篷中。空中再次跃起。&lt;br&gt;&lt;size=70%&gt;Fabled feather down, layered within the cloak. Leap again while airborne. &lt;/size&gt;</entry>
+    <entry name="GET_DOUBLEJUMP_2">飞跃敌人之上。达到新的高度。从上方攻击。&lt;br&gt;&lt;size=70%&gt;Soar above foes. Reach new heights. Strike from above.&lt;/size&gt;</entry>
+    <entry name="GET_HARPOON_1">将针当作鱼叉抛出，并向其猛烈冲刺。&lt;br&gt;&lt;size=70%&gt;Fling the needle as a harpoon and launch forcefully towards it.&lt;/size&gt;</entry>
+    <entry name="GET_HARPOON_2">丝线将被消耗。攻击敌人以补充丝线。&lt;br&gt;&lt;size=70%&gt;Silk will be expended. Strike enemies to replenish Silk.&lt;/size&gt;</entry>
+    <entry name="GET_ITEM_INTRO1">学会了&lt;br&gt;&lt;size=70%&gt;Learned the&lt;/size&gt;</entry>
+    <entry name="GET_ITEM_INTRO1_SIMPLE">学会了&lt;br&gt;&lt;size=70%&gt;Learned&lt;/size&gt;</entry>
+    <entry name="GET_ITEM_INTRO_BEFRIEND">结交了&lt;br&gt;&lt;size=70%&gt;Befriended the&lt;/size&gt;</entry>
+    <entry name="GET_ITEM_INTRO_EVAHEAL">绑定伊娃的技艺&lt;br&gt;&lt;size=70%&gt;Bound Eva’s Art&lt;/size&gt;</entry>
+    <entry name="GET_ITEM_INTRO_FARSIGHT">构建了&lt;br&gt;&lt;size=70%&gt;Constructed the&lt;/size&gt;</entry>
+    <entry name="GET_ITEM_INTRO_GET">获得&lt;br&gt;&lt;size=70%&gt;Obtained the&lt;/size&gt;</entry>
+    <entry name="GET_ITEM_INTRO_GET_A">获得一个&lt;br&gt;&lt;size=70%&gt;Obtained a&lt;/size&gt;</entry>
+    <entry name="GET_ITEM_INTRO_GET_RECEIVE">收到&lt;br&gt;&lt;size=70%&gt;Received the&lt;/size&gt;</entry>
+    <entry name="GET_ITEM_INTRO_POWERUP">绑定祖传技艺&lt;br&gt;&lt;size=70%&gt;Bound the Ancestral Art&lt;/size&gt;</entry>
+    <entry name="GET_ITEM_INTRO_SILKHEART">消耗了一个&lt;br&gt;&lt;size=70%&gt;Consumed a&lt;/size&gt;</entry>
+    <entry name="GET_ITEM_INTRO_SILKSKILL">绑定丝线技能&lt;br&gt;&lt;size=70%&gt;Bound the Silk Skill&lt;/size&gt;</entry>
+    <entry name="GET_ITEM_INTRO_SILKSKILL_PHANTOM">学会了丝线技能&lt;br&gt;&lt;size=70%&gt;Learned the Silk Skill&lt;/size&gt;</entry>
+    <entry name="GET_MAP_1">查看当前区域的地图。&lt;br&gt;&lt;size=70%&gt;to view a map of the current area.&lt;/size&gt;</entry>
+    <entry name="GET_MAP_2">在菜单的地图页面查看世界的详细地图。&lt;br&gt;&lt;size=70%&gt;View a detailed map of the world in the Map pane of the Menu.&lt;/size&gt;</entry>
+    <entry name="GET_MEMORY_MELODY_1">唤起法鲁姆被遗忘的过去的记忆。&lt;br&gt;&lt;size=70%&gt;Draw out memories of Pharloom’s forgotten past.&lt;/size&gt;</entry>
+    <entry name="GET_MEMORY_MELODY_2"></entry>
+    <entry name="GET_NEEDLE_THROW_1">通过向前投掷针进行攻击。丝线将被消耗。&lt;br&gt;&lt;size=70%&gt;Attack by throwing the needle forward. Silk will be expended.&lt;/size&gt;</entry>
+    <entry name="GET_NEEDOLIN_1">通过在针上串联丝线来演奏古老的旋律。&lt;br&gt;&lt;size=70%&gt;Play ancient melodies by stringing Silk along the needle.&lt;/size&gt;</entry>
+    <entry name="GET_NEEDOLIN_2">丝线将被消耗。攻击敌人以补充丝线。&lt;br&gt;&lt;size=70%&gt;Silk will be expended. Strike enemies to replenish Silk.&lt;/size&gt;</entry>
+    <entry name="GET_PARRY_1">将丝线缠绕在针上以偏转敌人的攻击并立即反击。&lt;br&gt;&lt;size=70%&gt;Bind Silk around the needle to deflect enemy attacks and instantly strike back.&lt;/size&gt;</entry>
+    <entry name="GET_SILKBOMB_1">在敌人身上编织炽热丝线的符文。&lt;br&gt;&lt;size=70%&gt;Weave runes of blazing Silk upon enemies.&lt;/size&gt;</entry>
+    <entry name="GET_SILKDASH_1">在刀刃与丝线的模糊中穿透敌人。&lt;br&gt;&lt;size=70%&gt;Pierce through enemies in a blur of blade and Silk.&lt;/size&gt;</entry>
+    <entry name="GET_SILK_BOSS_NEEDLE">从线中旋转出致命的爪子，寻找敌人。&lt;br&gt;&lt;size=70%&gt;Spin lethal talons from thread that seek out enemies.&lt;/size&gt;</entry>
+    <entry name="GET_SILK_BOSS_NEEDLE_2"></entry>
+    <entry name="GET_SPHERE_1">通过在自身周围挥动丝线风暴进行攻击。&lt;br&gt;&lt;size=70%&gt;Attack by whipping a storm of Silk around oneself.&lt;/size&gt;</entry>
+    <entry name="GET_SPRINT_1">以令人目眩的速度冲刺，超越自身极限。&lt;br&gt;&lt;size=70%&gt;Sprint at blinding speed, beyond one’s natural limits.&lt;/size&gt;</entry>
+    <entry name="GET_SPRINT_2">追逐猎物并跃过长距离。&lt;br&gt;&lt;size=70%&gt;Chase down prey and leap great distances.&lt;/size&gt;</entry>
+    <entry name="GET_SUPERJUMP_1">将针向上抛出并跃至极高处。&lt;br&gt;&lt;size=70%&gt;Fling the needle upwards and launch to tremendous heights.&lt;/size&gt;</entry>
+    <entry name="GET_SUPERJUMP_2">丝线将被消耗。攻击敌人以补充丝线。&lt;br&gt;&lt;size=70%&gt;Silk will be expended. Strike enemies to replenish Silk.&lt;/size&gt;</entry>
+    <entry name="GET_WALLJUMP_1">紧贴陡峭表面并跃起以快速攀升。&lt;br&gt;&lt;size=70%&gt;Cling to sheer surfaces and leap to rapidly scale heights.&lt;/size&gt;</entry>
+    <entry name="GET_WALLJUMP_2"></entry>
+    <entry name="GET_WEAVER_ART">丝线技能可以在菜单的徽章界面中装备。&lt;br&gt;&lt;size=70%&gt;Silk Skills can be equipped in the Crest screen of the Menu.&lt;/size&gt;</entry>
+    <entry name="GIVE">给予&lt;br&gt;&lt;size=70%&gt;GIVE&lt;/size&gt;</entry>
+    <entry name="INSPECT">检查&lt;br&gt;&lt;size=70%&gt;INSPECT&lt;/size&gt;</entry>
+    <entry name="LISTEN">倾听&lt;br&gt;&lt;size=70%&gt;LISTEN&lt;/size&gt;</entry>
+    <entry name="MEMORY_MSG_DESC_SILKHEART_1">恢复了在自身壳内再生丝线的能力。&lt;br&gt;&lt;size=70%&gt;Regained the power to regenerate Silk within one’s shell.&lt;/size&gt;</entry>
+    <entry name="MEMORY_MSG_TITLE_SILKHEART">丝线之心&lt;br&gt;&lt;size=70%&gt;Silk Heart&lt;/size&gt;</entry>
+    <entry name="NO">否&lt;br&gt;&lt;size=70%&gt;No&lt;/size&gt;</entry>
+    <entry name="NOT_ENOUGH_CURRENCY">货币不足&lt;br&gt;&lt;size=70%&gt;Not enough&lt;/size&gt;</entry>
+    <entry name="OPEN">打开&lt;br&gt;&lt;size=70%&gt;OPEN&lt;/size&gt;</entry>
+    <entry name="PLAY">游戏&lt;br&gt;&lt;size=70%&gt;PLAY&lt;/size&gt;</entry>
+    <entry name="PROMPT_ATTACK">攻击&lt;br&gt;&lt;size=70%&gt;Attack&lt;/size&gt;</entry>
+    <entry name="PROMPT_BIND">绑定&lt;br&gt;&lt;size=70%&gt;Bind&lt;/size&gt;</entry>
+    <entry name="PROMPT_BROLLY">漂浮&lt;br&gt;&lt;size=70%&gt;Float&lt;/size&gt;</entry>
+    <entry name="PROMPT_CONDITION_BENCH">在长椅上&lt;br&gt;&lt;size=70%&gt;At Bench&lt;/size&gt;</entry>
+    <entry name="PROMPT_DASH">冲刺&lt;br&gt;&lt;size=70%&gt;Sprint&lt;/size&gt;</entry>
+    <entry name="PROMPT_DJ">空中跳跃&lt;br&gt;&lt;size=70%&gt;Air Jump&lt;/size&gt;</entry>
+    <entry name="PROMPT_HARPOON">鱼叉&lt;br&gt;&lt;size=70%&gt;Harpoon&lt;/size&gt;</entry>
+    <entry name="PROMPT_INTERACT">互动&lt;br&gt;&lt;size=70%&gt;Interact&lt;/size&gt;</entry>
+    <entry name="PROMPT_JUMP">跳跃&lt;br&gt;&lt;size=70%&gt;Jump&lt;/size&gt;</entry>
+    <entry name="PROMPT_LOOK_DOWN">向下看&lt;br&gt;&lt;size=70%&gt;Look Down&lt;/size&gt;</entry>
+    <entry name="PROMPT_NEEDLETHROW">投掷针&lt;br&gt;&lt;size=70%&gt;Throw Needle&lt;/size&gt;</entry>
+    <entry name="PROMPT_NEEDOLIN">针线&lt;br&gt;&lt;size=70%&gt;Needolin&lt;/size&gt;</entry>
+    <entry name="PROMPT_PARRY">格挡&lt;br&gt;&lt;size=70%&gt;Parry&lt;/size&gt;</entry>
+    <entry name="PROMPT_QUICKMAP">查看地图&lt;br&gt;&lt;size=70%&gt;View Map&lt;/size&gt;</entry>
+    <entry name="PROMPT_SKILL">丝线技能&lt;br&gt;&lt;size=70%&gt;Silk Skill&lt;/size&gt;</entry>
+    <entry name="PROMPT_SUPERDASH">鱼叉&lt;br&gt;&lt;size=70%&gt;Harpoon&lt;/size&gt;</entry>
+    <entry name="PROMPT_SUPER_JUMP">超级跳跃&lt;br&gt;&lt;size=70%&gt;Super Jump&lt;/size&gt;</entry>
+    <entry name="PROMPT_USE_CONSUMABLE">打破&lt;br&gt;&lt;size=70%&gt;Break&lt;/size&gt;</entry>
+    <entry name="PROMPT_USE_CONSUMABLE_GRUB">消耗&lt;br&gt;&lt;size=70%&gt;Consume&lt;/size&gt;</entry>
+    <entry name="REQUEST_AID">请求战斗援助？&lt;br&gt;&lt;size=70%&gt;Request aid in battle?&lt;/size&gt;</entry>
+    <entry name="REST">休息&lt;br&gt;&lt;size=70%&gt;REST&lt;/size&gt;</entry>
+    <entry name="SHOP">商店&lt;br&gt;&lt;size=70%&gt;SHOP&lt;/size&gt;</entry>
+    <entry name="SIT">坐下&lt;br&gt;&lt;size=70%&gt;SIT&lt;/size&gt;</entry>
+    <entry name="SLAB_LOCK_A">一个带有“懒惰”标记的锁。&lt;br&gt;&lt;size=70%&gt;A lock with the mark of ‘Indolent’.&lt;/size&gt;</entry>
+    <entry name="SLAB_LOCK_A_READY">使用懒惰之钥？&lt;br&gt;&lt;size=70%&gt;Use Key of Indolent?&lt;/size&gt;</entry>
+    <entry name="SLAB_LOCK_B">一个带有“异教徒”标记的锁。&lt;br&gt;&lt;size=70%&gt;A lock with the mark of ‘Heretic’.&lt;/size&gt;</entry>
+    <entry name="SLAB_LOCK_B_READY">使用异教徒之钥？&lt;br&gt;&lt;size=70%&gt;Use Key of Heretic?&lt;/size&gt;</entry>
+    <entry name="SLAB_LOCK_C">一个带有“叛教者”标记的锁。&lt;br&gt;&lt;size=70%&gt;A lock with the mark of ‘Apostate’.&lt;/size&gt;</entry>
+    <entry name="SLAB_LOCK_C_READY">使用叛教者之钥？&lt;br&gt;&lt;size=70%&gt;Use Key of Apostate?&lt;/size&gt;</entry>
+    <entry name="SLAB_LOCK_D">一个带有“叛教者”标记的锁。&lt;br&gt;&lt;size=70%&gt;A lock with the mark of ‘Apostate’.&lt;/size&gt;</entry>
+    <entry name="SLAB_LOCK_D_READY">使用叛教者之钥？&lt;br&gt;&lt;size=70%&gt;Use Key of Apostate?&lt;/size&gt;</entry>
+    <entry name="SLAB_LOCK_E">一个带有“原罪”标记的锁。&lt;br&gt;&lt;size=70%&gt;A lock with the mark of ‘First Sin’.&lt;/size&gt;</entry>
+    <entry name="SLAB_LOCK_E_READY">使用原罪之钥？&lt;br&gt;&lt;size=70%&gt;Use Key of First Sin?&lt;/size&gt;</entry>
+    <entry name="SPAR_GARMOND">与加尔蒙德决斗？&lt;br&gt;&lt;size=70%&gt;Duel with Garmond?&lt;/size&gt;</entry>
+    <entry name="SPAR_PINSTRESS">挑战针术师？&lt;br&gt;&lt;size=70%&gt;Challenge Pinstress?&lt;/size&gt;</entry>
+    <entry name="SPAR_SHAKRA">与沙克拉决斗？&lt;br&gt;&lt;size=70%&gt;Duel with Shakra?&lt;/size&gt;</entry>
+    <entry name="SPEAK">交谈&lt;br&gt;&lt;size=70%&gt;SPEAK&lt;/size&gt;</entry>
+    <entry name="TAKE">拿取&lt;br&gt;&lt;size=70%&gt;TAKE&lt;/size&gt;</entry>
+    <entry name="TAKE_LIVING">拿取&lt;br&gt;&lt;size=70%&gt;TAKE&lt;/size&gt;</entry>
+    <entry name="TASKLIST_INTRO_1">穿越法鲁姆的土地，抵达王国顶端的城堡。&lt;br&gt;&lt;size=70%&gt;Ascend through the lands of Pharloom to reach the Citadel at the kingdom’s peak.&lt;/size&gt;</entry>
+    <entry name="TASKLIST_INTRO_2">在菜单的任务界面查看目标。&lt;br&gt;&lt;size=70%&gt;View Objectives in the Tasks screen of the Menu.&lt;/size&gt;</entry>
+    <entry name="TASKLIST_INTRO_PREFIX">新目标&lt;br&gt;&lt;size=70%&gt;New Objective&lt;/size&gt;</entry>
+    <entry name="THROW_EQUIP_GENERIC">装备工具&lt;br&gt;&lt;size=70%&gt;Equip Tools&lt;/size&gt;</entry>
+    <entry name="THROW_TOOL_GENERIC">使用工具&lt;br&gt;&lt;size=70%&gt;Use Tool&lt;/size&gt;</entry>
+    <entry name="THROW_TOOL_PIN">投掷针&lt;br&gt;&lt;size=70%&gt;Throw Pin&lt;/size&gt;</entry>
+    <entry name="TOLL_BENCH">一个带有长椅符号的机器。&lt;br&gt;&lt;size=70%&gt;A machine with a symbol of a bench.&lt;/size&gt;</entry>
+    <entry name="TRACK">追踪&lt;br&gt;&lt;size=70%&gt;TRACK&lt;/size&gt;</entry>
+    <entry name="TRADE">交易&lt;br&gt;&lt;size=70%&gt;TRADE&lt;/size&gt;</entry>
+    <entry name="TRAVEL">旅行&lt;br&gt;&lt;size=70%&gt;TRAVEL&lt;/size&gt;</entry>
+    <entry name="TURNIN">上交&lt;br&gt;&lt;size=70%&gt;TURN IN&lt;/size&gt;</entry>
+    <entry name="UI_MSG_DESC_EVAHEAL_1">伊娃的灵魂和力量驻留其中。&lt;br&gt;&lt;size=70%&gt;Eva’s soul and strength reside within.&lt;/size&gt;</entry>
+    <entry name="UI_MSG_DESC_EVAHEAL_2">在长椅上休息时丝线将会再生。&lt;br&gt;&lt;size=70%&gt;Silk will regenerate while resting at a bench.&lt;/size&gt;</entry>
+    <entry name="UI_MSG_DESC_FARSIGHT_1">可以感知世界的状态。&lt;br&gt;&lt;size=70%&gt;The state of the world can be sensed.&lt;/size&gt;</entry>
+    <entry name="UI_MSG_DESC_FARSIGHT_2">完成数量将在菜单中显示。&lt;br&gt;&lt;size=70%&gt;Completion quantities will be displayed in Menus.&lt;/size&gt;</entry>
+    <entry name="UI_MSG_HCOMBO_1_DESC">反复攻击敌人以积累集中力。&lt;br&gt;一旦集中，针的攻击将变得更具杀伤力。&lt;br&gt;&lt;size=70%&gt;Strike enemies repeatedly to build focus.&lt;br&gt;Once focused, needle attacks will become deadlier.&lt;/size&gt;</entry>
+    <entry name="UI_MSG_HCOMBO_1_NAME">猎人&lt;br&gt;&lt;size=70%&gt;Hunter&lt;/size&gt;</entry>
+    <entry name="UI_MSG_HCOMBO_2_DESC">反复攻击敌人以集中注意力，使针的攻击更具杀伤力。&lt;br&gt;通过额外的攻击提高集中力，进一步增加杀伤力。&lt;br&gt;&lt;size=70%&gt;Strike enemies repeatedly to become focused, making needle attacks deadlier.&lt;br&gt;Heighten focus with additional strikes, and further increase lethality.&lt;/size&gt;</entry>
+    <entry name="UI_MSG_HCOMBO_2_NAME">猎人&lt;br&gt;&lt;size=70%&gt;Hunter&lt;/size&gt;</entry>
+    <entry name="UI_MSG_HCOMBO_PREFIX">进化了的徽章&lt;br&gt;&lt;size=70%&gt;Evolved the Crest of&lt;/size&gt;</entry>
+    <entry name="UI_MSG_TITLE_EVAHEAL">精灵之歌&lt;br&gt;&lt;size=70%&gt;Sylphsong&lt;/size&gt;</entry>
+    <entry name="UI_MSG_TITLE_FARSIGHT">远视&lt;br&gt;&lt;size=70%&gt;Farsight&lt;/size&gt;</entry>
+    <entry name="WATCH">观察&lt;br&gt;&lt;size=70%&gt;WATCH&lt;/size&gt;</entry>
+    <entry name="WEAVER_ART_EQUIP">在菜单的徽章界面装备丝线技能。&lt;br&gt;&lt;size=70%&gt;Equip Silk Skills in the Crest screen of the Menu.&lt;/size&gt;</entry>
+    <entry name="WISH_GRANTED">愿望实现&lt;br&gt;&lt;size=70%&gt;Wish Granted&lt;/size&gt;</entry>
+    <entry name="WISH_PROMISED">许下的愿望&lt;br&gt;&lt;size=70%&gt;Wish Promised&lt;/size&gt;</entry>
+    <entry name="YES">是&lt;br&gt;&lt;size=70%&gt;Yes&lt;/size&gt;</entry>
+    <entry name="YESNO_ITEM_MAXED">最大持有量&lt;br&gt;&lt;size=70%&gt;Max Held&lt;/size&gt;</entry>
+</entries>

@@ -1,0 +1,10 @@
+# 排除文件示例
+# 以 # 开头的行是注释，会被忽略
+# 支持通配符模式
+
+
+# 排除特定文件名
+ZH_Error.xml
+ZH_UI.xml
+ZH_MainMenu.xml
+ZH_Achievements.xml

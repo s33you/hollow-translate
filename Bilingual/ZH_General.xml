@@ -1,0 +1,19 @@
+<entries>
+    <entry name="ACT_1_NAME">法鲁姆&lt;br&gt;&lt;size=70%&gt;PHARLOOM&lt;/size&gt;</entry>
+    <entry name="ACT_1_SUPER">第一幕&lt;br&gt;&lt;size=70%&gt;ACT 1&lt;/size&gt;</entry>
+    <entry name="ACT_2_NAME">歌之城堡&lt;br&gt;&lt;size=70%&gt;CITADEL OF SONG&lt;/size&gt;</entry>
+    <entry name="ACT_2_SUPER">第二幕&lt;br&gt;&lt;size=70%&gt;ACT 2&lt;/size&gt;</entry>
+    <entry name="ACT_3_NAME">深渊&lt;br&gt;&lt;size=70%&gt;ABYSS&lt;/size&gt;</entry>
+    <entry name="ACT_3_SUPER">第三幕&lt;br&gt;&lt;size=70%&gt;ACT 3&lt;/size&gt;</entry>
+    <entry name="CONTROL_PROMPT">强烈推荐使用控制器&lt;br&gt;&lt;size=70%&gt;use of a controller is highly recommended&lt;/size&gt;</entry>
+    <entry name="DEMO_END_MESSAGE">感谢您试玩本演示版。&lt;br&gt;&lt;size=70%&gt;Thank you for playing the demo.&lt;/size&gt;</entry>
+    <entry name="GAME_TITLE">空洞骑士：丝之歌&lt;br&gt;&lt;size=70%&gt;Hollow Knight: Silksong&lt;/size&gt;</entry>
+    <entry name="HORNET_NAME">大黄蜂&lt;br&gt;&lt;size=70%&gt;Hornet&lt;/size&gt;</entry>
+    <entry name="PROLOGUE_EXCERPT_01">他们看到你的美丽，如此脆弱而精致，&lt;br&gt;&lt;size=70%&gt;They see your beauty, so frail and fine,&lt;/size&gt;</entry>
+    <entry name="PROLOGUE_EXCERPT_02">他们看到你的安宁，由信仰和辛劳编织而成，&lt;br&gt;&lt;size=70%&gt;They see your peace, woven of faith and toil,&lt;/size&gt;</entry>
+    <entry name="PROLOGUE_EXCERPT_03">他们忘记了你的心，沉睡于奴役之中，&lt;br&gt;&lt;size=70%&gt;They forget your heart, bound in slumber and servitude,&lt;/size&gt;</entry>
+    <entry name="PROLOGUE_EXCERPT_04">当你醒来时，他们将看到你的真相，&lt;br&gt;&lt;size=70%&gt;When you wake they shall see your truth, &lt;/size&gt;</entry>
+    <entry name="PROLOGUE_EXCERPT_05">一只野兽的本性暴露无遗。&lt;br&gt;&lt;size=70%&gt;A beast’s nature bare to all.&lt;/size&gt;</entry>
+    <entry name="PROLOGUE_EXCERPT_AUTHOR">- 摘自指挥家罗米诺的《法鲁姆的愚行》&lt;br&gt;&lt;size=70%&gt;- From ‘Pharloom’s Folly’ by the Conductor Romino&lt;/size&gt;</entry>
+    <entry name="SAVE_WARNING">本游戏会在特定点自动保存数据。&lt;br&gt;请勿在显示此符号时关闭软件。&lt;br&gt;&lt;size=70%&gt;This game saves data automatically at certain points.&lt;br&gt;Please do not turn off the software while this symbol is displayed.&lt;/size&gt;</entry>
+</entries>

@@ -1,0 +1,115 @@
+<entries>
+    <entry name="CREDITS_CHARVOICES">角色配音&lt;br&gt;&lt;size=70%&gt;Character Voices&lt;/size&gt;</entry>
+    <entry name="CREDITS_CHARVOICES_ADDITIONAL">额外角色配音&lt;br&gt;&lt;size=70%&gt;Additional Character Voices&lt;/size&gt;</entry>
+    <entry name="CREDITS_CHARVOICES_NAMES_L">Ditte Wad Andersen&lt;br&gt;Adam Atkins&lt;br&gt;Eric Barone&lt;br&gt;Tyler Bartley&lt;br&gt;Beau Fitzgerald&lt;br&gt;Matthew Fitzgerald&lt;br&gt;Nassim “Simo” Gebrail&lt;br&gt;Matthew Griffin&lt;br&gt;Lillian Hollitt&lt;br&gt;Lauren Koopowitz</entry>
+    <entry name="CREDITS_CHARVOICES_NAMES_R">Anna Lili&lt;br&gt;Monte Masi&lt;br&gt;Lex Pellen&lt;br&gt;Thomas Pellen&lt;br&gt;Victoria Pellen&lt;br&gt;Zara Pellen&lt;br&gt;Ned Rogers&lt;br&gt;Shalulu&lt;br&gt;Peter Yong&lt;br&gt;Benjamin Zarb</entry>
+    <entry name="CREDITS_CHARVOICE_HORNET">黄蜂&lt;br&gt;&lt;size=70%&gt;Hornet&lt;/size&gt;</entry>
+    <entry name="CREDITS_CHARVOICE_HORNET_NAME">Makoto Koji</entry>
+    <entry name="CREDITS_CHARVOICE_LACE">蕾丝&lt;br&gt;&lt;size=70%&gt;Lace&lt;/size&gt;</entry>
+    <entry name="CREDITS_CHARVOICE_LACE_NAME">Mitsuki Hashimoto</entry>
+    <entry name="CREDITS_CHARVOICE_TROBBIO_AND">和&lt;br&gt;&lt;size=70%&gt;and&lt;/size&gt;</entry>
+    <entry name="CREDITS_CHARVOICE_TROBBIO_NAME">Matthew Trobbiani</entry>
+    <entry name="CREDITS_CHARVOICE_TROBBIO_TITLE">饰演 Trobbio&lt;br&gt;&lt;size=70%&gt;as Trobbio&lt;/size&gt;</entry>
+    <entry name="CREDITS_CHAR_DESIGN_ADDIT">额外角色设计&lt;br&gt;&lt;size=70%&gt;Additional Character Design&lt;/size&gt;</entry>
+    <entry name="CREDITS_CHAR_DESIGN_ADDIT_NAME">Makoto Koji</entry>
+    <entry name="CREDITS_CONGRATS">恭喜&lt;br&gt;&lt;size=70%&gt;Congratulations&lt;/size&gt;</entry>
+    <entry name="CREDITS_CONGRATS_BODY">在黑暗和危险中你坚持不懈。&lt;br&gt;感谢你探索《空洞骑士：丝之歌》的世界。&lt;br&gt;让我们在前方的道路上再次相见。&lt;br&gt;&lt;size=70%&gt;Through the darkness and dangers you perservered. &lt;br&gt;  Thank you for exploring the world of Hollow Knight: Silksong.&lt;br&gt; Let’s meet again on the road ahead.&lt;/size&gt;</entry>
+    <entry name="CREDITS_CONGRATS_BODY_PERMA">你表现出色，证明了你拥有钢铁之魂。&lt;br&gt;感谢你花时间探索并征服《空洞骑士：丝之歌》的世界。&lt;br&gt;我们将在新的挑战中再次相见...&lt;br&gt;&lt;size=70%&gt;You played masterfully and proved you have a Steel Soul.&lt;br&gt;Thank you for taking the time to explore and conquer the world of&lt;br&gt;Hollow Knight: Silksong.&lt;br&gt;We’ll meet again with a new challenge for you...&lt;/size&gt;</entry>
+    <entry name="CREDITS_ENVIRONDRESSING">额外环境装饰&lt;br&gt;&lt;size=70%&gt;Additional Environment Dressing&lt;/size&gt;</entry>
+    <entry name="CREDITS_ENVIRONDRESSING_NAME">Tyler Bartley&lt;br&gt;Nathan Elmer&lt;br&gt;James Ross Mcnabb&lt;br&gt;</entry>
+    <entry name="CREDITS_EXTRA_THANKS">特别感谢&lt;br&gt;&lt;size=70%&gt;Extra Special Thanks&lt;/size&gt;</entry>
+    <entry name="CREDITS_EXTRA_THANKS_SETH_TEXT">&amp;&lt;br&gt;Seth Goldman</entry>
+    <entry name="CREDITS_EXTRA_THANKS_TEXT">2158位Kickstarter支持者&lt;br&gt;&lt;size=70%&gt;2158 Kickstarter Backers&lt;/size&gt;</entry>
+    <entry name="CREDITS_GAME_BY">游戏由&lt;br&gt;&lt;size=70%&gt;a game by&lt;/size&gt;</entry>
+    <entry name="CREDITS_GAME_BY_NAME">Team Cherry</entry>
+    <entry name="CREDITS_GUITAR">吉他&lt;br&gt;&lt;size=70%&gt;Guitar&lt;/size&gt;</entry>
+    <entry name="CREDITS_KNIGHTS_OF_U_SUPPORT">U骑士团&lt;br&gt;&lt;size=70%&gt;The Knights of U&lt;/size&gt;</entry>
+    <entry name="CREDITS_KNIGHTS_OF_U_SUPPORT_NAME">Kamil Kloc&lt;br&gt;Jan Mróz&lt;br&gt;Jakub Augustyniak&lt;br&gt;Karol Fornalczyk</entry>
+    <entry name="CREDITS_KNIGHTS_OF_U_SUPPORT_NAME_L">Kamil Kloc&lt;br&gt;Jan Mróz</entry>
+    <entry name="CREDITS_KNIGHTS_OF_U_SUPPORT_NAME_R">Jakub Augustyniak&lt;br&gt;Karol Fornalczyk</entry>
+    <entry name="CREDITS_LETH">市场营销 &amp; 公共关系&lt;br&gt;&lt;size=70%&gt;Marketing &amp; Public Relations&lt;/size&gt;</entry>
+    <entry name="CREDITS_MIC_ENGINEERING">麦克风 &amp; 工程协助&lt;br&gt;&lt;size=70%&gt;Mics &amp; Engineering Assistance&lt;/size&gt;</entry>
+    <entry name="CREDITS_MIC_ENGINEERING_NAME">Lachlan Bramble</entry>
+    <entry name="CREDITS_MUSIC_CREATURE_VOCALS">额外生物声音设计&lt;br&gt;&lt;size=70%&gt;Additional Creature Vocal Design&lt;/size&gt;</entry>
+    <entry name="CREDITS_MUSIC_CREATURE_VOCALS_NAME">Tim Whitt</entry>
+    <entry name="CREDITS_MUSIC_EDITING">额外音频编辑&lt;br&gt;&lt;size=70%&gt;Additional Audio Editing&lt;/size&gt;</entry>
+    <entry name="CREDITS_MUSIC_EDITING_NAME">Hew Wagner</entry>
+    <entry name="CREDITS_MUSIC_PROD">音乐 &amp; 声音&lt;br&gt;&lt;size=70%&gt;Music &amp; Sound&lt;/size&gt;</entry>
+    <entry name="CREDITS_MUSIC_PROD_SUB">制作&lt;br&gt;&lt;size=70%&gt;Production&lt;/size&gt;</entry>
+    <entry name="CREDITS_MUSIC_SINGERS">独唱歌手&lt;br&gt;&lt;size=70%&gt;Solo Singers&lt;/size&gt;</entry>
+    <entry name="CREDITS_MUSIC_SINGERS_ADDITIONAL">额外歌手&lt;br&gt;&lt;size=70%&gt;Additional Singers&lt;/size&gt;</entry>
+    <entry name="CREDITS_MUSIC_SINGERS_ADDITIONAL_NAME_L">Victoria Coxhill&lt;br&gt;Michael Denholm&lt;br&gt;Christian Evans&lt;br&gt;Adam Goodburn&lt;br&gt;Sidonie Henbest&lt;br&gt;Brock Roberts</entry>
+    <entry name="CREDITS_MUSIC_SINGERS_ADDITIONAL_NAME_R">James Scott&lt;br&gt;Courtney Turner&lt;br&gt;Gerry Masi&lt;br&gt;Hew Wagner&lt;br&gt;Brooke Window </entry>
+    <entry name="CREDITS_MUSIC_SINGERS_NAME">Amelia Holds&lt;br&gt;Jamie Moffatt&lt;br&gt;Siobhan Owen</entry>
+    <entry name="CREDITS_MUSIC_STRINGS">弦乐&lt;br&gt;&lt;size=70%&gt;Strings&lt;/size&gt;</entry>
+    <entry name="CREDITS_MUSIC_STRINGS_NAME_L">Lachlan Bramble&lt;br&gt;Timothy Cheel&lt;br&gt;Linda Garrett&lt;br&gt;Belinda Gehlert</entry>
+    <entry name="CREDITS_MUSIC_STRINGS_NAME_R">Belinda Kendall-Smith&lt;br&gt;Emma Perkins&lt;br&gt;Gemma Phillips</entry>
+    <entry name="CREDITS_MUSIC_WIND_BRASS">木管 &amp; 铜管&lt;br&gt;&lt;size=70%&gt;Wind &amp; Brass&lt;/size&gt;</entry>
+    <entry name="CREDITS_MUSIC_WIND_BRASS_NAME_L">Mitch Berick&lt;br&gt;Nathan Cummins&lt;br&gt;Peter Duggan&lt;br&gt;Samantha Hennessy&lt;br&gt;Ed Koltun</entry>
+    <entry name="CREDITS_MUSIC_WIND_BRASS_NAME_R">Hannah Kovilpillai&lt;br&gt;Kathryn Moorhead&lt;br&gt;Jackie Newcomb&lt;br&gt;Joshua Oats</entry>
+    <entry name="CREDITS_ORCHESTRA_TYPESET">管弦乐编排 &amp; 排版&lt;br&gt;&lt;size=70%&gt;Orchestration &amp; Typesetting&lt;/size&gt;</entry>
+    <entry name="CREDITS_ORCHESTRA_TYPESET_MUSIC">音乐编排 &amp; 排版&lt;br&gt;&lt;size=70%&gt;Music Orchestration &amp; Typesetting&lt;/size&gt;</entry>
+    <entry name="CREDITS_ORCHESTRA_TYPESET_NAME">Nathan Cummins</entry>
+    <entry name="CREDITS_PROGRAM_ADDIT">额外编程&lt;br&gt;&lt;size=70%&gt;Additional Programming&lt;/size&gt;</entry>
+    <entry name="CREDITS_PROGRAM_ADDIT_NAME">Huy Le</entry>
+    <entry name="CREDITS_SCORE">声音 &amp; 音乐由&lt;br&gt;&lt;size=70%&gt;Sound &amp; Music by&lt;/size&gt;</entry>
+    <entry name="CREDITS_SCORE_NAME">Christopher Larkin</entry>
+    <entry name="CREDITS_SOUND_ASSIST">额外氛围&lt;br&gt;&lt;size=70%&gt;Additional Atmos&lt;/size&gt;</entry>
+    <entry name="CREDITS_SOUND_ASSIST_NAME">Tim Whitt</entry>
+    <entry name="CREDITS_TECH_DIRECT">技术总监&lt;br&gt;&lt;size=70%&gt;Technical Director&lt;/size&gt;</entry>
+    <entry name="CREDITS_TESTERS">游戏测试员&lt;br&gt;&lt;size=70%&gt;Playtesters&lt;/size&gt;</entry>
+    <entry name="CREDITS_TESTERS_NAMES_L">Ditte Wad Andersen&lt;br&gt;Matthew Griffin&lt;br&gt;Sam Griffin&lt;br&gt;Daniel James Freer&lt;br&gt;Matthew Trobbiani&lt;br&gt;Peter Yong</entry>
+    <entry name="CREDITS_TEST_LEAD">测试负责人&lt;br&gt;&lt;size=70%&gt;Testing Leads&lt;/size&gt;</entry>
+    <entry name="CREDITS_TEST_LEAD_NAME_L">Nassim “Simo” Gebrail</entry>
+    <entry name="CREDITS_TEST_LEAD_NAME_R">Benjamin Zarb</entry>
+    <entry name="CREDITS_TEST_QA">测试 &amp; 质量保证&lt;br&gt;&lt;size=70%&gt;Testing &amp; QA&lt;/size&gt;</entry>
+    <entry name="CREDITS_TEST_QA_NAME">Nassim “Simo” Gebrail&lt;br&gt;Benjamin Zarb</entry>
+    <entry name="CREDITS_THANKS">特别感谢&lt;br&gt;&lt;size=70%&gt;Special Thanks&lt;/size&gt;</entry>
+    <entry name="CREDITS_THANKS_MUSIC">特别感谢音乐 &amp; 声音&lt;br&gt;&lt;size=70%&gt;Special Thanks Music &amp; Sound&lt;/size&gt;</entry>
+    <entry name="CREDITS_THANKS_NAME">Ed Bernard&lt;br&gt;Rohan Fraser&lt;br&gt;Harrison Gibbins&lt;br&gt;David Kazi&lt;br&gt;Lukas Stobie</entry>
+    <entry name="CREDITS_TRANSLATE_CHINESE">中文本地化&lt;br&gt;&lt;size=70%&gt;Chinese Localisation&lt;/size&gt;</entry>
+    <entry name="CREDITS_TRANSLATE_CHINESE_BASIC">中文&lt;br&gt;&lt;size=70%&gt;Chinese&lt;/size&gt;</entry>
+    <entry name="CREDITS_TRANSLATE_CHINESE_NAME">Finn Wu 吴华锋&lt;br&gt;Hertzz Liu 刘辉洲</entry>
+    <entry name="CREDITS_TRANSLATE_FRENCH">法语本地化&lt;br&gt;&lt;size=70%&gt;French Localisation&lt;/size&gt;</entry>
+    <entry name="CREDITS_TRANSLATE_FRENCH_BASIC">法语&lt;br&gt;&lt;size=70%&gt;French&lt;/size&gt;</entry>
+    <entry name="CREDITS_TRANSLATE_FRENCH_NAME">Shalulu</entry>
+    <entry name="CREDITS_TRANSLATE_GENERIC">本地化&lt;br&gt;&lt;size=70%&gt;Localisation&lt;/size&gt;</entry>
+    <entry name="CREDITS_TRANSLATE_JAPAN">日语本地化&lt;br&gt;&lt;size=70%&gt;Japanese Localisation&lt;/size&gt;</entry>
+    <entry name="CREDITS_TRANSLATE_JAPAN_BASIC">日语&lt;br&gt;&lt;size=70%&gt;Japanese&lt;/size&gt;</entry>
+    <entry name="CREDITS_TRANSLATE_JAPAN_NAME">Kakehashi Games&lt;br&gt;Ryu Ito</entry>
+    <entry name="CREDITS_TRANSLATION">翻译&lt;br&gt;&lt;size=70%&gt;Translation&lt;/size&gt;</entry>
+    <entry name="CREDITS_UNITY_TECH_SUPPORT">Unity 技术支持&lt;br&gt;&lt;size=70%&gt;Unity Technical Support&lt;/size&gt;</entry>
+    <entry name="CREDITS_UNITY_TECH_SUPPORT_NAME_L">Paul Burslem&lt;br&gt;Attilio Carotenuto&lt;br&gt;Paul Georges</entry>
+    <entry name="CREDITS_UNITY_TECH_SUPPORT_NAME_R">Sebastian Hein&lt;br&gt;Kjetil Kalla&lt;br&gt;Karolis Ozerovas</entry>
+    <entry name="CREDITS_USSPEAKING">Universally Speaking</entry>
+    <entry name="CREDITS_USS_BPORTUGUESE_NAME">Simone Verdi Fronza&lt;br&gt;Cristine Martin&lt;br&gt;Rafael Antunes Dotti</entry>
+    <entry name="CREDITS_USS_BPORTUGUESE_TITLE">巴西葡萄牙语&lt;br&gt;&lt;size=70%&gt;Brazilian Portuguese&lt;/size&gt;</entry>
+    <entry name="CREDITS_USS_GERMAN_NAME">Alexander Faisst&lt;br&gt;Christoph Bechtel</entry>
+    <entry name="CREDITS_USS_GERMAN_TITLE">德语&lt;br&gt;&lt;size=70%&gt;German&lt;/size&gt;</entry>
+    <entry name="CREDITS_USS_ITALIAN_NAME">Laura Innocenti&lt;br&gt;Oliver Cozzio</entry>
+    <entry name="CREDITS_USS_ITALIAN_TITLE">意大利语&lt;br&gt;&lt;size=70%&gt;Italian&lt;/size&gt;</entry>
+    <entry name="CREDITS_USS_KOREAN_NAME">Haejung Lee&lt;br&gt;Inwoo Lee</entry>
+    <entry name="CREDITS_USS_KOREAN_TITLE">韩语&lt;br&gt;&lt;size=70%&gt;Korean&lt;/size&gt;</entry>
+    <entry name="CREDITS_USS_RUSSIAN_NAME">Dmitry Usov&lt;br&gt;Yuliia Tatsenko</entry>
+    <entry name="CREDITS_USS_RUSSIAN_TITLE">俄语&lt;br&gt;&lt;size=70%&gt;Russian&lt;/size&gt;</entry>
+    <entry name="CREDITS_USS_SPANISH_NAME">Gabriel Pérez-Ayala Huertas&lt;br&gt;Débora Ferroni Avi</entry>
+    <entry name="CREDITS_USS_SPANISH_TITLE">西班牙语&lt;br&gt;&lt;size=70%&gt;Spanish&lt;/size&gt;</entry>
+    <entry name="CREDIT_PROGRAM">系统 &amp; 工具编程&lt;br&gt;&lt;size=70%&gt;Systems &amp; Tools Programming&lt;/size&gt;</entry>
+    <entry name="GAME_COMPLETE_PERCENTAGE">百分比&lt;br&gt;&lt;size=70%&gt;PERCENTAGE&lt;/size&gt;</entry>
+    <entry name="GAME_COMPLETE_TIME">时间&lt;br&gt;&lt;size=70%&gt;TIME&lt;/size&gt;</entry>
+    <entry name="GAME_COMPLETE_TITLE">游戏完成度&lt;br&gt;&lt;size=70%&gt;GAME COMPLETION&lt;/size&gt;</entry>
+    <entry name="MR_MUSH_CONTINUED">未完待续&lt;br&gt;&lt;size=70%&gt;TO BE CONTINUED&lt;/size&gt;</entry>
+    <entry name="PERMA_GAME_OVER">游戏结束&lt;br&gt;&lt;size=70%&gt;GAME OVER&lt;/size&gt;</entry>
+    <entry name="PERMA_GAME_OVER_BODY">在尝试这一壮举时，证明了他们的勇气。&lt;br&gt;愿你的灵魂安息。&lt;br&gt;&lt;size=70%&gt;In attempting the feat, one proves their courage.&lt;br&gt;May your soul find its rest.&lt;/size&gt;</entry>
+    <entry name="PERMA_GAME_OVER_CONTINUE">按任意键继续。&lt;br&gt;&lt;size=70%&gt;Press any button to continue.&lt;/size&gt;</entry>
+    <entry name="PERMA_UNLOCK_BODY">无复活。死亡是永久的。&lt;br&gt;终极挑战。&lt;br&gt;&lt;size=70%&gt;No Reviving. Death is Permanent.&lt;br&gt;The Ultimate Challenge.&lt;/size&gt;</entry>
+    <entry name="PERMA_UNLOCK_TITLE">钢铁之魂模式&lt;br&gt;&lt;size=70%&gt;STEEL SOUL MODE&lt;/size&gt;</entry>
+    <entry name="PERMA_UNLOCK_UNLOCK">已解锁&lt;br&gt;&lt;size=70%&gt;Unlocked&lt;/size&gt;</entry>
+    <entry name="TUTORIAL_CREDIT_GAME">游戏由&lt;br&gt;&lt;size=70%&gt;a game by&lt;/size&gt;</entry>
+    <entry name="TUTORIAL_CREDIT_NAME_01">Ari Gibson</entry>
+    <entry name="TUTORIAL_CREDIT_NAME_02">William Pellen</entry>
+    <entry name="TUTORIAL_CREDIT_NAME_03">Jack Vine</entry>
+    <entry name="TUTORIAL_CREDIT_NAME_04">Matthew Griffin</entry>
+    <entry name="TUTORIAL_CREDIT_NAME_05">Matthew Griffin</entry>
+    <entry name="TUTORIAL_CREDIT_SCORE">声音和配乐由&lt;br&gt;&lt;size=70%&gt;Sound and Score by&lt;/size&gt;</entry>
+</entries>

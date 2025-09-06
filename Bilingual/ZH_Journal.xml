@@ -1,0 +1,720 @@
+<entries>
+    <entry name="DESC_ABYSS_CRAWLER">仅在最深的深渊中发现的甲壳虫。似乎在不摄取食物或液体的情况下也能生存。&lt;br&gt;&lt;size=70%&gt;Shell-plated worm found only in the deepest depths. Seems to survive despite consuming no food or liquid.&lt;/size&gt;</entry>
+    <entry name="DESC_ABYSS_CRAWLER_LARGE">深渊深处的笨重蠕虫。生活在狭窄的缝隙中，用沉重的身体进行撞击。&lt;br&gt;&lt;size=70%&gt;Bulky worm of the deepest depths. Lives in tight crevices and uses its weighty body to batter.&lt;/size&gt;</entry>
+    <entry name="DESC_ABYSS_MASS">被扭动虚空膨胀并赋予生命的旧面具之团。&lt;br&gt;&lt;size=70%&gt;Mass of old masks swollen and animated by writhing void.&lt;/size&gt;</entry>
+    <entry name="DESC_ABYSS_TENDRIL">纯粹黑暗的碎片，形成锋利的触须。&lt;br&gt;&lt;size=70%&gt;Lashing fragments of pure darkness, shaped into sharpened tentacles. &lt;/size&gt;</entry>
+    <entry name="DESC_ARBORIUM_KEEPER">负责维护城堡记忆的合唱团学者。&lt;br&gt;&lt;size=70%&gt;Learned disciple of the Choir charged to maintain the Citadel’s Memorium.&lt;/size&gt;</entry>
+    <entry name="DESC_ASPID_COLLECTOR">有翼昆虫，以骨底洞穴上的苔藓和地衣为食。&lt;br&gt;&lt;size=70%&gt;Winged insect that feeds upon moss and lichen in the caves above Bone Bottom.&lt;/size&gt;</entry>
+    <entry name="DESC_BELL_FLY">毛茸茸的虫子，藏在沉重的铃铛下。它已经长得太大无法钻洞，但在成熟过程中长出了小翅膀。&lt;br&gt;&lt;size=70%&gt;Furred bug beneath a heavy bell. It has grown too large to burrow, but in maturing has developed small wings.&lt;/size&gt;</entry>
+    <entry name="DESC_BELL_GOOMBA">在钟脉中筑巢并寻找坚硬的钟声以保护其柔软身体的挖掘者。&lt;br&gt;&lt;size=70%&gt;Burrower that nests in the Bellvein and seeks out hard bells to protects its soft body.&lt;/size&gt;</entry>
+    <entry name="DESC_BLACK_THREAD_CORE">被虚空浸透的丝线紧紧缠绕的密集结。&lt;br&gt;&lt;size=70%&gt;Dense knot of husks bound tight by void soaked Silk.&lt;/size&gt;</entry>
+    <entry name="DESC_BLADE_SPIDER">一种小型蜘蛛，常见于法鲁姆的许多裂缝和洞穴中。&lt;br&gt;&lt;size=70%&gt;Small arachnid found in many crevices and caves throughout Pharloom.&lt;/size&gt;</entry>
+    <entry name="DESC_BLADE_SPIDER_HANG">在洞穴屋顶的黑暗洞穴中栖息的蜘蛛。从高处扑向猎物。&lt;br&gt;&lt;size=70%&gt;Arachnid that nestles within dark holes in cavern roofs. Pounces on prey from far above.&lt;/size&gt;</entry>
+    <entry name="DESC_BLOAT_ROACH">肥胖的污虫分支，源于城堡的废气烟雾。带翼蟑螂的松弛腹部充满了沸腾的胆汁。&lt;br&gt;&lt;size=70%&gt;Obese offshoot of Muckroaches, born of the Citadel’s exhaust smog. The winged roach’s sagging stomach is filled with sizzling bile. &lt;/size&gt;</entry>
+    <entry name="DESC_BLOOM_PUNCHER">花状敌人，核心形状模仿面具。核心可以向前推进，击打不警觉的虫子。&lt;br&gt;&lt;size=70%&gt;Floral foe with a core shaped to mimic a mask. The core can be thrust forth to bludgeon unwary bugs.&lt;/size&gt;</entry>
+    <entry name="DESC_BLOOM_SHOOTER">对附近运动本能反应的花卉敌人。吐出在撞击时爆裂的噼啪花粉颗粒。&lt;br&gt;&lt;size=70%&gt;Floral foe that reacts instinctively to movement nearby. Spits pellets of crackling pollen that burst on impact.&lt;/size&gt;</entry>
+    <entry name="DESC_BLUE_ASSISTANT">被赋予虚假生命的炼金术士助手的壳，由等离子体赋予。&lt;br&gt;&lt;size=70%&gt;Husk of an alchemist’s assistant granted false life by Plasmium.&lt;/size&gt;</entry>
+    <entry name="DESC_BONE_BEAST">生活在 Pharloom 的古老钟声脉络中并穿行其中的巨大硬骨虫。&lt;br&gt;&lt;size=70%&gt;Huge, hardbone bug that lives within and travels through the veins of old bells across Pharloom.&lt;/size&gt;</entry>
+    <entry name="DESC_BONE_CIRCLER">低地的常见有翼虫子。通常温顺，但如果威胁靠近会攻击。&lt;br&gt;&lt;size=70%&gt;Common winged bug of the lowlands. Generally docile, but will attack if threats come close.&lt;/size&gt;</entry>
+    <entry name="DESC_BONE_CIRCLER_VICIOUS">低地的攻击性飞虫。愤怒时，它会迅速挥舞其刀刃般的尾巴作为武器。&lt;br&gt;&lt;size=70%&gt;Aggressive winged bug of the lowlands. When angered, it rapidly whips its bladed tail as a weapon.&lt;/size&gt;</entry>
+    <entry name="DESC_BONE_CRAWLER">喜欢黑暗隧道的小型骨虫。可以扩展其带刺的甲壳以抵御攻击的掠食者。&lt;br&gt;&lt;size=70%&gt;Small boney bug that favours dark tunnels. Can expand its spiked carapace to ward against attacking predators. &lt;/size&gt;</entry>
+    <entry name="DESC_BONE_FLYER">法鲁姆低地的攻击性苍蝇。用坚硬的骨面具撞击猎物。&lt;br&gt;&lt;size=70%&gt;Aggressive fly of Pharloom’s lowlands. Rams prey with its hardbone mask.&lt;/size&gt;</entry>
+    <entry name="DESC_BONE_FLYER_GIANT">愤怒的成年兽蝇，拥有沉重的身体和加厚的硬壳面具。&lt;br&gt;&lt;size=70%&gt;Angered, adult Beastfly with a weighty body and a thickened hardshell mask. &lt;/size&gt;</entry>
+    <entry name="DESC_BONE_GOOMBA">使用骨髓硬头骨进行保护和伪装的小型软虫。&lt;br&gt;&lt;size=70%&gt;Small, soft bug that uses the hard skulls of the Marrow for protection and disguise.&lt;/size&gt;</entry>
+    <entry name="DESC_BONE_GOOMBA_BOUNCE_FLY">地面骷髅爬虫的空中亲属，仅在骨髓最深、最热的洞穴中发现。&lt;br&gt;&lt;size=70%&gt;Airborne relative of the grounded Skull Scuttler, found only in the Marrow’s deepest, hottest caves.&lt;/size&gt;</entry>
+    <entry name="DESC_BONE_GOOMBA_LARGE">柔软的虫子藏在巨大的、有角的头骨下。冲向入侵者以保护其领地和较小的同伴。&lt;br&gt;&lt;size=70%&gt;Soft bug beneath a huge, horned skull. Charges at intruders to protect its territory and its smaller companions.&lt;/size&gt;</entry>
+    <entry name="DESC_BONE_HOPPER">具有敏锐感知能力的食草生物，能灵活地避开危险。&lt;br&gt;&lt;size=70%&gt;Grazing creature with sharp senses that nimbly retreats from danger. &lt;/size&gt;</entry>
+    <entry name="DESC_BONE_HOPPER_GIANT">高大的生物，感官敏锐。用强壮的腿和尖锐的面具保护它的群体。&lt;br&gt;&lt;size=70%&gt;Tall creature with sharp senses. Defends its herd with powerful legs and a sharp tipped mask. &lt;/size&gt;</entry>
+    <entry name="DESC_BONE_HUNTER">熟练的蚂蚁猎手，携带由骨头制成的刀刃和盔甲。&lt;br&gt;&lt;size=70%&gt;Skilled ant hunter bearing blade and armour fashioned from bone.&lt;/size&gt;</entry>
+    <entry name="DESC_BONE_HUNTER_BUZZER">迅捷的捕食者，紧紧附着在屋顶和岩架上，通常被召唤来帮助其更大的同伴。&lt;br&gt;&lt;size=70%&gt;Darting predator that clings fast to roofs and outcrops, often summoned to aid its larger companions.&lt;/size&gt;</entry>
+    <entry name="DESC_BONE_HUNTER_CHIEF">作为母亲最后一道防线的精英前猎手。&lt;br&gt;&lt;size=70%&gt;Elite former hunter acting as the final line of defence before their mother.&lt;/size&gt;</entry>
+    <entry name="DESC_BONE_HUNTER_CHILD">年轻的蚂蚁猎手，手持由牙齿雕刻而成的镰刀。遇到危险时常会呼唤援助。&lt;br&gt;&lt;size=70%&gt;Young ant hunter wielding sickles carved from teeth. Will often call for aid if danger comes close.&lt;/size&gt;</entry>
+    <entry name="DESC_BONE_HUNTER_FLY">带翼的蚂蚁猎手，用骨矛从空中袭击。&lt;br&gt;&lt;size=70%&gt;Winged ant hunter that strikes from the air with its bone lance.&lt;/size&gt;</entry>
+    <entry name="DESC_BONE_HUNTER_THROW">巨大的蚂蚁猎手，负责保护其部落的储藏和通道。&lt;br&gt;&lt;size=70%&gt;Huge ant hunter tasked to protect the stores and passages of its tribe.&lt;/size&gt;</entry>
+    <entry name="DESC_BONE_HUNTER_TINY">小型挖掘蚂蚁，是更大Skarr的仆从。&lt;br&gt;&lt;size=70%&gt;Small burrowing ant, servant to the larger Skarr.&lt;/size&gt;</entry>
+    <entry name="DESC_BONE_HUNTER_TRAPPER">巨大而隐秘的斯卡尔。擅长捕猎并精通灌木丛。&lt;br&gt;&lt;size=70%&gt;Huge, yet stealthy Skarr. An expert trapper and master of the undergrowth. &lt;/size&gt;</entry>
+    <entry name="DESC_BONE_ROLLER">年轻的骨虫，可以将身体卷成一个球。&lt;br&gt;&lt;size=70%&gt;Young, boney bug that can curl its body to form a ball.&lt;/size&gt;</entry>
+    <entry name="DESC_BONE_SPITTER">生活在岩浆附近的飞行骨螨。通过喷射灼热的焦油来烤制猎物。&lt;br&gt;&lt;size=70%&gt;Flying bone mite that lives near magma. Roasts its prey by spitting scorching tar.&lt;/size&gt;</entry>
+    <entry name="DESC_BONE_THUMPER">低地的巨型滚动者。其带棱的皮肤会将较小的生物碾压在其下。&lt;br&gt;&lt;size=70%&gt;Giant roller of the lowlands. Its ridged hide will crush smaller creatures beneath it.&lt;/size&gt;</entry>
+    <entry name="DESC_BONE_WORM">钻地虫，使用其众多钝齿穿透最坚硬的骨头。&lt;br&gt;&lt;size=70%&gt;Burrowing worm that uses its many blunted teeth to dig through even the hardest bone.&lt;/size&gt;</entry>
+    <entry name="DESC_BONE_WORM_BLUEBLOOD">感染了浆质的变异幼虫。新形态表现出强大的再生能力。&lt;br&gt;&lt;size=70%&gt;Mutated young worm infected with Plasmium. The new form displays potent regenerative skill.&lt;/size&gt;</entry>
+    <entry name="DESC_BONE_WORM_BLUETURRET">被等离子体严重突变的大型蠕虫。该生物已与其洞穴的屋顶融合，无法自由移动。&lt;br&gt;&lt;size=70%&gt;Large worm mutated heavily by Plasmium. The creature has become fused to the roof of its cave, no longer able to move freely.&lt;/size&gt;</entry>
+    <entry name="DESC_CENTIPEDE_TRAP">无视力的掘洞者，对最轻微的声音作出剧烈反应。&lt;br&gt;&lt;size=70%&gt;Sightless burrower that reacts violently to the slightest sound.&lt;/size&gt;</entry>
+    <entry name="DESC_CITADEL_BAT">不稳定的飞行害虫，栖息在破布和窗帘中。&lt;br&gt;&lt;size=70%&gt;Erratic, flying pest that nests in rags and curtains. &lt;/size&gt;</entry>
+    <entry name="DESC_CITADEL_BAT_LARGE">年老的披巾蝇因年龄和食物而长大。它沉重的身体使它比年轻的同伴打击力更强。&lt;br&gt;&lt;size=70%&gt;Elder Drapefly grown big from age and consumption. Its heavy body allows it to hit much harder than its younger companions.&lt;/size&gt;</entry>
+    <entry name="DESC_CLOCKWORK_DANCER">完美构造的自动机，以致命的舞蹈欢迎进入他们房间的访客。&lt;br&gt;&lt;size=70%&gt;Automatons of impeccable construction, welcoming entrants to their chamber with a display of deadly dance.&lt;/size&gt;</entry>
+    <entry name="DESC_CLOVERSTAG">维达尼亚的温和原住民。它的皮肤与其领地的植物紧密相似。&lt;br&gt;&lt;size=70%&gt;Placid native of Verdania. Its hide closely mimics the flora of its territory.&lt;/size&gt;</entry>
+    <entry name="DESC_CLOVERSTAG_WHITE">传说中的Verdania荒野中的第一只三叶鹿。指挥草叶帮助攻击。&lt;br&gt;&lt;size=70%&gt;Fabled first Cloverstag of Verdania’s wilds. Commands the grass and leaves to aid its attack. &lt;/size&gt;</entry>
+    <entry name="DESC_CLOVER_DANCER">古老维尔达尼亚的双王子，以他们的优雅和对外来者施加的死亡芭蕾而受到臣民的爱戴。&lt;br&gt;&lt;size=70%&gt;Dual princes of old Verdania, beloved by their subjects for their grace and for the ballet of death they delivered upon outsiders.&lt;/size&gt;</entry>
+    <entry name="DESC_CONDUCTOR_BOSS">无数空壳的痛苦意志在丝的残渣坑中显现。&lt;br&gt;&lt;size=70%&gt;Tormented will of countless husks made manifest in a pit of Silk dregs.&lt;/size&gt;</entry>
+    <entry name="DESC_CORAL_BIG_JELLYFISH">大型胶质漂浮者。通过甩动身体来驱赶威胁。&lt;br&gt;&lt;size=70%&gt;Large, gelatinous drifter. Chases away threats by hurling its bulk around.&lt;/size&gt;</entry>
+    <entry name="DESC_CORAL_BRAWLER">依靠重量和力量的沉重、坚硬外壳的冲撞者。&lt;br&gt;&lt;size=70%&gt;Heavy, hard-shelled charger relying on weight and strength. &lt;/size&gt;</entry>
+    <entry name="DESC_CORAL_BUBBLE_BRUTE">过度生长的长者，能够从其珊瑚壳内生成燃烧的气泡。&lt;br&gt;&lt;size=70%&gt;Overgrown elder, able to spawn burning bubbles from within its coral-cased shell.&lt;/size&gt;</entry>
+    <entry name="DESC_CORAL_CONCH_DRILLER">小虫子，制作出锋利珊瑚的壳。快速旋转其壳以切割地壳和骨头。&lt;br&gt;&lt;size=70%&gt;Small bug that crafts a shell of sharpened coral. Spins its shell at rapid speed to cut through crust and bone.&lt;/size&gt;</entry>
+    <entry name="DESC_CORAL_CONCH_DRILLER_GIANT">长者海螺飞虫，头顶有一个巨大的珊瑚角。一旦与伴侣配对，它们很少单独出现。&lt;br&gt;&lt;size=70%&gt;Elder Conchfly crowned with a huge coral horn. Once partnered with a mate, they will rarely be seen alone.&lt;/size&gt;</entry>
+    <entry name="DESC_CORAL_CONCH_SHOOTER">将脸与锋利的珊瑚融合的筑巢生物。&lt;br&gt;&lt;size=70%&gt;Nesting creature that fuses its face with sharpened coral.&lt;/size&gt;</entry>
+    <entry name="DESC_CORAL_CONCH_SHOOTER_HEAVY">大型雄性德里兹尼特，凶猛且具领土意识。向入侵者发射其沉重的珊瑚面具。&lt;br&gt;&lt;size=70%&gt;Large male Driznit, ferocious and territorial. Fires its heavy coral mask at intruders.&lt;/size&gt;</entry>
+    <entry name="DESC_CORAL_CONCH_STABBER">漂浮的生物，带有宽大的珊瑚面具和坚硬的喙，用于刺杀猎物。&lt;br&gt;&lt;size=70%&gt;Drifting creature with a wide coral mask and hard proboscis to stab its prey.&lt;/size&gt;</entry>
+    <entry name="DESC_CORAL_FLYER">轻盈的有翼侦察兵，常与其更重的同伴配对。&lt;br&gt;&lt;size=70%&gt;Lithe, winged scouts frequently paired with their heavier brethren. &lt;/size&gt;</entry>
+    <entry name="DESC_CORAL_FLYER_THROW">宽面具的空中攻击者，训练为其地面同伴提供支援，同时保持距离。&lt;br&gt;&lt;size=70%&gt;Wide-masked aerial attacker trained to act as support for its grounded companions while remaining at range.&lt;/size&gt;</entry>
+    <entry name="DESC_CORAL_GOOMBAS">包裹在珊瑚中的软壳爬行者。&lt;br&gt;&lt;size=70%&gt;Soft-shelled scrambler encased in coral. &lt;/size&gt;</entry>
+    <entry name="DESC_CORAL_GOOMBA_LARGE">珊瑚巨兽，壳密实，由城堡的记忆馆培育至巨大。&lt;br&gt;&lt;size=70%&gt;Coral hulk with a dense shell, bred to immense size by the Citadel’s Memorium.&lt;/size&gt;</entry>
+    <entry name="DESC_CORAL_HUNTER">过去时代的跳跃猎手。他们教派中最快的，熟练掌握旋转前刃。&lt;br&gt;&lt;size=70%&gt;Leaping hunter of a bygone age. The swiftest of their sect, deftly skilled with spinning foreblades.&lt;/size&gt;</entry>
+    <entry name="DESC_CORAL_JUDGE">爆破阶梯的镀金守护者，携带钹和木槌。&lt;br&gt;&lt;size=70%&gt;Gilded guardian of the Blasted Steps, bearing a cymbal and mallet.&lt;/size&gt;</entry>
+    <entry name="DESC_CORAL_JUDGE_CHILD">生活在黑暗中的蠕动幼虫。&lt;br&gt;&lt;size=70%&gt;Wriggling young grub that lives in darkness. &lt;/size&gt;</entry>
+    <entry name="DESC_CORAL_KING">过去时代的坚韧战士领主，能够指挥珊瑚壳为其服务。&lt;br&gt;&lt;size=70%&gt;Hardened warrior lord of a bygone age, able to command the coral crust to his bidding.&lt;/size&gt;</entry>
+    <entry name="DESC_CORAL_SPIKE_GOOMBA">用带刺的珊瑚坚果保护自己的深色皮毛虫。&lt;br&gt;&lt;size=70%&gt;Dark-furred bug protecting itself with a spiked coral nut.&lt;/size&gt;</entry>
+    <entry name="DESC_CORAL_SWIMMER_FAT">肥胖、丰富的珊瑚漂流者。&lt;br&gt;&lt;size=70%&gt;Plump, plentiful drifter of a coral past. &lt;/size&gt;</entry>
+    <entry name="DESC_CORAL_SWIMMER_LARGE">戴面具的珊瑚漂流者，比其数量更多的同伴长得更大。&lt;br&gt;&lt;size=70%&gt;Masked coral drifter, grown larger than its more numerous companions.&lt;/size&gt;</entry>
+    <entry name="DESC_CORAL_SWIMMER_SMALL">简单心智和温和性情的胶状珊瑚漂流者。&lt;br&gt;&lt;size=70%&gt;Gelatinous coral drifter of simple mind and placid demeanour.&lt;/size&gt;</entry>
+    <entry name="DESC_CORAL_WARRIOR">曾经繁荣的土地上失落的坚定而技艺高超的刀刃虫。&lt;br&gt;&lt;size=70%&gt;Staunch and skilled bladebug of a once flourishing land lost to time.&lt;/size&gt;</entry>
+    <entry name="DESC_CORAL_WARRIOR_GREY">守护其领土边界的老战士，被时间僵化并被歌曲唤醒。&lt;br&gt;&lt;size=70%&gt;Old warrior guarding the border of their domain, stiffened by time and awoken by song. &lt;/size&gt;</entry>
+    <entry name="DESC_CRAWFATHER">法鲁姆爬虫的领主和正义者。用钢制喙将死刑判决执行于被判罪的虫子。&lt;br&gt;&lt;size=70%&gt;Lord and justice of Pharloom’s craws. Delivers death to condemned bugs with his steel plated beak.&lt;/size&gt;</entry>
+    <entry name="DESC_CROW">栖息在高处洞穴中并捕食过往朝圣者的尖叫清道夫。&lt;br&gt;&lt;size=70%&gt;Screeching scavenger that roosts high in caverns and preys on passing pilgrims.&lt;/size&gt;</entry>
+    <entry name="DESC_CROWMAN">披着破布翅膀的成年爬虫，携带着一个捡来的针。&lt;br&gt;&lt;size=70%&gt;Rag-winged adult crawbug bearing a scavenged pin.&lt;/size&gt;</entry>
+    <entry name="DESC_CROWMAN_DAGGER">健壮的成年爬虫，携带着几根短针。&lt;br&gt;&lt;size=70%&gt;Stout adult crawbug bearing several short pins.&lt;/size&gt;</entry>
+    <entry name="DESC_CROWMAN_DAGGER_JUROR">热心服务于他们法庭的短小长者爬虫。&lt;br&gt;&lt;size=70%&gt;Short elder crawbug eagerly serving in their court.&lt;/size&gt;</entry>
+    <entry name="DESC_CROWMAN_JUROR">在神圣仪式中服务的长者爬虫。&lt;br&gt;&lt;size=70%&gt;Elder crawbug serving in a sacred ceremony. &lt;/size&gt;</entry>
+    <entry name="DESC_CROWMAN_JUROR_TINY">因故土崩溃而染成黑色的尖叫拾荒者。&lt;br&gt;&lt;size=70%&gt;Screeching scavenger dyed black in mourning at their land’s collapse.&lt;/size&gt;</entry>
+    <entry name="DESC_CRYPT_WORM">年轻的蒙面蠕虫，喜欢在隧道中伏击入侵者。&lt;br&gt;&lt;size=70%&gt;Young masked worm that delights in ambushing intruders within its tunnels.&lt;/size&gt;</entry>
+    <entry name="DESC_CRYSTAL_DRIFTER">由寒晶形成的飞行生物。如果被打碎，它会迅速重组。&lt;br&gt;&lt;size=70%&gt;Flighted creature formed from coldshard. If shattered it will quickly reform. &lt;/size&gt;</entry>
+    <entry name="DESC_CRYSTAL_DRIFTER_GIANT">由冷晶体形成的巨大飞行生物。&lt;br&gt;&lt;size=70%&gt;Huge flighted creature formed from coldshard.&lt;/size&gt;</entry>
+    <entry name="DESC_DOCK_BOMBER">勇敢的工人，携带不稳定的燧石火焰，并佩戴沉重的铃铛以防止潜在的点燃。&lt;br&gt;&lt;size=70%&gt;Brave worker carrying unstable flintflame and wearing a heavy bell to protect against potential ignition. &lt;/size&gt;</entry>
+    <entry name="DESC_DOCK_CHARGER">负责在码头下方更深、更危险的深处采矿的挂铃虫。&lt;br&gt;&lt;size=70%&gt;Bell-clad bug responsible for mining the deeper, treacherous depths below their docks.&lt;/size&gt;</entry>
+    <entry name="DESC_DOCK_FLYER">被法鲁姆的幽灵侵蚀的空中工人。携带满满的燧石袋，会向入侵者投掷。&lt;br&gt;&lt;size=70%&gt;Aerial worker lost to Pharloom’s Haunting. Bears a pouch full with flintstone which they will fling at intruders.&lt;/size&gt;</entry>
+    <entry name="DESC_DOCK_GUARD_THROWER">深港的年长监工，负责监督和惩罚低级工人。&lt;br&gt;&lt;size=70%&gt;Elder overseers of the Deep Docks, responsible for the oversight and punishment of lesser workers.&lt;/size&gt;</entry>
+    <entry name="DESC_DOCK_WORKER">失落于法洛姆幽灵中的低级工人。虽然比以前简单得多，但本能仍让他们坚持工作。&lt;br&gt;&lt;size=70%&gt;Low level worker lost to Pharloom’s Haunting. Instinct keeps them at their task, though in much simpler fashion than before.&lt;/size&gt;</entry>
+    <entry name="DESC_DRAGONFLY_LARGE">生活在大型水体附近的沉重昆虫。最好避开其沉重的身体。&lt;br&gt;&lt;size=70%&gt;Heavy insect that lives near large bodies of water. Its weighty body is best avoided.&lt;/size&gt;</entry>
+    <entry name="DESC_DUSTROACH">饥饿的群居虫子，拥有无法满足的食欲。尽管它们的皮肤坚硬，肉质刺鼻，但蟑螂繁殖迅速，因此有时被饲养作食物。&lt;br&gt;&lt;size=70%&gt;Starved pack bug with an insatiable appetite. Despite their tough hide and pungent meat, roaches breed rapidly so are sometimes farmed for food. &lt;/size&gt;</entry>
+    <entry name="DESC_DUSTROACH_POLLYWOG">泥蟑螂的幼年形态。通过从水中跃起并用其灵活的下颚咬住猎物进行攻击。&lt;br&gt;&lt;size=70%&gt;Younger form of a Muckroach. Attacks prey by leaping from the water and snapping with its flexible jaws.&lt;/size&gt;</entry>
+    <entry name="DESC_FARMER_CATCHER">负责捕捉从城堡掉落的丝的虫子。如果被激怒，会用手杖攻击。&lt;br&gt;&lt;size=70%&gt;Bug charged to catch dregs of Silk that fall from the Citadel. Will attack with its staff if provoked.&lt;/size&gt;</entry>
+    <entry name="DESC_FARMER_CENTIPEDE">高大的虫子，负责堆积丝绸残渣以备重纺。他们锋利的耙子现在同样可以作为刺击武器。&lt;br&gt;&lt;size=70%&gt;Tall bug charged to pile Silk dregs in preparation for respooling. Their sharp rake now doubles equally well as a stabbing weapon.&lt;/size&gt;</entry>
+    <entry name="DESC_FARMER_SCISSORS">持剪刀的虫子，负责剪切和卷起掉落的丝线残渣以送回上面的城堡。&lt;br&gt;&lt;size=70%&gt;Scissor-wielding bug charged to cut and spool fallen dregs of Silk for return to the Citadel above.&lt;/size&gt;</entry>
+    <entry name="DESC_FARMER_WISP">多足昆虫，狂热地迷恋火焰。&lt;br&gt;&lt;size=70%&gt;Many-legged insect fanatically obsessed with flame.&lt;/size&gt;</entry>
+    <entry name="DESC_FIELDS_FLOCK_FLYERS">微小而胆小的生物，成群聚集，一有危险迹象就逃跑。&lt;br&gt;&lt;size=70%&gt;Tiny, timid creatures that huddle in flocks and flee at the first hint of danger.&lt;/size&gt;</entry>
+    <entry name="DESC_FIELDS_FLYER">翅膀模仿远域草地的温顺虫子。大型捕食者的常见零食。&lt;br&gt;&lt;size=70%&gt;Docile bug whose wings mimic the grasses of the Far Fields. A common snack for larger predators.&lt;/size&gt;</entry>
+    <entry name="DESC_FIELDS_GOOMBA">远域的胆小爬虫。它的触角像草茎一样，有助于伪装。&lt;br&gt;&lt;size=70%&gt;Skittish scrambler of the Far Fields. Its antennae resemble stalks of grass to aid in camouflage.&lt;/size&gt;</entry>
+    <entry name="DESC_FIRST_WEAVER">因时间遗忘的过失而被谴责的古老编织者。&lt;br&gt;&lt;size=70%&gt;Ancient Weaver condemned for a transgression lost to time.&lt;/size&gt;</entry>
+    <entry name="DESC_FLOWER_DRIFTER">伪装成花朵的漂浮虫子。如果受到威胁，会散布噼啪作响的花粉云。&lt;br&gt;&lt;size=70%&gt;Drifting bug disguised as a flower. Disperses crackling clouds of pollen if threatened.&lt;/size&gt;</entry>
+    <entry name="DESC_FLOWER_QUEEN">古老的壳木之心，与其所有生物相连。&lt;br&gt;&lt;size=70%&gt;Ancient heart of Shellwood, connected to all its living things. &lt;/size&gt;</entry>
+    <entry name="DESC_GARMOND">被黑线吞噬的老骑士。&lt;br&gt;&lt;size=70%&gt;Old knight consumed by black thread. &lt;/size&gt;</entry>
+    <entry name="DESC_GARMOND_ZAZA">精力充沛的老骑士和他们高贵的伙伴，共同努力将他们的土地从鬼魅的疯狂中解放出来。&lt;br&gt;&lt;size=70%&gt;Vigorous old knight and their noble companion, working together to see their lands cut free from haunted madness.&lt;/size&gt;</entry>
+    <entry name="DESC_GIANT_CENTIPEDE">长期休眠的蜈蚣，被法鲁姆的崩溃惊醒并激怒。&lt;br&gt;&lt;size=70%&gt;Long dormant centipede, awoken and enraged by Pharloom’s crumbling collapse.&lt;/size&gt;</entry>
+    <entry name="DESC_GIANT_FLEA">被困许久后短暂被愤怒吞噬的超大虫子。&lt;br&gt;&lt;size=70%&gt;Oversized bug, briefly consumed by anger after its long time caged.&lt;/size&gt;</entry>
+    <entry name="DESC_GLOOMFLY">微小的空壳生物，几乎算不上虫子。将猎物整个吞下，吸取其养分直到什么都不剩。&lt;br&gt;&lt;size=70%&gt;Tiny empty creature, barely a bug. Swallows its prey whole and sucks their nutrients until nothing remains.&lt;/size&gt;</entry>
+    <entry name="DESC_GLOOM_BEAST">巨大的管状兽，特别适合生活在下方的虚空附近。&lt;br&gt;&lt;size=70%&gt;Enormous tubular beast uniquely suited to living close to the void below. &lt;/size&gt;</entry>
+    <entry name="DESC_GNAT_GIANT">年长的雌性螨虫，比大多数同类更大更强壮。&lt;br&gt;&lt;size=70%&gt;Aged female mite, grown larger and stronger than most of its kin.&lt;/size&gt;</entry>
+    <entry name="DESC_GRASSHOPPER_CHILD">维达尼亚的孩子，尽管年幼，却完全有能力战斗。&lt;br&gt;&lt;size=70%&gt;Child of Verdania, fully capable to fight despite its young age.&lt;/size&gt;</entry>
+    <entry name="DESC_GRASSHOPPER_FLY">速度极快的有翼战士，能够从前肢发射尖锐的羽毛。&lt;br&gt;&lt;size=70%&gt;Blindingly fast, winged warrior able to launch pointed pinions from its forelimbs.&lt;/size&gt;</entry>
+    <entry name="DESC_GRASSHOPPER_SLASHER">敏捷的战士，前肢锋利，感官敏锐。&lt;br&gt;&lt;size=70%&gt;Darting warrior with sharpened forelimbs and heightened senses. &lt;/size&gt;</entry>
+    <entry name="DESC_GRASS_GOOMBA">伪装成植物的尖锐疾行者。&lt;br&gt;&lt;size=70%&gt;Pointed scurrier posing as plant life.&lt;/size&gt;</entry>
+    <entry name="DESC_HORNET_DRAGONFLY">生活在静水旁的轻浮昆虫。&lt;br&gt;&lt;size=70%&gt;Flighty insect that lives beside still waters.&lt;/size&gt;</entry>
+    <entry name="DESC_HUNTER_QUEEN">斯卡尔的歌后及其最有才华的战士。&lt;br&gt;&lt;size=70%&gt;Song queen of the Skarr and their most talented warrior.&lt;/size&gt;</entry>
+    <entry name="DESC_LACE">狂热的剑客，乐于战斗。&lt;br&gt;&lt;size=70%&gt;Manic fencer who delights in battle.&lt;/size&gt;</entry>
+    <entry name="DESC_LAST_JUDGE">被委派为爆裂阶梯的最终仲裁者，负责确保只有无罪者才能越过大门。&lt;br&gt;&lt;size=70%&gt;Final arbiter of the Blasted Steps, tasked to ensure only the sinless ever step beyond the Grand Gate. &lt;/size&gt;</entry>
+    <entry name="DESC_LIFEBLOOD_FLY">充满等离子体的无意识囊袋。破裂时，等离子体可以被消耗以获得暂时的健康益处。&lt;br&gt;&lt;size=70%&gt;Mindless sack filled with Plasmium. When broken the Plasmium can be consumed for its temporary benefits to health.&lt;/size&gt;</entry>
+    <entry name="DESC_LIGHTBEARER">低语宝库的信徒，负责在其幽暗的角落中寻找古老的卷轴。&lt;br&gt;&lt;size=70%&gt;Disciple of the Whispering Vaults, tasked to navigate its dim recesses to retrieve old scrolls.&lt;/size&gt;</entry>
+    <entry name="DESC_LILYPAD_FLY">在群体中生存的细翼飞虫。&lt;br&gt;&lt;size=70%&gt;Fine winged flyer that survives in flocks.&lt;/size&gt;</entry>
+    <entry name="DESC_LILYPAD_TRAP">具有强大下颚的食肉植物，形状类似于睡莲叶。&lt;br&gt;&lt;size=70%&gt;Predatory plant with a powerful jaw shaped to resemble a lily pad.&lt;/size&gt;</entry>
+    <entry name="DESC_LOST_LACE">被虚空附身的丝织之子。&lt;br&gt;&lt;size=70%&gt;Silk-spun child possessed by the void.&lt;/size&gt;</entry>
+    <entry name="DESC_MAGGOTS">无意识的幼虫，覆盖着厚厚的粘液。&lt;br&gt;&lt;size=70%&gt;Mindless infant larva, coated in thick slime.&lt;/size&gt;</entry>
+    <entry name="DESC_MITE">寄生害虫，常见于灰沼的黑暗角落。&lt;br&gt;&lt;size=70%&gt;Verminous pest, common throughout the dark corners of Greymoor.&lt;/size&gt;</entry>
+    <entry name="DESC_MITEFLY">空中害虫，比它的地面兄弟更少见。受到刺激时会用尖牙攻击。&lt;br&gt;&lt;size=70%&gt;Airborne pest, less common than its grounded siblings. Attacks with sharp fangs if agitated.&lt;/size&gt;</entry>
+    <entry name="DESC_MITE_HEAVY">覆盖布料的爬虫，前肢锋利。生活和繁殖在黑暗的地方。&lt;br&gt;&lt;size=70%&gt;Cloth-covered crawler with sharpened forelimbs. Lives and breeds in dark places.&lt;/size&gt;</entry>
+    <entry name="DESC_MOSSBONE_CRAWLER">背部覆盖毛皮的爬虫，背上有一系列尖锐的刺。&lt;br&gt;&lt;size=70%&gt;Fur covered crawler with a series of sharp spikes along its back.&lt;/size&gt;</entry>
+    <entry name="DESC_MOSSBONE_CRAWLER_FAT">在城堡记忆馆中培育的异常生长的苔藓虫。&lt;br&gt;&lt;size=70%&gt;Unnaturally overgrown Mossgrub, bred within the Citadel’s Memorium.&lt;/size&gt;</entry>
+    <entry name="DESC_MOSSBONE_FLY">小型飞舞生物，能够用其小刺进行自卫。&lt;br&gt;&lt;size=70%&gt;Small fluttering creature capable of defending itself with its small stinger. &lt;/size&gt;</entry>
+    <entry name="DESC_MOSSBONE_MOTHER">成年苔藓虫，拥有完全发育的刺针和硬化的外壳。&lt;br&gt;&lt;size=70%&gt;Adult Mossmir with a fully developed stinger and hardened hide.&lt;/size&gt;</entry>
+    <entry name="DESC_PEAKS_DRIFTER">费伊山的温和滑翔者。它柔软的翅膀和斗篷使它能够抵御最刺骨的寒冷。&lt;br&gt;&lt;size=70%&gt;Gentle glider of Mount Fay. Its downy wings and cowl allow it to resist even the most cutting cold.&lt;/size&gt;</entry>
+    <entry name="DESC_PHANTOM">悲伤的生物，独自负责清除城堡的窒息废物。他们在使用长针方面的才能无与伦比。&lt;br&gt;&lt;size=70%&gt;Mournful creature tasked alone to expel the Citadel’s choking refuse. Their talent with a longpin is unmatched. &lt;/size&gt;</entry>
+    <entry name="DESC_PILGRIM_01">Pharloom的敏捷虫，其高级功能已被鬼魅侵蚀。&lt;br&gt;&lt;size=70%&gt;Agile bug of Pharloom, its higher functions have been lost to the Haunting.&lt;/size&gt;</entry>
+    <entry name="DESC_PILGRIM_01_SONG">敏捷的虫子，是少数几个到达城堡的坚韧朝圣者之一。&lt;br&gt;&lt;size=70%&gt;Agile bug, and one of few hardy pilgrims to have reached the Citadel. &lt;/size&gt;</entry>
+    <entry name="DESC_PILGRIM_02">失落于幽灵的坚固虫子。无视自身不适地滚向威胁。&lt;br&gt;&lt;size=70%&gt;Sturdy bug lost to the Haunting. Rolls at threats with no care for its own discomfort.&lt;/size&gt;</entry>
+    <entry name="DESC_PILGRIM_02_SONG">成年后的前朝圣者，服务于城堡。&lt;br&gt;&lt;size=70%&gt;Full grown former pilgrim serving the Citadel.&lt;/size&gt;</entry>
+    <entry name="DESC_PILGRIM_03">法鲁姆的基本虫子，匍匐在地面上。&lt;br&gt;&lt;size=70%&gt;Basic bug of Pharloom, laid low upon the ground.&lt;/size&gt;</entry>
+    <entry name="DESC_PILGRIM_03_SONG">城堡的有翼信徒，携带一束镀金的钟。&lt;br&gt;&lt;size=70%&gt;Winged devout of the Citadel, carrying a brace of gilded bells.&lt;/size&gt;</entry>
+    <entry name="DESC_PILGRIM_03_UNDERSTORE">疲惫但专注的工人，挥舞着粗糙的钢刷。&lt;br&gt;&lt;size=70%&gt;Drained yet dedicated labourer, wielding a coarse steel brush. &lt;/size&gt;</entry>
+    <entry name="DESC_PILGRIM_04">短小的朝圣者，使用他们的长角攻击威胁。&lt;br&gt;&lt;size=70%&gt;Short pilgrim that uses their long horn to launch upon threats.&lt;/size&gt;</entry>
+    <entry name="DESC_PILGRIM_04_SONG">城堡的空中虫子，除了短角外没有武器。&lt;br&gt;&lt;size=70%&gt;Aerial bug of the Citadel, unarmed but for its short horn.&lt;/size&gt;</entry>
+    <entry name="DESC_PILGRIM_05">被幽灵丝线吞噬的厚重虫子。用他们坚固的身体压碎他人。&lt;br&gt;&lt;size=70%&gt;Thick-set bug consumed by haunted thread. Uses their solid frame to crush others.&lt;/size&gt;</entry>
+    <entry name="DESC_PILGRIM_BELLTHROWER_FLY">拥有大翅膀的朝圣者，携带一对铁铃。&lt;br&gt;&lt;size=70%&gt;Pilgrim endowed with large wings, carrying a brace of iron bells.&lt;/size&gt;</entry>
+    <entry name="DESC_PILGRIM_BELL_THROWER">使用一套旧铃铛的普通虫子。虫子会将铃铛投向它认为仍然自由的任何人。&lt;br&gt;&lt;size=70%&gt;Common bug wielding a set of old bells. The bug will fling the bells at anyone it deems still free. &lt;/size&gt;</entry>
+    <entry name="DESC_PILGRIM_FISHER">在贝壳林池塘上的老捕手，带着长针并被幽灵折磨。&lt;br&gt;&lt;size=70%&gt;Old catcher over Shellwood Pond, bearing a longpin and stricken by the Haunting. &lt;/size&gt;</entry>
+    <entry name="DESC_PILGRIM_FLY">生有发育不良翅膀的短角虫。&lt;br&gt;&lt;size=70%&gt;Short-horned bug born with underdeveloped wings.&lt;/size&gt;</entry>
+    <entry name="DESC_PILGRIM_HIKER">硬壳虫，带有攀爬者的针。他们的针，曾经是帮助，现在已成为武器，尽管虫子在使用上不够精炼。&lt;br&gt;&lt;size=70%&gt;Hard-shelled bug with a climber’s pin. Their pin, once aid, has become a weapon, though the bug is unrefined in its use.&lt;/size&gt;</entry>
+    <entry name="DESC_PILGRIM_MOSS_SPITTER">年迈的朝圣者，长满地衣和苔藓。&lt;br&gt;&lt;size=70%&gt;Aged pilgrim, overgrown with lichen and moss. &lt;/size&gt;</entry>
+    <entry name="DESC_PILGRIM_STAFFWIELDER">携带沉重铁钟杖的老朝圣者。&lt;br&gt;&lt;size=70%&gt;Old pilgrim carrying a heavy iron bell staff.&lt;/size&gt;</entry>
+    <entry name="DESC_PILGRIM_STAFF_UNDERSTORE">用他们的钢丝刷针清除通风口和管道上的烟灰。&lt;br&gt;&lt;size=70%&gt;Uses their steel bristled pin to scrub the soot from vents and pipes.&lt;/size&gt;</entry>
+    <entry name="DESC_PILGRIM_STOMPER_SONG">年老的前朝圣者。利用他们的翅膀在威胁之上定位，并用其巨大外壳压碎它们。&lt;br&gt;&lt;size=70%&gt;Aged former pilgrim. Uses their wings to position above threats and crush them under their large shell.&lt;/size&gt;</entry>
+    <entry name="DESC_PINSTRESS_BOSS">曾经著名的战士教派的刀刃女仆，比她的其他同伴存活得更久。&lt;br&gt;&lt;size=70%&gt;Blade maiden of a once renown warrior sect, survived long beyond the rest of her order.&lt;/size&gt;</entry>
+    <entry name="DESC_POKE_SWIMMER">钢角浮游者，能够保护自己和同伴。&lt;br&gt;&lt;size=70%&gt;Steel horned floater, able to defend itself and its companions.&lt;/size&gt;</entry>
+    <entry name="DESC_POND_SKATER">硬壳昆虫，常见于壳木池塘的表面。曾是过往朝圣者的主食。&lt;br&gt;&lt;size=70%&gt;Hard-shelled insect common upon the surface of Shellwood Pond. Once a staple food for passing pilgrims.&lt;/size&gt;</entry>
+    <entry name="DESC_RHINO">法尔鲁姆低地的长角兽。依靠它的角来刺穿和撕扯地面，抛掷危险的碎片。&lt;br&gt;&lt;size=70%&gt;Long-horned beast of Pharloom’s lowlands. Relies on its horn both to impale and to wrench the ground beneath it, flinging dangerous debris.&lt;/size&gt;</entry>
+    <entry name="DESC_ROACHFEEDER_SHORT">短小灵活的虫子，使用带刺的流星锤来控制和围捕野兽。&lt;br&gt;&lt;size=70%&gt;Short, nimble bug who uses barbed bolas to keep beasts corralled and caged.&lt;/size&gt;</entry>
+    <entry name="DESC_ROACHFEEDER_TALL">高大的蟑螂饲养员，负责用稀薄的蛆糊喂养污虫。&lt;br&gt;&lt;size=70%&gt;Tall roach tender charged to feed Muckroaches on a lean diet of maggot gruel. &lt;/size&gt;</entry>
+    <entry name="DESC_ROACHKEEPER">满脸皱纹的年长蟑螂饲养者，肩负着沉重链条的套索。&lt;br&gt;&lt;size=70%&gt;Grizzled older roach tender weighted with a lasso of heavy chain.&lt;/size&gt;</entry>
+    <entry name="DESC_ROACHKEEPER_CHEF">曾经被尊崇的厨师，因反复的烹饪罪行被放逐出城堡。&lt;br&gt;&lt;size=70%&gt;Once exulted chef, exiled from the Citadel for repeated culinary crimes. &lt;/size&gt;</entry>
+    <entry name="DESC_ROACHKEEPER_CHEF_TINY">负责将淤泥蟑螂肉切成可食用部分的粗暴厨师。&lt;br&gt;&lt;size=70%&gt;Brutish cook responsible for dicing Muckroach meat into edible portions.&lt;/size&gt;</entry>
+    <entry name="DESC_ROCK_ROLLER">极少见的甲虫，一生大部分时间都栖息在骨头和岩石深处。其甲壳上的火石宝石会分泌爆炸性粉末。&lt;br&gt;&lt;size=70%&gt;Rarely seen beetle that spends most of its life nestled deep in bone and rock. The Flintgems on its shell excrete an explosive powder.&lt;/size&gt;</entry>
+    <entry name="DESC_ROOF_CRAB">厚甲板的爬行者，偏爱高处。&lt;br&gt;&lt;size=70%&gt;Thick-plated scuttler that prefers high places.&lt;/size&gt;</entry>
+    <entry name="DESC_ROSARY_PILGRIM">强壮的虫子，身上满是念珠。如果被激怒，它们会挥舞绳索进行无休止的攻击。&lt;br&gt;&lt;size=70%&gt;Strong bug replete with rosaries. If angered they will whip their strings in a ceaseless onslaught.&lt;/size&gt;</entry>
+    <entry name="DESC_ROSARY_THIEF">遍布法鲁姆的恶性掠夺者。&lt;br&gt;&lt;size=70%&gt;Pernicious looter found all over Pharloom. &lt;/size&gt;</entry>
+    <entry name="DESC_SAND_CENTIPEDE">生活在流沙池下的壳板虫。&lt;br&gt;&lt;size=70%&gt;Shell plated worm that lives beneath pools of shifting sand.&lt;/size&gt;</entry>
+    <entry name="DESC_SCHOLAR">高阶虫子，负责为耳语地窖外的人传道和带领祈祷。&lt;br&gt;&lt;size=70%&gt;High caste bug, responsible for delivering sermons and leading prayer for those beyond the walls of the Whispering Vaults.&lt;/size&gt;</entry>
+    <entry name="DESC_SCROLLKEEPER">低语宝库的镀金仆人，生来阅读和回忆几乎无尽的祈祷卷轴。&lt;br&gt;&lt;size=70%&gt;Gilded servant of the Whispering Vaults, born to read and recall the near endless scrolls of prayer.&lt;/size&gt;</entry>
+    <entry name="DESC_SETH">壳木神殿的永恒守护者。他的针和钹显示出多次使用的痕迹。&lt;br&gt;&lt;size=70%&gt;Eternal defender of Shellwood Shrine. His pin and cymbal show many marks of their use.&lt;/size&gt;</entry>
+    <entry name="DESC_SHAKRA">来自法鲁姆边缘部落的战士制图师。她的战斗技巧可以挑战王国的最佳。&lt;br&gt;&lt;size=70%&gt;Warrior cartographer of a tribe from Pharloom’s edge. Her skills in battle could challenge the kingdom’s best.&lt;/size&gt;</entry>
+    <entry name="DESC_SHELLWOOD_GNAT">使用硬壳木的坚硬中空生长物武装自己的微小软体生物。&lt;br&gt;&lt;size=70%&gt;Tiny, soft creature that armours itself using the hard, hollow growths of Shellwood. &lt;/size&gt;</entry>
+    <entry name="DESC_SHELLWOOD_WASP">尖锐、迅捷的昆虫，用壳木的干树皮建造坚固的蜂巢。&lt;br&gt;&lt;size=70%&gt;Pointed, darting insect that builds a hardy hive from Shellwood’s dried bark.&lt;/size&gt;</entry>
+    <entry name="DESC_SHELL_FOSSIL_MIMIC">狡猾的伏击者，伪装成化石。&lt;br&gt;&lt;size=70%&gt;Devious ambusher that poses as a fossil.&lt;/size&gt;</entry>
+    <entry name="DESC_SHIELD_DOCK_WORKER">深港的镲片工人。筛选烟岩的收获以寻找更珍贵矿物的痕迹。&lt;br&gt;&lt;size=70%&gt;Cymbal bearing worker of the Deep Docks. Pans the hauls of smokerock to find traces of more precious minerals.&lt;/size&gt;</entry>
+    <entry name="DESC_SILK_BOSS">法洛姆的君主，丝的原始来源。&lt;br&gt;&lt;size=70%&gt;Monarch of Pharloom, and the primal source of Silk.&lt;/size&gt;</entry>
+    <entry name="DESC_SKULL_KING">罕见的巨大骷髅爬虫。骨髓最大的捕食者，以其凶猛的性情而最令人畏惧。&lt;br&gt;&lt;size=70%&gt;Rare, enormous Skull Scuttler. The Marrow’s largest predator, and the most feared for its ferocious temperament.&lt;/size&gt;</entry>
+    <entry name="DESC_SLAB_FLY_BROODMOTHER">石板的疯狂女族长，极少在她的巢穴外出现。所有狱卒都由她孕育和培养。&lt;br&gt;&lt;size=70%&gt;Mad matriarch of the Slab rarely seen outside her warren. From her all jailers are born and bred.&lt;/size&gt;</entry>
+    <entry name="DESC_SLAB_FLY_LARGE">沉重、多毛的狱卒，负责抓捕罪人并惩罚囚犯。&lt;br&gt;&lt;size=70%&gt;Heavy, hairy jailer responsible for capturing sinners, and punishing prisoners.&lt;/size&gt;</entry>
+    <entry name="DESC_SLAB_FLY_MID">石板的饥饿仆人，携带着钩状长针。&lt;br&gt;&lt;size=70%&gt;Starved servant of the Slab, bearing a hooked longpin. &lt;/size&gt;</entry>
+    <entry name="DESC_SLAB_FLY_SMALL">黏糊的小苍蝇，为石板而生并成长。&lt;br&gt;&lt;size=70%&gt;Sticky young fly, born and grown in service to the Slab.&lt;/size&gt;</entry>
+    <entry name="DESC_SLAB_FLY_SMALL_FRESH">刚孵化的小苍蝇。在这个年龄，柔软而盲目的苍蝇几乎只是个麻烦。&lt;br&gt;&lt;size=70%&gt;Infant fly, freshly hatched. At this age the soft, blind fly is little more than a bother. &lt;/size&gt;</entry>
+    <entry name="DESC_SLAB_PRISONER_FLY_NEW">因在城堡内犯下罪行而被镣铐和兜帽的小虫。&lt;br&gt;&lt;size=70%&gt;Small bug, shackled and cowled for sin committed within the Citadel.&lt;/size&gt;</entry>
+    <entry name="DESC_SLAB_PRISONER_LEAPER_NEW">谦卑的囚犯，为在城堡内犯下的罪行服刑。&lt;br&gt;&lt;size=70%&gt;Humbled prisoner serving their sentence for sin committed within the Citadel.&lt;/size&gt;</entry>
+    <entry name="DESC_SMALL_CRAB">更强大的岩蟹的幼体形态。&lt;br&gt;&lt;size=70%&gt;Infant form of the more formidable Craggler. &lt;/size&gt;</entry>
+    <entry name="DESC_SONG_ADMINISTRATOR">合唱团的金牌弟子，城堡指挥者的直接仆从。&lt;br&gt;&lt;size=70%&gt;Gold ranked disciple of the Choir and direct servant to the Citadel’s Conductors.&lt;/size&gt;</entry>
+    <entry name="DESC_SONG_AUTOMATON_01">由铁、转子和齿轮锻造的虫子。自动机不知疲倦地工作以维护容纳它的核心。&lt;br&gt;&lt;size=70%&gt;Bug forged of iron, rotor and cog. The automaton works tirelessly to maintain the Core that houses it.&lt;/size&gt;</entry>
+    <entry name="DESC_SONG_AUTOMATON_02">喷射蒸汽的自动机，锻造用于清洁齿轮核心并保持其免受感染。&lt;br&gt;&lt;size=70%&gt;Steam shooting automaton, forged to clean the Cogwork Core and keep it free of infestation.&lt;/size&gt;</entry>
+    <entry name="DESC_SONG_AUTOMATON_BALL">稀有的自动机，旨在核心深处敲响钟声和钹。&lt;br&gt;&lt;size=70%&gt;Rare automaton intended to perform the ringing of bells and cymbals in the depths of the Core.&lt;/size&gt;</entry>
+    <entry name="DESC_SONG_AUTOMATON_FLY">飞行自动机，负责修复和扩展核心。&lt;br&gt;&lt;size=70%&gt;Flighted automaton, responsible for repairing and extending the Core.&lt;/size&gt;</entry>
+    <entry name="DESC_SONG_AUTOMATON_FLY_SPIKE">球形的、有翼的自动机，内部装有许多锋利的尖刺。&lt;br&gt;&lt;size=70%&gt;Spherical, winged automaton housing many sharp spikes. &lt;/size&gt;</entry>
+    <entry name="DESC_SONG_AUTOMATON_GOOMBA">以爬行虫形状建造的自动机。它的背部有可伸缩的针，旨在切割歌曲圆筒以消除任何障碍。&lt;br&gt;&lt;size=70%&gt;Automaton built in the shape of a scuttling bug. Its back contains retractable pins, intended to cut song cylinders free of any obstruction.&lt;/size&gt;</entry>
+    <entry name="DESC_SONG_AUTOMATON_SHIELD">主要为核心保护而锻造的齿轮构造。持有盾牌和刺针，并对其使用有致命的理解。&lt;br&gt;&lt;size=70%&gt;Cogwork construct forged primarily for the Core’s protection. Bears a shield and poke-pin, and possesses a lethal understanding of their use.&lt;/size&gt;</entry>
+    <entry name="DESC_SONG_CREEPER">城堡白卫的变异仆从，负责焚烧外壳并从中回收丝线。&lt;br&gt;&lt;size=70%&gt;Altered servant of the Citadel’s Whiteward, responsible for the cremation of husks and the recycling of Silk from their shells.&lt;/size&gt;</entry>
+    <entry name="DESC_SONG_GOLEM">高大的铁制自动机，由转子和齿轮驱动。&lt;br&gt;&lt;size=70%&gt;Towering iron automaton, driven by rotor and cog. &lt;/size&gt;</entry>
+    <entry name="DESC_SONG_HANDMAIDEN">城堡的傀儡仆人，悬挂在丝线之上。早期形式的自动机，需要大量丝线来维持其服务。&lt;br&gt;&lt;size=70%&gt;Puppet servant of the Citadel, suspended on strings of Silk. An early form of automaton, requiring extensive Silk to maintain its service.&lt;/size&gt;</entry>
+    <entry name="DESC_SONG_HEAVY_SENTRY">合唱团的强大打击弟子，挥舞大锤和丝线卷轴来包裹并增强他们的攻击。&lt;br&gt;&lt;size=70%&gt;Mighty percussive disciple of the Choir, wielding a mallet and a Silk spool to wrap and enhance their attacks.&lt;/size&gt;</entry>
+    <entry name="DESC_SONG_KNIGHT">法鲁姆的齿轮骑士，曾是朝圣者的保护者，剪刀刃的主人。&lt;br&gt;&lt;size=70%&gt;Cogwork knight of Pharloom, once protector of its pilgrims, and master of the scissor blade. &lt;/size&gt;</entry>
+    <entry name="DESC_SONG_PILGRIM_01">城堡合唱团中的向导和常常的领袖。&lt;br&gt;&lt;size=70%&gt;Guide and ofttimes leader within the Citadel’s Choir.&lt;/size&gt;</entry>
+    <entry name="DESC_SONG_PILGRIM_02">白卫的残酷医生，负责对城堡的虫子进行手术和改造。&lt;br&gt;&lt;size=70%&gt;Cruel physician of Whiteward, responsible for operations and modifications on the Citadel’s bugs.&lt;/size&gt;</entry>
+    <entry name="DESC_SONG_PILGRIM_03">合唱团的弟子，地位高于其他朝圣者，被迫永远遮住脸。&lt;br&gt;&lt;size=70%&gt;Disciple of the Choir, elevated above other pilgrims, and forced to cowl their face forever more.&lt;/size&gt;</entry>
+    <entry name="DESC_SONG_PILGRIM_MAESTRO">高厅的合唱指挥，能够挥动指挥棒召唤并指挥齿轮飞虫。&lt;br&gt;&lt;size=70%&gt;Choir commander of the High Halls, able to summon and command cogflies at a flick of their baton.&lt;/size&gt;</entry>
+    <entry name="DESC_SONG_REED">合唱团的弟子，负责维持其完美秩序，必要时用尖针。&lt;br&gt;&lt;size=70%&gt;Disciple of the Choir, charged to maintain its perfect order, by sharp pin if necessary.&lt;/size&gt;</entry>
+    <entry name="DESC_SONG_REED_GRAND">合唱团中地位很高的昆虫，持有弓。这只精英芦苇虫经过训练和喂养，超越了其较小的同类。&lt;br&gt;&lt;size=70%&gt;High standing insect of the Choir, bearing a bow. This elite Reed has been trained and fed beyond its smaller fellows. &lt;/size&gt;</entry>
+    <entry name="DESC_SONG_SCHOLAR_ACOLYTE">在最黑暗的地窖中成长的年轻侍从，注定要升至卷轴阅读者的等级。&lt;br&gt;&lt;size=70%&gt;Young acolyte raised in the darkest vaults, destined to ascend to the rank of Scrollreader.&lt;/size&gt;</entry>
+    <entry name="DESC_SONG_THREADED_HUSK">被丝线残渣附身的城堡虫的遗骸。这个外壳会用其线中夹杂的许多尖锐针刺疯狂地攻击。&lt;br&gt;&lt;size=70%&gt;Remains of a Citadel bug possessed by Silk dregs. The husk will lash out wildly with the many sharp pins caught inside its thread.&lt;/size&gt;</entry>
+    <entry name="DESC_SONG_THREADED_HUSK_SPIN">被丝线残渣附身的小虫壳。壳体会拉伸其丝线形成一个粗糙的碾压轮。&lt;br&gt;&lt;size=70%&gt;Shell of a small bug possessed by Silk dregs. The husk will stretch its Silk to form a crude, crushing wheel.&lt;/size&gt;</entry>
+    <entry name="DESC_SPIKE_LAZY_FLYER">缓慢漂浮的虫子，背壳沉重。即使面临可能致命的威胁，反应也很少。&lt;br&gt;&lt;size=70%&gt;Slow drifting bug with a heavy top shell. The bug reacts little to threats, even those that could claim its life.&lt;/size&gt;</entry>
+    <entry name="DESC_SPIKE_SWIMMER">坚韧的凯，能够从其壳囊中伸出锋利的尖刺。&lt;br&gt;&lt;size=70%&gt;Toughened Kai capable of extending sharp spikes from within its shellsack.&lt;/size&gt;</entry>
+    <entry name="DESC_SPINE_FLOATER">低地的射刺漂浮者。&lt;br&gt;&lt;size=70%&gt;Spine-shooting drifter of the lowlands. &lt;/size&gt;</entry>
+    <entry name="DESC_SPINNER_BOSS">疯狂的狂热者，能够通过音乐引导法鲁姆的幽灵丝。&lt;br&gt;&lt;size=70%&gt;Crazed fanatic able to guide Pharloom’s haunted Silk by music played upon it.&lt;/size&gt;</entry>
+    <entry name="DESC_SPLINTER_QUEEN">威严的老昆虫，栖息在壳木的高处。她对树枝和枝条的掌控确保没有朝圣者能在她的领地内生存。&lt;br&gt;&lt;size=70%&gt;Imposing old insect nesting in the heights of Shellwood. Her command of twig and branch ensured no pilgrim ever survived within her territory. &lt;/size&gt;</entry>
+    <entry name="DESC_STICK_INSECT">模仿树枝形态的昆虫，能够长时间保持静止，但被激怒时速度惊人。&lt;br&gt;&lt;size=70%&gt;Insect formed to imitate a branch, capable of remaining perfectly still for long periods, but unexpectedly swift when roused.&lt;/size&gt;</entry>
+    <entry name="DESC_STICK_INSECT_CHARGER">模仿树枝形态的昆虫，头顶生有锋利可伸缩的角。&lt;br&gt;&lt;size=70%&gt;Insect formed to imitate a branch, born with sharp, retractable horns atop its head.&lt;/size&gt;</entry>
+    <entry name="DESC_STICK_INSECT_FLYER">有翼昆虫，具有与环境完美模仿的片状外壳。&lt;br&gt;&lt;size=70%&gt;Winged insect with a flakey shell that perfectly mimics its environment.&lt;/size&gt;</entry>
+    <entry name="DESC_SURFACE_SCUTTLER">生活在沙地下的普通爬虫。&lt;br&gt;&lt;size=70%&gt;Common crawler that lives beneath sand.&lt;/size&gt;</entry>
+    <entry name="DESC_SWAMP_BARNACLE">生长在洞穴顶上的多齿生物。用长舌缠住迷途的虫子，将其拖上去吞食。&lt;br&gt;&lt;size=70%&gt;Toothy growth that lives on cave roofs. Wraps wayward bugs with its long tongue and drags them up to be consumed.&lt;/size&gt;</entry>
+    <entry name="DESC_SWAMP_DRIFTER">胆汁水中罕见的较为平静的虫子，通过伪装成植物来在危险的环境中生存。&lt;br&gt;&lt;size=70%&gt;A rare, calmer bug of Bilewater, survives its hazardous surroundings by hiding as a plant.&lt;/size&gt;</entry>
+    <entry name="DESC_SWAMP_DUCTSUCKER">靠覆盖其洞穴的厚厚粘液生存的吸附生物。&lt;br&gt;&lt;size=70%&gt;Suction creature surviving on the thick slime that coats its caves. &lt;/size&gt;</entry>
+    <entry name="DESC_SWAMP_GOOMBA">腹部有一个冒泡的胆汁囊的爬虫。&lt;br&gt;&lt;size=70%&gt;Crawling insect with a sizzling bile sack in its abdomen.&lt;/size&gt;</entry>
+    <entry name="DESC_SWAMP_MOSQUITO">大量存在的害虫，拥有锋利的喙和充满胆汁的腹部。&lt;br&gt;&lt;size=70%&gt;Plentiful pest with a sharp proboscis and a belly full of bile.&lt;/size&gt;</entry>
+    <entry name="DESC_SWAMP_MOSQUITO_SKINNY">悬浮的害虫，拥有中空的喙，能够喷出团团灼热的胆汁。&lt;br&gt;&lt;size=70%&gt;Hovering pest with a hollowed proboscis able to spit gobs of sizzling bile.&lt;/size&gt;</entry>
+    <entry name="DESC_SWAMP_MUCKMAN">狡猾的虫子，用由桩和胆汁制成的飞镖进行狩猎。&lt;br&gt;&lt;size=70%&gt;Cunning bug that hunts with darts fashioned from stake and bile.&lt;/size&gt;</entry>
+    <entry name="DESC_SWAMP_MUCKMAN_TALL">携带一袋尖锐长桩的设陷虫。&lt;br&gt;&lt;size=70%&gt;Trap setting bug carrying a pouch of sharpened long-stakes.&lt;/size&gt;</entry>
+    <entry name="DESC_SWAMP_SHAMAN">斯蒂尔金的首领和牧师，永远对抗窒息他们洞穴并让他们受苦的城堡。&lt;br&gt;&lt;size=70%&gt;Chief and chaplain of the Stilkin, forever raging against the Citadel that chokes their caves and sees them suffer.&lt;/size&gt;</entry>
+    <entry name="DESC_TAR_SLUG">黏糊的软体动物，通过从背部的生长物喷射燃烧液体来进行自卫。&lt;br&gt;&lt;size=70%&gt;Sticky mollusc that defends itself by spraying burning fluid from growths on its back.&lt;/size&gt;</entry>
+    <entry name="DESC_TAR_SLUG_HUGE">完全成熟的软体动物，能够从其背部释放出大量燃烧的液体。&lt;br&gt;&lt;size=70%&gt;Fully grown mollusc able to unleash a gushing torrent of burning fluid from its back.&lt;/size&gt;</entry>
+    <entry name="DESC_TORMENTED_TROBBIO">忧郁的戏剧家，被崩溃世界的忧伤所吞噬。&lt;br&gt;&lt;size=70%&gt;Depressed thespian, consumed by the melancholy of a collapsing world. &lt;/size&gt;</entry>
+    <entry name="DESC_TROBBIO">傲慢的戏剧演员，坚信只有耀眼的表演才能让法鲁姆从死亡的边缘复苏。&lt;br&gt;&lt;size=70%&gt;Haughty thespian convinced that only dazzling performance can raise Pharloom from the throes of death.&lt;/size&gt;</entry>
+    <entry name="DESC_UNDERSTORE_AUTOMATON">小型自动机，建造用于在地下工坊的熔炉中无怨无悔地工作。&lt;br&gt;&lt;size=70%&gt;Small automaton built to work, without complaint, in the scorching heat of the Underworks’ Cauldron. &lt;/size&gt;</entry>
+    <entry name="DESC_UNDERSTORE_AUTOMATON_EX">带有护盾外壳的小型自动机，旨在运输危险的火石。&lt;br&gt;&lt;size=70%&gt;Small automaton with a shielded shell, intended to carry loads of dangerous flintflame.&lt;/size&gt;</entry>
+    <entry name="DESC_UNDERSTORE_HEAVY">沉重、坚硬的工人，永远修复城堡崩溃的地下工程。&lt;br&gt;&lt;size=70%&gt;Heavy, hard-shelled worker, forever repairing the Citadel’s crumbling Underworks.&lt;/size&gt;</entry>
+    <entry name="DESC_UNDERSTORE_MITE_GIANT">披着旧窗帘的城堡全尺寸螨虫。&lt;br&gt;&lt;size=70%&gt;Full-sized mite of the Citadel cloaked in an old curtain.&lt;/size&gt;</entry>
+    <entry name="DESC_UNDERSTORE_POKER">濒临崩溃的疲惫工人。被幽灵侵蚀，他们继续工作，远远超出其凡人的极限。&lt;br&gt;&lt;size=70%&gt;Drained worker on the verge of collapse. Consumed by the Haunting, they continue to work far beyond their mortal limits.&lt;/size&gt;</entry>
+    <entry name="DESC_UNDERSTORE_SMALL">下层工作的虚弱仆人，拥有长长的扭针和坚硬的外壳。&lt;br&gt;&lt;size=70%&gt;Feeble servant of the Underworks with a long twistpin and hard shell.&lt;/size&gt;</entry>
+    <entry name="DESC_UNDERSTORE_THROWER">疲惫的虫子，由于地下工坊的烟雾而变得病弱。工人的扭钉，曾经是修理工具，现在被用作旋转的投射物。&lt;br&gt;&lt;size=70%&gt;Exhausted bug, grown sickly from the smog of the Underworks. The worker’s twistpins, once tools of repair, now serve as spun projectiles.&lt;/size&gt;</entry>
+    <entry name="DESC_VAMPIRE_GNAT">有翼的螨兽，被培育得很大，以捕捉那些曾试图逃避任务的工人。&lt;br&gt;&lt;size=70%&gt;Winged mite-beast, bred large to catch workers who once tried to flee their tasks.&lt;/size&gt;</entry>
+    <entry name="DESC_WEAVER_SERVITOR">由过去的织工建造的小型构造体，通过丝线符文赋予生命。&lt;br&gt;&lt;size=70%&gt;Small construct built by Weavers past, brought to life through Silk runes threaded within.&lt;/size&gt;</entry>
+    <entry name="DESC_WEAVER_SERVITOR_LARGE">由过去的织工建造的破损构造体，能够发射聚焦的丝光束，以穿透冰和骨头开辟大厅和房间。&lt;br&gt;&lt;size=70%&gt;Broken construct built by Weavers past, able to fire a focused beam of silklight to carve halls and chambers through ice and bone. &lt;/size&gt;</entry>
+    <entry name="DESC_WHITE_PALACE_FLY">带有符文刻印外壳的假苍蝇。一个被折磨的灵魂和虚空的混合体被囚禁在其中。&lt;br&gt;&lt;size=70%&gt;False fly with a rune etched shell. A tortured mix of soul and void is caged within.&lt;/size&gt;</entry>
+    <entry name="DESC_WISP">短命的精灵，诞生于闪烁的火焰。&lt;br&gt;&lt;size=70%&gt;Short-lived sprite born of flickering flame.&lt;/size&gt;</entry>
+    <entry name="DESC_WISP_PYRE_EFFIGY">由燃烧虫子建造和崇拜的图腾和神。&lt;br&gt;&lt;size=70%&gt;Totem and god, built and worshipped by the Burning Bugs.&lt;/size&gt;</entry>
+    <entry name="DESC_WRAITH">痛苦的幽灵，徘徊在残留的线中。尽管其本质是短暂的，强力攻击可以暂时驱散幽灵。&lt;br&gt;&lt;size=70%&gt;Anguished spectre of lingering thread. Despite its ephemeral nature, strong strikes can dispel the Wraith for a time.&lt;/size&gt;</entry>
+    <entry name="DESC_ZAP_CORE_ENEMY">充电蠕虫的盘绕巢穴。用噼啪作响的电流攻击入侵者。&lt;br&gt;&lt;size=70%&gt;Coiled nest of charged worms. Assaults intruders with bolts of crackling electricity.&lt;/size&gt;</entry>
+    <entry name="NAME_ABYSS_CRAWLER">暗影爬行者&lt;br&gt;&lt;size=70%&gt;Shadow Creeper&lt;/size&gt;</entry>
+    <entry name="NAME_ABYSS_CRAWLER_LARGE">影冲者&lt;br&gt;&lt;size=70%&gt;Shadow Charger&lt;/size&gt;</entry>
+    <entry name="NAME_ABYSS_MASS">召唤救世主&lt;br&gt;&lt;size=70%&gt;Summoned Saviour&lt;/size&gt;</entry>
+    <entry name="NAME_ABYSS_TENDRIL">虚空触须&lt;br&gt;&lt;size=70%&gt;Void Tendrils&lt;/size&gt;</entry>
+    <entry name="NAME_ARBORIUM_KEEPER">记忆者&lt;br&gt;&lt;size=70%&gt;Memoria&lt;/size&gt;</entry>
+    <entry name="NAME_ASPID_COLLECTOR">阿克尼德&lt;br&gt;&lt;size=70%&gt;Aknid&lt;/size&gt;</entry>
+    <entry name="NAME_BELL_FLY">翼毛虫&lt;br&gt;&lt;size=70%&gt;Winged Furm&lt;/size&gt;</entry>
+    <entry name="NAME_BELL_GOOMBA">福尔姆&lt;br&gt;&lt;size=70%&gt;Furm&lt;/size&gt;</entry>
+    <entry name="NAME_BLACK_THREAD_CORE">虚空团&lt;br&gt;&lt;size=70%&gt;Void Mass&lt;/size&gt;</entry>
+    <entry name="NAME_BLADE_SPIDER">Pharlid</entry>
+    <entry name="NAME_BLADE_SPIDER_HANG">法尔利德潜水者&lt;br&gt;&lt;size=70%&gt;Pharlid Diver&lt;/size&gt;</entry>
+    <entry name="NAME_BLOAT_ROACH">膨胀蟑螂&lt;br&gt;&lt;size=70%&gt;Bloatroach&lt;/size&gt;</entry>
+    <entry name="NAME_BLOOM_PUNCHER">加莉亚&lt;br&gt;&lt;size=70%&gt;Gahlia&lt;/size&gt;</entry>
+    <entry name="NAME_BLOOM_SHOOTER">花粉妮卡&lt;br&gt;&lt;size=70%&gt;Pollenica&lt;/size&gt;</entry>
+    <entry name="NAME_BLUE_ASSISTANT">等离子化的赞戈&lt;br&gt;&lt;size=70%&gt;Plasmified Zango&lt;/size&gt;</entry>
+    <entry name="NAME_BONE_BEAST">钟兽&lt;br&gt;&lt;size=70%&gt;Bell Beast&lt;/size&gt;</entry>
+    <entry name="NAME_BONE_CIRCLER">卡拉尼德&lt;br&gt;&lt;size=70%&gt;Caranid&lt;/size&gt;</entry>
+    <entry name="NAME_BONE_CIRCLER_VICIOUS">凶猛的卡拉尼德&lt;br&gt;&lt;size=70%&gt;Vicious Caranid&lt;/size&gt;</entry>
+    <entry name="NAME_BONE_CRAWLER">Kilik</entry>
+    <entry name="NAME_BONE_FLYER">骨翼兽&lt;br&gt;&lt;size=70%&gt;Beastfly&lt;/size&gt;</entry>
+    <entry name="NAME_BONE_FLYER_GIANT">野蛮兽飞虫&lt;br&gt;&lt;size=70%&gt;Savage Beastfly&lt;/size&gt;</entry>
+    <entry name="NAME_BONE_GOOMBA">骷髅爬虫&lt;br&gt;&lt;size=70%&gt;Skull Scuttler&lt;/size&gt;</entry>
+    <entry name="NAME_BONE_GOOMBA_BOUNCE_FLY">骷髅翼&lt;br&gt;&lt;size=70%&gt;Skullwing&lt;/size&gt;</entry>
+    <entry name="NAME_BONE_GOOMBA_LARGE">骷髅蛮兵&lt;br&gt;&lt;size=70%&gt;Skull Brute&lt;/size&gt;</entry>
+    <entry name="NAME_BONE_HOPPER">硬骨跳跃者&lt;br&gt;&lt;size=70%&gt;Hardbone Hopper&lt;/size&gt;</entry>
+    <entry name="NAME_BONE_HOPPER_GIANT">硬骨长者&lt;br&gt;&lt;size=70%&gt;Hardbone Elder&lt;/size&gt;</entry>
+    <entry name="NAME_BONE_HUNTER">斯卡猎手&lt;br&gt;&lt;size=70%&gt;Skarr Stalker&lt;/size&gt;</entry>
+    <entry name="NAME_BONE_HUNTER_BUZZER">骷髅翼&lt;br&gt;&lt;size=70%&gt;Skarrwing&lt;/size&gt;</entry>
+    <entry name="NAME_BONE_HUNTER_CHIEF">最后的爪&lt;br&gt;&lt;size=70%&gt;Last Claw&lt;/size&gt;</entry>
+    <entry name="NAME_BONE_HUNTER_CHILD">骸骨侦察兵&lt;br&gt;&lt;size=70%&gt;Skarr Scout&lt;/size&gt;</entry>
+    <entry name="NAME_BONE_HUNTER_FLY">矛刃斯卡尔&lt;br&gt;&lt;size=70%&gt;Spear Skarr &lt;/size&gt;</entry>
+    <entry name="NAME_BONE_HUNTER_THROW">斯卡尔加德&lt;br&gt;&lt;size=70%&gt;Skarrgard&lt;/size&gt;</entry>
+    <entry name="NAME_BONE_HUNTER_TINY">斯卡尔利德&lt;br&gt;&lt;size=70%&gt;Skarrlid&lt;/size&gt;</entry>
+    <entry name="NAME_BONE_HUNTER_TRAPPER">被放逐者古尔&lt;br&gt;&lt;size=70%&gt;Gurr the Outcast&lt;/size&gt;</entry>
+    <entry name="NAME_BONE_ROLLER">咬噬者&lt;br&gt;&lt;size=70%&gt;Mawling&lt;/size&gt;</entry>
+    <entry name="NAME_BONE_SPITTER">塔米特&lt;br&gt;&lt;size=70%&gt;Tarmite&lt;/size&gt;</entry>
+    <entry name="NAME_BONE_THUMPER">髓颚&lt;br&gt;&lt;size=70%&gt;Marrowmaw&lt;/size&gt;</entry>
+    <entry name="NAME_BONE_WORM">格罗姆&lt;br&gt;&lt;size=70%&gt;Grom&lt;/size&gt;</entry>
+    <entry name="NAME_BONE_WORM_BLUEBLOOD">Plasmid</entry>
+    <entry name="NAME_BONE_WORM_BLUETURRET">等离子虫&lt;br&gt;&lt;size=70%&gt;Plasmidas&lt;/size&gt;</entry>
+    <entry name="NAME_CENTIPEDE_TRAP">Garpid</entry>
+    <entry name="NAME_CITADEL_BAT">帘蝇&lt;br&gt;&lt;size=70%&gt;Drapefly&lt;/size&gt;</entry>
+    <entry name="NAME_CITADEL_BAT_LARGE">帷幕领主&lt;br&gt;&lt;size=70%&gt;Drapelord&lt;/size&gt;</entry>
+    <entry name="NAME_CLOCKWORK_DANCER">齿轮舞者&lt;br&gt;&lt;size=70%&gt;Cogwork Dancers&lt;/size&gt;</entry>
+    <entry name="NAME_CLOVERSTAG">三叶鹿&lt;br&gt;&lt;size=70%&gt;Cloverstag&lt;/size&gt;</entry>
+    <entry name="NAME_CLOVERSTAG_WHITE">苍白鹿&lt;br&gt;&lt;size=70%&gt;Palestag&lt;/size&gt;</entry>
+    <entry name="NAME_CLOVER_DANCER">三叶舞者&lt;br&gt;&lt;size=70%&gt;Clover Dancers&lt;/size&gt;</entry>
+    <entry name="NAME_CONDUCTOR_BOSS">解开者&lt;br&gt;&lt;size=70%&gt;The Unravelled&lt;/size&gt;</entry>
+    <entry name="NAME_CORAL_BIG_JELLYFISH">尤玛玛&lt;br&gt;&lt;size=70%&gt;Yumama &lt;/size&gt;</entry>
+    <entry name="NAME_CORAL_BRAWLER">卡拉克戈尔&lt;br&gt;&lt;size=70%&gt;Karak Gor&lt;/size&gt;</entry>
+    <entry name="NAME_CORAL_BUBBLE_BRUTE">壳珊卡拉卡&lt;br&gt;&lt;size=70%&gt;Corrcrust Karaka&lt;/size&gt;</entry>
+    <entry name="NAME_CORAL_CONCH_DRILLER">海螺飞虫&lt;br&gt;&lt;size=70%&gt;Conchfly&lt;/size&gt;</entry>
+    <entry name="NAME_CORAL_CONCH_DRILLER_GIANT">巨型贝壳虫&lt;br&gt;&lt;size=70%&gt;Great Conchfly&lt;/size&gt;</entry>
+    <entry name="NAME_CORAL_CONCH_SHOOTER">德里兹尼特&lt;br&gt;&lt;size=70%&gt;Driznit&lt;/size&gt;</entry>
+    <entry name="NAME_CORAL_CONCH_SHOOTER_HEAVY">德里兹纳尔加&lt;br&gt;&lt;size=70%&gt;Driznarga&lt;/size&gt;</entry>
+    <entry name="NAME_CORAL_CONCH_STABBER">刺钉虫&lt;br&gt;&lt;size=70%&gt;Pokenabbin&lt;/size&gt;</entry>
+    <entry name="NAME_CORAL_FLYER">卡克里&lt;br&gt;&lt;size=70%&gt;Kakri&lt;/size&gt;</entry>
+    <entry name="NAME_CORAL_FLYER_THROW">亚戈&lt;br&gt;&lt;size=70%&gt;Yago&lt;/size&gt;</entry>
+    <entry name="NAME_CORAL_GOOMBAS">壳爬虫&lt;br&gt;&lt;size=70%&gt;Crustcrawler&lt;/size&gt;</entry>
+    <entry name="NAME_CORAL_GOOMBA_LARGE">壳岩&lt;br&gt;&lt;size=70%&gt;Crustcrag&lt;/size&gt;</entry>
+    <entry name="NAME_CORAL_HUNTER">阿丽塔&lt;br&gt;&lt;size=70%&gt;Alita&lt;/size&gt;</entry>
+    <entry name="NAME_CORAL_JUDGE">审判者&lt;br&gt;&lt;size=70%&gt;Judge&lt;/size&gt;</entry>
+    <entry name="NAME_CORAL_JUDGE_CHILD">斯奎尔姆&lt;br&gt;&lt;size=70%&gt;Squirrm&lt;/size&gt;</entry>
+    <entry name="NAME_CORAL_KING">甲壳王卡恩&lt;br&gt;&lt;size=70%&gt;Crust King Khann&lt;/size&gt;</entry>
+    <entry name="NAME_CORAL_SPIKE_GOOMBA">珊瑚弗姆&lt;br&gt;&lt;size=70%&gt;Coral Furm&lt;/size&gt;</entry>
+    <entry name="NAME_CORAL_SWIMMER_FAT">凯&lt;br&gt;&lt;size=70%&gt;Kai&lt;/size&gt;</entry>
+    <entry name="NAME_CORAL_SWIMMER_LARGE">鳞鳍&lt;br&gt;&lt;size=70%&gt;Shillfin&lt;/size&gt;</entry>
+    <entry name="NAME_CORAL_SWIMMER_SMALL">尤玛&lt;br&gt;&lt;size=70%&gt;Yuma&lt;/size&gt;</entry>
+    <entry name="NAME_CORAL_WARRIOR">卡拉卡&lt;br&gt;&lt;size=70%&gt;Karaka&lt;/size&gt;</entry>
+    <entry name="NAME_CORAL_WARRIOR_GREY">边缘观察者&lt;br&gt;&lt;size=70%&gt;Watcher at the Edge&lt;/size&gt;</entry>
+    <entry name="NAME_CRAWFATHER">爬父&lt;br&gt;&lt;size=70%&gt;Crawfather&lt;/size&gt;</entry>
+    <entry name="NAME_CROW">爬爬&lt;br&gt;&lt;size=70%&gt;Craw&lt;/size&gt;</entry>
+    <entry name="NAME_CROWMAN">高爬者&lt;br&gt;&lt;size=70%&gt;Tallcraw&lt;/size&gt;</entry>
+    <entry name="NAME_CROWMAN_DAGGER">矮爬者&lt;br&gt;&lt;size=70%&gt;Squatcraw&lt;/size&gt;</entry>
+    <entry name="NAME_CROWMAN_DAGGER_JUROR">蹲爬陪审员&lt;br&gt;&lt;size=70%&gt;Squatcraw Juror&lt;/size&gt;</entry>
+    <entry name="NAME_CROWMAN_JUROR">高爬陪审员&lt;br&gt;&lt;size=70%&gt;Tallcraw Juror&lt;/size&gt;</entry>
+    <entry name="NAME_CROWMAN_JUROR_TINY">Craw Juror</entry>
+    <entry name="NAME_CRYPT_WORM">格罗姆虫&lt;br&gt;&lt;size=70%&gt;Gromling&lt;/size&gt;</entry>
+    <entry name="NAME_CRYSTAL_DRIFTER">记忆体&lt;br&gt;&lt;size=70%&gt;Mnemonid&lt;/size&gt;</entry>
+    <entry name="NAME_CRYSTAL_DRIFTER_GIANT">记忆巨人&lt;br&gt;&lt;size=70%&gt;Mnemonord&lt;/size&gt;</entry>
+    <entry name="NAME_DOCK_BOMBER">火石飞虫&lt;br&gt;&lt;size=70%&gt;Flintflame Flyer&lt;/size&gt;</entry>
+    <entry name="NAME_DOCK_CHARGER">深潜者&lt;br&gt;&lt;size=70%&gt;Deep Diver&lt;/size&gt;</entry>
+    <entry name="NAME_DOCK_FLYER">火石飞虫&lt;br&gt;&lt;size=70%&gt;Flintstone Flyer&lt;/size&gt;</entry>
+    <entry name="NAME_DOCK_GUARD_THROWER">前兄弟Signis &amp; Gron&lt;br&gt;&lt;size=70%&gt;Forebrothers Signis &amp; Gron&lt;/size&gt;</entry>
+    <entry name="NAME_DOCK_WORKER">熔铸铲工&lt;br&gt;&lt;size=70%&gt;Smelt Shoveller&lt;/size&gt;</entry>
+    <entry name="NAME_DRAGONFLY_LARGE">潘德拉戈&lt;br&gt;&lt;size=70%&gt;Pendragor&lt;/size&gt;</entry>
+    <entry name="NAME_DUSTROACH">污虫&lt;br&gt;&lt;size=70%&gt;Muckroach&lt;/size&gt;</entry>
+    <entry name="NAME_DUSTROACH_POLLYWOG">黏滑虫&lt;br&gt;&lt;size=70%&gt;Slubberlug&lt;/size&gt;</entry>
+    <entry name="NAME_FARMER_CATCHER">残渣捕手&lt;br&gt;&lt;size=70%&gt;Dreg Catcher&lt;/size&gt;</entry>
+    <entry name="NAME_FARMER_CENTIPEDE">线耙者&lt;br&gt;&lt;size=70%&gt;Thread Raker&lt;/size&gt;</entry>
+    <entry name="NAME_FARMER_SCISSORS">Silk Snipper</entry>
+    <entry name="NAME_FARMER_WISP">燃烧虫&lt;br&gt;&lt;size=70%&gt;Burning Bug&lt;/size&gt;</entry>
+    <entry name="NAME_FIELDS_FLOCK_FLYERS">刷飞虫&lt;br&gt;&lt;size=70%&gt;Brushflit&lt;/size&gt;</entry>
+    <entry name="NAME_FIELDS_FLYER">拍翼肥虫&lt;br&gt;&lt;size=70%&gt;Flapping Fertid&lt;/size&gt;</entry>
+    <entry name="NAME_FIELDS_GOOMBA">肥虫&lt;br&gt;&lt;size=70%&gt;Fertid&lt;/size&gt;</entry>
+    <entry name="NAME_FIRST_WEAVER">第一罪人&lt;br&gt;&lt;size=70%&gt;First Sinner&lt;/size&gt;</entry>
+    <entry name="NAME_FLOWER_DRIFTER">法西亚&lt;br&gt;&lt;size=70%&gt;Phacia&lt;/size&gt;</entry>
+    <entry name="NAME_FLOWER_QUEEN">奈莱斯&lt;br&gt;&lt;size=70%&gt;Nyleth&lt;/size&gt;</entry>
+    <entry name="NAME_GARMOND">迷失的加蒙德&lt;br&gt;&lt;size=70%&gt;Lost Garmond&lt;/size&gt;</entry>
+    <entry name="NAME_GARMOND_ZAZA">加尔蒙德和扎扎&lt;br&gt;&lt;size=70%&gt;Garmond &amp; Zaza&lt;/size&gt;</entry>
+    <entry name="NAME_GIANT_CENTIPEDE">钟食者&lt;br&gt;&lt;size=70%&gt;Bell Eater&lt;/size&gt;</entry>
+    <entry name="NAME_GIANT_FLEA">巨型跳蚤&lt;br&gt;&lt;size=70%&gt;Huge Flea&lt;/size&gt;</entry>
+    <entry name="NAME_GLOOMFLY">阴囊虫&lt;br&gt;&lt;size=70%&gt;Gloomsac&lt;/size&gt;</entry>
+    <entry name="NAME_GLOOM_BEAST">巨暗兽&lt;br&gt;&lt;size=70%&gt;Gargant Gloom&lt;/size&gt;</entry>
+    <entry name="NAME_GNAT_GIANT">螨母&lt;br&gt;&lt;size=70%&gt;Mitemother&lt;/size&gt;</entry>
+    <entry name="NAME_GRASSHOPPER_CHILD">金达尼尔&lt;br&gt;&lt;size=70%&gt;Kindanir&lt;/size&gt;</entry>
+    <entry name="NAME_GRASSHOPPER_FLY">艾斯卡利昂&lt;br&gt;&lt;size=70%&gt;Escalion&lt;/size&gt;</entry>
+    <entry name="NAME_GRASSHOPPER_SLASHER">绿刃&lt;br&gt;&lt;size=70%&gt;Verdanir&lt;/size&gt;</entry>
+    <entry name="NAME_GRASS_GOOMBA">叶滚虫&lt;br&gt;&lt;size=70%&gt;Leaf Roller&lt;/size&gt;</entry>
+    <entry name="NAME_HORNET_DRAGONFLY">彭德拉&lt;br&gt;&lt;size=70%&gt;Pendra&lt;/size&gt;</entry>
+    <entry name="NAME_HUNTER_QUEEN">Skarr歌者Karmelita&lt;br&gt;&lt;size=70%&gt;Skarrsinger Karmelita&lt;/size&gt;</entry>
+    <entry name="NAME_LACE">蕾丝&lt;br&gt;&lt;size=70%&gt;Lace&lt;/size&gt;</entry>
+    <entry name="NAME_LAST_JUDGE">最后的审判者&lt;br&gt;&lt;size=70%&gt;Last Judge&lt;/size&gt;</entry>
+    <entry name="NAME_LIFEBLOOD_FLY">生命种子飞虫&lt;br&gt;&lt;size=70%&gt;Winged Lifeseed&lt;/size&gt;</entry>
+    <entry name="NAME_LIGHTBEARER">灯持者&lt;br&gt;&lt;size=70%&gt;Lampbearer&lt;/size&gt;</entry>
+    <entry name="NAME_LILYPAD_FLY">叶滑翔者&lt;br&gt;&lt;size=70%&gt;Leaf Glider&lt;/size&gt;</entry>
+    <entry name="NAME_LILYPAD_TRAP">Nuphar</entry>
+    <entry name="NAME_LOST_LACE">失落的蕾丝&lt;br&gt;&lt;size=70%&gt;Lost Lace&lt;/size&gt;</entry>
+    <entry name="NAME_MAGGOTS">污蛆&lt;br&gt;&lt;size=70%&gt;Muckmaggot&lt;/size&gt;</entry>
+    <entry name="NAME_MITE">螨虫&lt;br&gt;&lt;size=70%&gt;Mite&lt;/size&gt;</entry>
+    <entry name="NAME_MITEFLY">飘浮螨&lt;br&gt;&lt;size=70%&gt;Fluttermite&lt;/size&gt;</entry>
+    <entry name="NAME_MITE_HEAVY">帷幔螨&lt;br&gt;&lt;size=70%&gt;Drapemite&lt;/size&gt;</entry>
+    <entry name="NAME_MOSSBONE_CRAWLER">苔骨爬虫&lt;br&gt;&lt;size=70%&gt;Mossgrub&lt;/size&gt;</entry>
+    <entry name="NAME_MOSSBONE_CRAWLER_FAT">巨大苔藓蛆&lt;br&gt;&lt;size=70%&gt;Massive Mossgrub&lt;/size&gt;</entry>
+    <entry name="NAME_MOSSBONE_FLY">苔藓虫&lt;br&gt;&lt;size=70%&gt;Mossmir&lt;/size&gt;</entry>
+    <entry name="NAME_MOSSBONE_MOTHER">苔藓母亲&lt;br&gt;&lt;size=70%&gt;Moss Mother&lt;/size&gt;</entry>
+    <entry name="NAME_PEAKS_DRIFTER">漂流林&lt;br&gt;&lt;size=70%&gt;Driftlin&lt;/size&gt;</entry>
+    <entry name="NAME_PHANTOM">幻影&lt;br&gt;&lt;size=70%&gt;Phantom&lt;/size&gt;</entry>
+    <entry name="NAME_PILGRIM_01">朝圣者扑击者&lt;br&gt;&lt;size=70%&gt;Pilgrim Pouncer&lt;/size&gt;</entry>
+    <entry name="NAME_PILGRIM_01_SONG">合唱跳跃者&lt;br&gt;&lt;size=70%&gt;Choir Pouncer&lt;/size&gt;</entry>
+    <entry name="NAME_PILGRIM_02">朝圣者巨虫&lt;br&gt;&lt;size=70%&gt;Pilgrim Hulk&lt;/size&gt;</entry>
+    <entry name="NAME_PILGRIM_02_SONG">合唱角头&lt;br&gt;&lt;size=70%&gt;Choir Hornhead&lt;/size&gt;</entry>
+    <entry name="NAME_PILGRIM_03">朝圣者乞求者&lt;br&gt;&lt;size=70%&gt;Pilgrim Groveller&lt;/size&gt;</entry>
+    <entry name="NAME_PILGRIM_03_SONG">合唱钟持者&lt;br&gt;&lt;size=70%&gt;Choir Bellbearer&lt;/size&gt;</entry>
+    <entry name="NAME_PILGRIM_03_UNDERSTORE">地下清扫者&lt;br&gt;&lt;size=70%&gt;Underscrub&lt;/size&gt;</entry>
+    <entry name="NAME_PILGRIM_04">朝圣者角虫&lt;br&gt;&lt;size=70%&gt;Pilgrim Hornfly&lt;/size&gt;</entry>
+    <entry name="NAME_PILGRIM_04_SONG">合唱飞行者&lt;br&gt;&lt;size=70%&gt;Choir Flyer&lt;/size&gt;</entry>
+    <entry name="NAME_PILGRIM_05">长者朝圣者&lt;br&gt;&lt;size=70%&gt;Elder Pilgrim&lt;/size&gt;</entry>
+    <entry name="NAME_PILGRIM_BELLTHROWER_FLY">有翼朝圣者钟携者&lt;br&gt;&lt;size=70%&gt;Winged Pilgrim Bellbearer&lt;/size&gt;</entry>
+    <entry name="NAME_PILGRIM_BELL_THROWER">朝圣者钟铃者&lt;br&gt;&lt;size=70%&gt;Pilgrim Bellbearer&lt;/size&gt;</entry>
+    <entry name="NAME_PILGRIM_FISHER">池塘捕手&lt;br&gt;&lt;size=70%&gt;Pondcatcher&lt;/size&gt;</entry>
+    <entry name="NAME_PILGRIM_FLY">翼朝圣者&lt;br&gt;&lt;size=70%&gt;Winged Pilgrim&lt;/size&gt;</entry>
+    <entry name="NAME_PILGRIM_HIKER">朝圣徒步者&lt;br&gt;&lt;size=70%&gt;Pilgrim Hiker&lt;/size&gt;</entry>
+    <entry name="NAME_PILGRIM_MOSS_SPITTER">过度生长的朝圣者&lt;br&gt;&lt;size=70%&gt;Overgrown Pilgrim&lt;/size&gt;</entry>
+    <entry name="NAME_PILGRIM_STAFFWIELDER">朝圣者向导&lt;br&gt;&lt;size=70%&gt;Pilgrim Guide&lt;/size&gt;</entry>
+    <entry name="NAME_PILGRIM_STAFF_UNDERSTORE">底扫者&lt;br&gt;&lt;size=70%&gt;Undersweep&lt;/size&gt;</entry>
+    <entry name="NAME_PILGRIM_STOMPER_SONG">合唱团长老&lt;br&gt;&lt;size=70%&gt;Choir Elder&lt;/size&gt;</entry>
+    <entry name="NAME_PINSTRESS_BOSS">针女&lt;br&gt;&lt;size=70%&gt;Pinstress&lt;/size&gt;</entry>
+    <entry name="NAME_POKE_SWIMMER">刺喙凯&lt;br&gt;&lt;size=70%&gt;Spinebeak Kai&lt;/size&gt;</entry>
+    <entry name="NAME_POND_SKATER">池塘滑行者&lt;br&gt;&lt;size=70%&gt;Pond Skipper&lt;/size&gt;</entry>
+    <entry name="NAME_RHINO">犀牛格伦德&lt;br&gt;&lt;size=70%&gt;Rhinogrund&lt;/size&gt;</entry>
+    <entry name="NAME_ROACHFEEDER_SHORT">蟑螂捕手&lt;br&gt;&lt;size=70%&gt;Roachcatcher&lt;/size&gt;</entry>
+    <entry name="NAME_ROACHFEEDER_TALL">蟑螂饲养者&lt;br&gt;&lt;size=70%&gt;Roachfeeder&lt;/size&gt;</entry>
+    <entry name="NAME_ROACHKEEPER">蟑螂守护者&lt;br&gt;&lt;size=70%&gt;Roachkeeper&lt;/size&gt;</entry>
+    <entry name="NAME_ROACHKEEPER_CHEF">失宠厨师卢戈利&lt;br&gt;&lt;size=70%&gt;Disgraced Chef Lugoli&lt;/size&gt;</entry>
+    <entry name="NAME_ROACHKEEPER_CHEF_TINY">蟑螂侍者&lt;br&gt;&lt;size=70%&gt;Roachserver&lt;/size&gt;</entry>
+    <entry name="NAME_ROCK_ROLLER">燧石甲虫&lt;br&gt;&lt;size=70%&gt;Flintbeetle&lt;/size&gt;</entry>
+    <entry name="NAME_ROOF_CRAB">岩蟹&lt;br&gt;&lt;size=70%&gt;Craggler&lt;/size&gt;</entry>
+    <entry name="NAME_ROSARY_PILGRIM">贪婪朝圣者&lt;br&gt;&lt;size=70%&gt;Covetous Pilgrim&lt;/size&gt;</entry>
+    <entry name="NAME_ROSARY_THIEF">偷窃蝇&lt;br&gt;&lt;size=70%&gt;Snitchfly&lt;/size&gt;</entry>
+    <entry name="NAME_SAND_CENTIPEDE">沙雕虫&lt;br&gt;&lt;size=70%&gt;Sandcarver&lt;/size&gt;</entry>
+    <entry name="NAME_SCHOLAR">金库守护者&lt;br&gt;&lt;size=70%&gt;Vaultkeeper&lt;/size&gt;</entry>
+    <entry name="NAME_SCROLLKEEPER">卷轴阅读者&lt;br&gt;&lt;size=70%&gt;Scrollreader&lt;/size&gt;</entry>
+    <entry name="NAME_SETH">神殿守护者赛斯&lt;br&gt;&lt;size=70%&gt;Shrine Guardian Seth&lt;/size&gt;</entry>
+    <entry name="NAME_SHAKRA">沙克拉&lt;br&gt;&lt;size=70%&gt;Shakra&lt;/size&gt;</entry>
+    <entry name="NAME_SHELLWOOD_GNAT">壳木蚋&lt;br&gt;&lt;size=70%&gt;Shellwood Gnat&lt;/size&gt;</entry>
+    <entry name="NAME_SHELLWOOD_WASP">木胡蜂&lt;br&gt;&lt;size=70%&gt;Wood Wasp&lt;/size&gt;</entry>
+    <entry name="NAME_SHELL_FOSSIL_MIMIC">碎片拉德&lt;br&gt;&lt;size=70%&gt;Shardillard&lt;/size&gt;</entry>
+    <entry name="NAME_SHIELD_DOCK_WORKER">烟岩筛选者&lt;br&gt;&lt;size=70%&gt;Smokerock Sifter&lt;/size&gt;</entry>
+    <entry name="NAME_SILK_BOSS">大母丝&lt;br&gt;&lt;size=70%&gt;Grand Mother Silk&lt;/size&gt;</entry>
+    <entry name="NAME_SKULL_KING">骷髅暴君&lt;br&gt;&lt;size=70%&gt;Skull Tyrant&lt;/size&gt;</entry>
+    <entry name="NAME_SLAB_FLY_BROODMOTHER">育母&lt;br&gt;&lt;size=70%&gt;Broodmother&lt;/size&gt;</entry>
+    <entry name="NAME_SLAB_FLY_LARGE">监护苍蝇&lt;br&gt;&lt;size=70%&gt;Wardenfly&lt;/size&gt;</entry>
+    <entry name="NAME_SLAB_FLY_MID">护卫蝇&lt;br&gt;&lt;size=70%&gt;Guardfly&lt;/size&gt;</entry>
+    <entry name="NAME_SLAB_FLY_SMALL">疤蝇&lt;br&gt;&lt;size=70%&gt;Scabfly&lt;/size&gt;</entry>
+    <entry name="NAME_SLAB_FLY_SMALL_FRESH">新鲜飞虫&lt;br&gt;&lt;size=70%&gt;Freshfly&lt;/size&gt;</entry>
+    <entry name="NAME_SLAB_PRISONER_FLY_NEW">微弱忏悔者&lt;br&gt;&lt;size=70%&gt;Puny Penitent&lt;/size&gt;</entry>
+    <entry name="NAME_SLAB_PRISONER_LEAPER_NEW">忏悔者&lt;br&gt;&lt;size=70%&gt;Penitent&lt;/size&gt;</entry>
+    <entry name="NAME_SMALL_CRAB">岩蟹&lt;br&gt;&lt;size=70%&gt;Cragglite&lt;/size&gt;</entry>
+    <entry name="NAME_SONG_ADMINISTRATOR">大臣&lt;br&gt;&lt;size=70%&gt;Minister&lt;/size&gt;</entry>
+    <entry name="NAME_SONG_AUTOMATON_01">齿轮合唱虫&lt;br&gt;&lt;size=70%&gt;Cogwork Choirbug&lt;/size&gt;</entry>
+    <entry name="NAME_SONG_AUTOMATON_02">齿轮净化者&lt;br&gt;&lt;size=70%&gt;Cogwork Cleanser&lt;/size&gt;</entry>
+    <entry name="NAME_SONG_AUTOMATON_BALL">Cogwork Clapper</entry>
+    <entry name="NAME_SONG_AUTOMATON_FLY">Cogworker</entry>
+    <entry name="NAME_SONG_AUTOMATON_FLY_SPIKE">齿轮脊柱&lt;br&gt;&lt;size=70%&gt;Cogwork Spine&lt;/size&gt;</entry>
+    <entry name="NAME_SONG_AUTOMATON_GOOMBA">齿轮爬虫&lt;br&gt;&lt;size=70%&gt;Cogwork Crawler&lt;/size&gt;</entry>
+    <entry name="NAME_SONG_AUTOMATON_SHIELD">齿轮防御者&lt;br&gt;&lt;size=70%&gt;Cogwork Defender&lt;/size&gt;</entry>
+    <entry name="NAME_SONG_CREEPER">殡葬者&lt;br&gt;&lt;size=70%&gt;Mortician&lt;/size&gt;</entry>
+    <entry name="NAME_SONG_GOLEM">第四合唱团&lt;br&gt;&lt;size=70%&gt;Fourth Chorus&lt;/size&gt;</entry>
+    <entry name="NAME_SONG_HANDMAIDEN">爪侍&lt;br&gt;&lt;size=70%&gt;Clawmaiden&lt;/size&gt;</entry>
+    <entry name="NAME_SONG_HEAVY_SENTRY">合唱拍击者&lt;br&gt;&lt;size=70%&gt;Choir Clapper&lt;/size&gt;</entry>
+    <entry name="NAME_SONG_KNIGHT">第二哨兵&lt;br&gt;&lt;size=70%&gt;Second Sentinel&lt;/size&gt;</entry>
+    <entry name="NAME_SONG_PILGRIM_01">使者&lt;br&gt;&lt;size=70%&gt;Envoy&lt;/size&gt;</entry>
+    <entry name="NAME_SONG_PILGRIM_02">外科医生&lt;br&gt;&lt;size=70%&gt;Surgeon&lt;/size&gt;</entry>
+    <entry name="NAME_SONG_PILGRIM_03">歌者&lt;br&gt;&lt;size=70%&gt;Choristor&lt;/size&gt;</entry>
+    <entry name="NAME_SONG_PILGRIM_MAESTRO">指挥家&lt;br&gt;&lt;size=70%&gt;Maestro&lt;/size&gt;</entry>
+    <entry name="NAME_SONG_REED">芦苇&lt;br&gt;&lt;size=70%&gt;Reed&lt;/size&gt;</entry>
+    <entry name="NAME_SONG_REED_GRAND">大芦苇&lt;br&gt;&lt;size=70%&gt;Grand Reed&lt;/size&gt;</entry>
+    <entry name="NAME_SONG_SCHOLAR_ACOLYTE">库生&lt;br&gt;&lt;size=70%&gt;Vaultborn&lt;/size&gt;</entry>
+    <entry name="NAME_SONG_THREADED_HUSK">残丝空壳&lt;br&gt;&lt;size=70%&gt;Dreg Husk&lt;/size&gt;</entry>
+    <entry name="NAME_SONG_THREADED_HUSK_SPIN">Dregwheel</entry>
+    <entry name="NAME_SPIKE_LAZY_FLYER">伊莫巴&lt;br&gt;&lt;size=70%&gt;Imoba&lt;/size&gt;</entry>
+    <entry name="NAME_SPIKE_SWIMMER">钢刺凯&lt;br&gt;&lt;size=70%&gt;Steelspine Kai&lt;/size&gt;</entry>
+    <entry name="NAME_SPINE_FLOATER">霍克&lt;br&gt;&lt;size=70%&gt;Hoker&lt;/size&gt;</entry>
+    <entry name="NAME_SPINNER_BOSS">寡妇&lt;br&gt;&lt;size=70%&gt;Widow&lt;/size&gt;</entry>
+    <entry name="NAME_SPLINTER_QUEEN">裂片姐妹&lt;br&gt;&lt;size=70%&gt;Sister Splinter&lt;/size&gt;</entry>
+    <entry name="NAME_STICK_INSECT">碎片&lt;br&gt;&lt;size=70%&gt;Splinter&lt;/size&gt;</entry>
+    <entry name="NAME_STICK_INSECT_CHARGER">碎角虫&lt;br&gt;&lt;size=70%&gt;Splinterhorn&lt;/size&gt;</entry>
+    <entry name="NAME_STICK_INSECT_FLYER">碎片树皮&lt;br&gt;&lt;size=70%&gt;Splinterbark&lt;/size&gt;</entry>
+    <entry name="NAME_SURFACE_SCUTTLER">斯克里尔&lt;br&gt;&lt;size=70%&gt;Skrill&lt;/size&gt;</entry>
+    <entry name="NAME_SWAMP_BARNACLE">巴纳克&lt;br&gt;&lt;size=70%&gt;Barnak&lt;/size&gt;</entry>
+    <entry name="NAME_SWAMP_DRIFTER">蛾叶拉尼亚&lt;br&gt;&lt;size=70%&gt;Mothleaf Lagnia&lt;/size&gt;</entry>
+    <entry name="NAME_SWAMP_DUCTSUCKER">管道吸虫&lt;br&gt;&lt;size=70%&gt;Ductsucker&lt;/size&gt;</entry>
+    <entry name="NAME_SWAMP_GOOMBA">沼泽虫&lt;br&gt;&lt;size=70%&gt;Miremite&lt;/size&gt;</entry>
+    <entry name="NAME_SWAMP_MOSQUITO">沼泽蚊&lt;br&gt;&lt;size=70%&gt;Swamp Squit&lt;/size&gt;</entry>
+    <entry name="NAME_SWAMP_MOSQUITO_SKINNY">吐唾蚊&lt;br&gt;&lt;size=70%&gt;Spit Squit&lt;/size&gt;</entry>
+    <entry name="NAME_SWAMP_MUCKMAN">斯蒂尔金&lt;br&gt;&lt;size=70%&gt;Stilkin&lt;/size&gt;</entry>
+    <entry name="NAME_SWAMP_MUCKMAN_TALL">斯蒂尔金捕手&lt;br&gt;&lt;size=70%&gt;Stilkin Trapper&lt;/size&gt;</entry>
+    <entry name="NAME_SWAMP_SHAMAN">伟大的格罗尔&lt;br&gt;&lt;size=70%&gt;Groal the Great&lt;/size&gt;</entry>
+    <entry name="NAME_TAR_SLUG">熔岩虫&lt;br&gt;&lt;size=70%&gt;Lavalug&lt;/size&gt;</entry>
+    <entry name="NAME_TAR_SLUG_HUGE">熔岩拉加&lt;br&gt;&lt;size=70%&gt;Lavalarga&lt;/size&gt;</entry>
+    <entry name="NAME_TORMENTED_TROBBIO">受折磨的特罗比奥&lt;br&gt;&lt;size=70%&gt;Tormented Trobbio&lt;/size&gt;</entry>
+    <entry name="NAME_TROBBIO">特罗比奥&lt;br&gt;&lt;size=70%&gt;Trobbio&lt;/size&gt;</entry>
+    <entry name="NAME_UNDERSTORE_AUTOMATON">齿轮飞虫&lt;br&gt;&lt;size=70%&gt;Cogwork Underfly&lt;/size&gt;</entry>
+    <entry name="NAME_UNDERSTORE_AUTOMATON_EX">齿轮搬运者&lt;br&gt;&lt;size=70%&gt;Cogwork Hauler&lt;/size&gt;</entry>
+    <entry name="NAME_UNDERSTORE_HEAVY">下曲柄&lt;br&gt;&lt;size=70%&gt;Undercrank&lt;/size&gt;</entry>
+    <entry name="NAME_UNDERSTORE_MITE_GIANT">巨型披巾螨&lt;br&gt;&lt;size=70%&gt;Giant Drapemite&lt;/size&gt;</entry>
+    <entry name="NAME_UNDERSTORE_POKER">地下戳刺者&lt;br&gt;&lt;size=70%&gt;Underpoke&lt;/size&gt;</entry>
+    <entry name="NAME_UNDERSTORE_SMALL">地下工作者&lt;br&gt;&lt;size=70%&gt;Underworker&lt;/size&gt;</entry>
+    <entry name="NAME_UNDERSTORE_THROWER">地底阁楼&lt;br&gt;&lt;size=70%&gt;Underloft&lt;/size&gt;</entry>
+    <entry name="NAME_VAMPIRE_GNAT">沼翼&lt;br&gt;&lt;size=70%&gt;Moorwing&lt;/size&gt;</entry>
+    <entry name="NAME_WEAVER_SERVITOR">仆从伊格尼姆&lt;br&gt;&lt;size=70%&gt;Servitor Ignim&lt;/size&gt;</entry>
+    <entry name="NAME_WEAVER_SERVITOR_LARGE">仆从博兰&lt;br&gt;&lt;size=70%&gt;Servitor Boran&lt;/size&gt;</entry>
+    <entry name="NAME_WHITE_PALACE_FLY">翼模&lt;br&gt;&lt;size=70%&gt;Wingmould&lt;/size&gt;</entry>
+    <entry name="NAME_WISP">幽灵&lt;br&gt;&lt;size=70%&gt;Wisp&lt;/size&gt;</entry>
+    <entry name="NAME_WISP_PYRE_EFFIGY">火焰之父&lt;br&gt;&lt;size=70%&gt;Father of the Flame&lt;/size&gt;</entry>
+    <entry name="NAME_WRAITH">幽灵&lt;br&gt;&lt;size=70%&gt;Wraith&lt;/size&gt;</entry>
+    <entry name="NAME_ZAP_CORE_ENEMY">电伏虫&lt;br&gt;&lt;size=70%&gt;Voltvyrm&lt;/size&gt;</entry>
+    <entry name="NOTES_DEFEAT">再击败{0}个以完成猎人的笔记。&lt;br&gt;&lt;size=70%&gt;Defeat {0} more to complete the hunter’s notes.&lt;/size&gt;</entry>
+    <entry name="NOTE_ABYSS_CRAWLER">一个我早已熟悉的生物。我怀疑无论我走多远，只要我深入足够深，它们总会在那里。&lt;br&gt;&lt;size=70%&gt;A creature long familiar to me. I suspect that no matter how far I travel, if I descend deep enough they will always be there.&lt;/size&gt;</entry>
+    <entry name="NOTE_ABYSS_CRAWLER_LARGE">这些生物长得很大，但我从未观察到它们进食或睡觉。它们看起来像是简单的虫子……但我怀疑它们并不是真正的同类。&lt;br&gt;&lt;size=70%&gt;These ones grow large, yet I have never observed them eating, or sleeping. They seem such simple bugs... but I suspect they are not truly our cousins.&lt;/size&gt;</entry>
+    <entry name="NOTE_ABYSS_MASS">一种由虫子对力量的绝望希望所诞生的生物。很少有人拥有召唤虚空的技能，而那些能够召唤的人中，没有人能驯服它。&lt;br&gt;&lt;size=70%&gt;A creature born of a bug’s desperate hope for strength. Few possess the skill to call the void, and of those that can, none possess the means to tame it.&lt;/size&gt;</entry>
+    <entry name="NOTE_ABYSS_TENDRIL">将吞噬万物的虚空……在它选择的带刺形态中，其本质清晰可见。&lt;br&gt;&lt;size=70%&gt;The void that will claim all things... In the barbed forms it chooses its nature can be seen clear.&lt;/size&gt;</entry>
+    <entry name="NOTE_ARBORIUM_KEEPER">从一开始，他们的任务就是无望的。这些荒野永远无法在如此人工的空间中复制。&lt;br&gt;&lt;size=70%&gt;From the outset, theirs was a hopeless task. Those wild lands could never be replicated within a space so artificial.&lt;/size&gt;</entry>
+    <entry name="NOTE_ASPID_COLLECTOR">在其自然状态下，它会避开潜在的捕食者，但法洛姆的幽灵现在迫使它变得具有攻击性。幸运的是，它的下颚不适合战斗。&lt;br&gt;&lt;size=70%&gt;In its natural state it would avoid potential predators, but Pharloom’s Haunting now compels it to aggression. Fortunately, its jaws are ill-suited for combat.&lt;/size&gt;</entry>
+    <entry name="NOTE_BELL_FLY">巨大而柔软，这一奇妙的组合被他们的幽灵侵略性所毁。&lt;br&gt;&lt;size=70%&gt;Huge and soft, a fantastic combination ruined by their haunted aggression.&lt;/size&gt;</entry>
+    <entry name="NOTE_BELL_GOOMBA">我非常想感受它们柔软的皮毛，只要它们不那么敌对。&lt;br&gt;&lt;size=70%&gt;I would very much like to feel their soft fur, if only they weren’t so hostile.&lt;/size&gt;</entry>
+    <entry name="NOTE_BLACK_THREAD_CORE">丝与甲壳被腐化。那虚空现在试图完全占领这片土地。这些可怜的甲壳只是开始。&lt;br&gt;&lt;size=70%&gt;Silk and shells corrupted. That void seeks now to claim this land whole. These poor shells are only the beginning.&lt;/size&gt;</entry>
+    <entry name="NOTE_BLADE_SPIDER">它们的攻击让我想起了自己的技能，虽然它们的才能纯粹源于本能。我的技巧是通过艰苦训练形成的。&lt;br&gt;&lt;size=70%&gt;Something in their assault reminds me of my own skill, though their talents are born purely of instinct. My technique is formed from hard training.&lt;/size&gt;</entry>
+    <entry name="NOTE_BLADE_SPIDER_HANG">聪明的猎手学会长时间埋伏，总是准备好打出第一击。&lt;br&gt;&lt;size=70%&gt;A smart hunter learns to wait long in ambush, always ready to strike the first blow.&lt;/size&gt;</entry>
+    <entry name="NOTE_BLOAT_ROACH">它的形态荒谬... 它怎么可能悬浮在空中？它胃中的有毒气体一定是它轻盈的原因。&lt;br&gt;&lt;size=70%&gt;Its form is absurd... Surely it should not be able to hold itself in the air? The noxious gases in its stomach must provide its levity.&lt;/size&gt;</entry>
+    <entry name="NOTE_BLOOM_PUNCHER">仅仅是伪装面具就足以吓跑较小的害虫。&lt;br&gt;&lt;size=70%&gt;The false mask alone is frightening enough to scare away smaller pests.&lt;/size&gt;</entry>
+    <entry name="NOTE_BLOOM_SHOOTER">它拥有非凡的感知能力。即使没有发出一丝声音，也能轻松发现我。&lt;br&gt;&lt;size=70%&gt;What exceptional senses it possesses. It detects me with ease, even when not a single sound is made.&lt;/size&gt;</entry>
+    <entry name="NOTE_BLUE_ASSISTANT">他不小心用那种诅咒物质播种了这些洞穴……他的最终命运似乎是对这些努力的公平回报，但我感到有些同情。这是一种诱人的力量。&lt;br&gt;&lt;size=70%&gt;He carelessly seeded these caves with that cursed substance... His final fate seems fair reward for those efforts, yet I feel some sympathy. It is an alluring power.&lt;/size&gt;</entry>
+    <entry name="NOTE_BONE_BEAST">这个与我结盟，要么是感谢救命之恩，要么是尊重被视为平等者。无论原因如何，他们的友谊是受欢迎的。&lt;br&gt;&lt;size=70%&gt;This one has allied themself with me, either as thanks for their saving or respect for one judged as equal. Whichever the reason, their fellowship is welcome.&lt;/size&gt;</entry>
+    <entry name="NOTE_BONE_CIRCLER">它们圆胖的形状使它们非常适合靶练。很难抵挡住测试我的射击技巧的诱惑……&lt;br&gt;&lt;size=70%&gt;Their plump, round shape makes them well-suited for target practice. Difficult to resist testing my aim on them...&lt;/size&gt;</entry>
+    <entry name="NOTE_BONE_CIRCLER_VICIOUS">与其庞大的体型相比，它的翅膀相当小。也许它利用这些炽热土地的温暖空气来帮助保持飞行。如果是这样，那就很聪明。&lt;br&gt;&lt;size=70%&gt;Its wings are quite small compared to its bulk. Perhaps it uses the warm air of these fiery lands to help stay airborne. Clever, if so.&lt;/size&gt;</entry>
+    <entry name="NOTE_BONE_CRAWLER">我喜欢这种简单而有效的陷阱，比如这只虫子的可伸缩尖刺。一个不警惕的捕食者会被彻底刺穿。&lt;br&gt;&lt;size=70%&gt;I am fond of simple, effective traps such as this bug’s extendable spikes. An unwary predator would be skewered clean through.&lt;/size&gt;</entry>
+    <entry name="NOTE_BONE_FLYER">围绕这个简单生物跳舞，它来回冲刺，这是我小时候喜欢的游戏。唉，我现在有更紧迫的事情要处理。&lt;br&gt;&lt;size=70%&gt;Dancing around this simple creature as it charges back and forth is the sort of game I delighted in as a child. Alas, I now have more pressing matters to attend to.&lt;/size&gt;</entry>
+    <entry name="NOTE_BONE_FLYER_GIANT">文明从这个王国的顶端侵入，但低地仍由巨兽统治。它的咆哮唤醒了我内心深处的某种原始本能。&lt;br&gt;&lt;size=70%&gt;Civilisation encroaches from this kingdom’s crown, but the lowlands are still ruled by great beasts. Its roar stirs something deep within me, some primal instinct.&lt;/size&gt;</entry>
+    <entry name="NOTE_BONE_GOOMBA">在每个地方，生物都会找到新的和令人惊讶的方式来伪装自己。人们必须时刻保持警惕。&lt;br&gt;&lt;size=70%&gt;In every land, creatures find new and surprising ways to disguise themselves. One must be wary always.&lt;/size&gt;</entry>
+    <entry name="NOTE_BONE_GOOMBA_BOUNCE_FLY">如此虚弱的生物只能因这些超热洞穴中捕食者的稀少而生存。&lt;br&gt;&lt;size=70%&gt;Such feeble creatures could only survive thanks to the rarity of predators in these super-heated caverns.&lt;/size&gt;</entry>
+    <entry name="NOTE_BONE_GOOMBA_LARGE">要么是它的体型让它无所畏惧，要么是幽灵的存在消除了它的自我保护意识。&lt;br&gt;&lt;size=70%&gt;Either its size has made it fearless or the Haunting has removed its sense of self-preservation.&lt;/size&gt;</entry>
+    <entry name="NOTE_BONE_HOPPER">尽管它的壳被幽灵缠绕，但它并没有被侵蚀为攻击性。它逃跑的欲望依然强烈。&lt;br&gt;&lt;size=70%&gt;Despite the Haunting of its shell, it has not been overcome with aggression. Its desire to flee remains too strong.&lt;/size&gt;</entry>
+    <entry name="NOTE_BONE_HOPPER_GIANT">在它们纤细优雅的四肢中隐藏着惊人的力量。骑在它上面会是一种乐趣...&lt;br&gt;&lt;size=70%&gt;There is surprising strength hidden in their thin, elegant limbs. It would be a pleasure to ride upon it...&lt;/size&gt;</entry>
+    <entry name="NOTE_BONE_HUNTER">凶猛、强壮且纪律严明……但这些品质并不能保护它们免受幽灵的侵袭。在这些土地上，这样的命运是否不可避免？&lt;br&gt;&lt;size=70%&gt;Fierce, strong and disciplined... yet these qualities do not protect them from the Haunting. Is such a fate inevitable in these lands?&lt;/size&gt;</entry>
+    <entry name="NOTE_BONE_HUNTER_BUZZER">它们会成为有效的狩猎伙伴，尽管即使没有幽灵，我怀疑它们的忠诚始终会留给它们的族群。&lt;br&gt;&lt;size=70%&gt;They would make effective hunting companions, though even without the Haunting I suspect their loyalty would always remain to their clan.&lt;/size&gt;</entry>
+    <entry name="NOTE_BONE_HUNTER_CHIEF">他们的技能曾使他们被选中，我可以清楚地看到原因。他们的生活和训练都是为了这项职责。&lt;br&gt;&lt;size=70%&gt;Their skill once saw them chosen, and I can plainly see why. They would have lived and trained only for this duty.&lt;/size&gt;</entry>
+    <entry name="NOTE_BONE_HUNTER_CHILD">尽管年轻，他们是令人印象深刻的对手。看起来他们的部落很可能从出生起就接受战斗训练。&lt;br&gt;&lt;size=70%&gt;Despite their youth, they are impressive opponents. It seems likely their tribe were trained for combat from birth.&lt;/size&gt;</entry>
+    <entry name="NOTE_BONE_HUNTER_FLY">年轻时，我羡慕所有有翅膀的虫子。我甚至幻想自己可能长出一对……后来我明白了。接受身体的局限……并在需要时用工具增强。&lt;br&gt;&lt;size=70%&gt;In my youth, I envied all bugs with wings. I even fancied I might grow a pair... I have since learned better. Accept the limitations of one’s body... and augment with tools as needed.&lt;/size&gt;</entry>
+    <entry name="NOTE_BONE_HUNTER_THROW">他们的外壳完美适合他们的职责，是战士的壁垒和熟练的战斗者。如果我希望获得他们的宝藏，我必须全力以赴。&lt;br&gt;&lt;size=70%&gt;Theirs is the perfect shell for their duty, a wall of a warrior and an adept fighter. If I hope to claim their treasures, I must bring my best.&lt;/size&gt;</entry>
+    <entry name="NOTE_BONE_HUNTER_TINY">这些虫子主要作为他们部落战士的寻找者和觅食者。战斗并不是他们的本性。&lt;br&gt;&lt;size=70%&gt;These bugs work mainly as finders and foragers for the warriors of their tribe. Combat has not long been their nature.&lt;/size&gt;</entry>
+    <entry name="NOTE_BONE_HUNTER_TRAPPER">他的足迹和陷阱... 从一开始就应该很明显，这位老猎人试图将我引入。但是什么原因驱使他如此残酷地测试自己？这个答案我想我永远不会知道。&lt;br&gt;&lt;size=70%&gt;His tracks and traps... It should have been obvious from the start, this old hunter sought to draw me in. But what reason drove him to test himself so brutally? That answer I suspect I shall never know. &lt;/size&gt;</entry>
+    <entry name="NOTE_BONE_ROLLER">它们粗糙的、有棱纹的壳紧紧抓住任何表面。即使是墙壁和屋顶也成为这些灵活虫子的路径。&lt;br&gt;&lt;size=70%&gt;Their rough, ridged shell grips tight to any surface. Even walls and roofs become pathways for these nimble bugs.&lt;/size&gt;</entry>
+    <entry name="NOTE_BONE_SPITTER">它粘稠的唾液无疑可以作为一种有用的工艺材料，如果新鲜模制的话。不幸的是，我无法停下来进行实验。&lt;br&gt;&lt;size=70%&gt;Its sticky spit would no doubt make a useful crafting material if moulded fresh. Unfortunately, I cannot stop to experiment.&lt;/size&gt;</entry>
+    <entry name="NOTE_BONE_THUMPER">庞大的体型使其成为有效的武器，但需要大量的食物。这种生物大部分时间都在进食。对某些人来说，这是一种可接受的生活。&lt;br&gt;&lt;size=70%&gt;Sheer bulk makes for an effective weapon, but requires much sustenance. This creature would have spent most of its time eating. An acceptable life for some.&lt;/size&gt;</entry>
+    <entry name="NOTE_BONE_WORM">它们不停地在岩石和骨头中翻腾，似乎从不休息。它们有目的地吗？还是被迫永远向更深处挖掘？&lt;br&gt;&lt;size=70%&gt;They ceaselessly churn through rock and bone without ever seeming to rest. Do they have a destination? Or are they compelled to dig forever deeper?&lt;/size&gt;</entry>
+    <entry name="NOTE_BONE_WORM_BLUEBLOOD">Pharloom将很快了解到这种物质的诅咒。它所提供的好处可能会迅速被抵消。&lt;br&gt;&lt;size=70%&gt;Pharloom shall quickly learn the curse of this substance. What benefits it provides can be swiftly outweighed.&lt;/size&gt;</entry>
+    <entry name="NOTE_BONE_WORM_BLUETURRET">在我的家乡洞穴中，当这种物质曾被允许繁盛时，我见过类似的畸变。这是强烈混杂着厌恶的奇迹。&lt;br&gt;&lt;size=70%&gt;In my home caves, when once this substance was allowed to flourish, I saw similar aberrations. This is wonder tainted strong with revulsion.&lt;/size&gt;</entry>
+    <entry name="NOTE_CENTIPEDE_TRAP">一种常见的虫子，尽管不容小觑。它们其他感官的敏锐足以弥补它们视力的不足。&lt;br&gt;&lt;size=70%&gt;A common enough bug, though not to be underestimated. The acuteness of their other senses more than makes up for their lack of vision.&lt;/size&gt;</entry>
+    <entry name="NOTE_CITADEL_BAT">像是某种活过来的织物。它的皮毛与它所栖息的破布完美匹配。&lt;br&gt;&lt;size=70%&gt;Like fabric somehow sprung to life. Its pelt is perfectly matched to the rags it infests. &lt;/size&gt;</entry>
+    <entry name="NOTE_CITADEL_BAT_LARGE">贪婪总会让一些虫子超越它们的同类。&lt;br&gt;&lt;size=70%&gt;Greed will always see some bugs swell above their kin.&lt;/size&gt;</entry>
+    <entry name="NOTE_CLOCKWORK_DANCER">两个齿轮虫，但灵魂似乎是单一的？一种悲伤但精湛的生命模仿，被注入铁壳中。&lt;br&gt;&lt;size=70%&gt;Two cogwork bugs, and yet the soul seemed singular? A sad, yet masterful imitation of life, imbued inside shells of iron.&lt;/size&gt;</entry>
+    <entry name="NOTE_CLOVERSTAG">一种令人印象深刻的模仿行为。为了与其土地如此接近地匹配，他们的苜蓿洞穴必须经过无数代人的维持。&lt;br&gt;&lt;size=70%&gt;An impressive act of mimicry. To match so closely with its land their clover caves must have sustained through generations uncounted.&lt;/size&gt;</entry>
+    <entry name="NOTE_CLOVERSTAG_WHITE">记忆中真实的神话。这个生物似乎与周围的植物完全融为一体。它是否真的如我所见般存在过？&lt;br&gt;&lt;size=70%&gt;Myth made real in memory. The creature seemed completely at one with the flora around it. Did it ever truly exist as I have seen it? &lt;/size&gt;</entry>
+    <entry name="NOTE_CLOVER_DANCER">爱上与自己如此相似的人，是无私还是虚荣呢？&lt;br&gt;&lt;size=70%&gt;For one to love another so similar to themselves, is that selfless or vain?&lt;/size&gt;</entry>
+    <entry name="NOTE_CONDUCTOR_BOSS">如此多的虫魂，沉迷于丝，被其吞噬。他们的痛苦将永远留在那个深渊。即便是我，也没有足够的力量去净化它。&lt;br&gt;&lt;size=70%&gt;The souls of so many bugs, obsessed with Silk, consumed by it. Their pain shall forever remain in that pit. Even I do not possess strength enough to cleanse it.&lt;/size&gt;</entry>
+    <entry name="NOTE_CORAL_BIG_JELLYFISH">当被击败时，它会分裂成许多较小的形态。又一个君主之前这片土地上的非凡生物。&lt;br&gt;&lt;size=70%&gt;When defeated, it splits into many smaller forms. Yet another remarkable creature of this land before the monarch.&lt;/size&gt;</entry>
+    <entry name="NOTE_CORAL_BRAWLER">在他们的结壳领域中匹配后变得更加坚韧。他们一定一生都生活在他们的塔内，才能如此指挥它。&lt;br&gt;&lt;size=70%&gt;Far tougher for being matched inside their encrusted domain. They must have lived their whole lives within their tower, to command it so.&lt;/size&gt;</entry>
+    <entry name="NOTE_CORAL_BUBBLE_BRUTE">这个虫子与壳层生长的融合……似乎是故意的，尽管我想象这种结合远不舒适。&lt;br&gt;&lt;size=70%&gt;This bug’s fusion with the crust-growth... It seems intentional, though I imagine the union is far from comfortable.&lt;/size&gt;</entry>
+    <entry name="NOTE_CORAL_CONCH_DRILLER">它在地面间穿梭的方式几乎带有一种玩乐的性质。这是一种有趣且有效的伏击猎物的方法。&lt;br&gt;&lt;size=70%&gt;The way it darts in and out of the ground has an almost playful quality to it. An amusing and effective way to ambush prey.&lt;/size&gt;</entry>
+    <entry name="NOTE_CORAL_CONCH_DRILLER_GIANT">与另一只配对是一种基本本能，这给一些虫子带来了极大的快乐。我曾寻求类似的结合，但我的伴侣中没有一个能匹配我的寿命。&lt;br&gt;&lt;size=70%&gt;To pair with another is a base instinct, and one that brings some bugs great joy. I once sought similar union, but of my own mates none could match my lifespan. &lt;/size&gt;</entry>
+    <entry name="NOTE_CORAL_CONCH_SHOOTER">它抛出的面具反弹轨迹很容易让人措手不及，特别是在狭窄的角落。&lt;br&gt;&lt;size=70%&gt;It is easy to be caught off-guard by the ricocheting trajectory of its flung mask, especially in tight corners. &lt;/size&gt;</entry>
+    <entry name="NOTE_CORAL_CONCH_SHOOTER_HEAVY">用其锋利的面具精准射击。其攻击性对其瞄准没有不良影响。&lt;br&gt;&lt;size=70%&gt;A fine shot with its sharp mask. Its aggression has no ill effect on its aim.&lt;/size&gt;</entry>
+    <entry name="NOTE_CORAL_CONCH_STABBER">静静地等待猎物误入其路径。这种技巧不应被轻视。无论什么有效，才是最好的。&lt;br&gt;&lt;size=70%&gt;Passively waits for prey to blunder into its path. A technique that should not necessarily be derided. Whatever is effective is best.&lt;/size&gt;</entry>
+    <entry name="NOTE_CORAL_FLYER">它的训练与我相似，偏爱快速打击和迅速移动。也许曾经是猎人？&lt;br&gt;&lt;size=70%&gt;Its training resembles my own, favouring fast strikes and rapid movement. Once a hunter, perhaps?&lt;/size&gt;</entry>
+    <entry name="NOTE_CORAL_FLYER_THROW">不是前线部队，但在我攻击他们的塔时，所有人都出来看我被静止。&lt;br&gt;&lt;size=70%&gt;Not a frontline force but in my assault upon their tower all emerge to see me stilled.&lt;/size&gt;</entry>
+    <entry name="NOTE_CORAL_GOOMBAS">隐藏在他们塔楼匹配的壳层中，这些较小的虫子将得以生存和繁荣。&lt;br&gt;&lt;size=70%&gt;Hidden amongst their tower’s matching crust, these smaller bugs would have survived and thrived. &lt;/size&gt;</entry>
+    <entry name="NOTE_CORAL_GOOMBA_LARGE">自然扭曲……这只虫子生来娇小温和。城堡将其变形，徒劳地希望它能维持。&lt;br&gt;&lt;size=70%&gt;Nature distorted... This bug was born tiny and mild. The Citadel deformed it in futile hope it may sustain.&lt;/size&gt;</entry>
+    <entry name="NOTE_CORAL_HUNTER">在速度与力量的较量中，我见过敏捷者更常胜出，这一教训我铭记于心。&lt;br&gt;&lt;size=70%&gt;In contests of speed against strength, I have seen the swift more often triumphant, a lesson I have taken to my own heart.&lt;/size&gt;</entry>
+    <entry name="NOTE_CORAL_JUDGE">他们无情地消灭任何被视为不纯的朝圣者或路人。无数的尸壳散落在他们旁边的道路上，讲述了他们的最终决定。&lt;br&gt;&lt;size=70%&gt;They remorsely eliminate any pilgrim or passerby deemed impure to their sight. The countless husks, strewn on paths beside them, tell of their conclusive decisions.&lt;/size&gt;</entry>
+    <entry name="NOTE_CORAL_JUDGE_CHILD">如果有机会，这些生物会成长为更大更具压迫感的形态。&lt;br&gt;&lt;size=70%&gt;If allowed the opportunity, these creatures will grow into a form larger and more oppressive.&lt;/size&gt;</entry>
+    <entry name="NOTE_CORAL_KING">由于他的严厉管理，他的军团似乎绝对忠诚。对于不那么好斗的虫子来说，他的统治会是严苛的。&lt;br&gt;&lt;size=70%&gt;For his stern stewardship his legions seemed utterly loyal. For less combative bugs his would have been a hard rule.&lt;/size&gt;</entry>
+    <entry name="NOTE_CORAL_SPIKE_GOOMBA">它的毛皮厚实而柔滑。可惜，由于被幽灵附身，我将永远无法安全地触摸它。&lt;br&gt;&lt;size=70%&gt;Its fur is thick and silky. Sadly, lost to its Haunting, I shall never safely be able to touch it.&lt;/size&gt;</entry>
+    <entry name="NOTE_CORAL_SWIMMER_FAT">它们曾在塔楼周围大量繁殖。目睹如此丰富的生命展示是难得的机会。&lt;br&gt;&lt;size=70%&gt;They once teemed around their tower, in numbers immense. It is a rare chance to witness such a bountiful display of life.&lt;/size&gt;</entry>
+    <entry name="NOTE_CORAL_SWIMMER_LARGE">独特的面具和令人印象深刻的形态。现在只是君主之前这个土地上几乎被遗忘的标本之一。&lt;br&gt;&lt;size=70%&gt;A unique mask and impressive form. Now just another near forgotten specimen of this land before the monarch.&lt;/size&gt;</entry>
+    <entry name="NOTE_CORAL_SWIMMER_SMALL">一种最基本的生物。这个对我或其他任何人都没有威胁。&lt;br&gt;&lt;size=70%&gt;A creature at its most basic. This one is no threat to me, or any other.&lt;/size&gt;</entry>
+    <entry name="NOTE_CORAL_WARRIOR">强大教团的核心成员，训练无畏且忠诚。他们的王国是建立在他们的刀刃之上的战士王国。&lt;br&gt;&lt;size=70%&gt;The core member of a powerful order, trained fearless and faithful. Theirs was a kingdom of warriors, one built upon their blades.&lt;/size&gt;</entry>
+    <entry name="NOTE_CORAL_WARRIOR_GREY">他们在守望中坚持了很久，远远超过了他们同伴的时代，但即便如此，当被唤醒时，他们挥舞刀刃仍然轻松自如。&lt;br&gt;&lt;size=70%&gt;They held long at their vigil, far beyond the age of their brethren, yet still when roused they swung their blade with remarkable ease.&lt;/size&gt;</entry>
+    <entry name="NOTE_CRAWFATHER">他是否认出了我在这片土地的虚空状态中所扮演的角色？如果是这样，也许他的判断并不不公。对这些虫子，我带来了许多毁灭。&lt;br&gt;&lt;size=70%&gt;Did he recognise my part played in this land’s void-strung state? If so, perhaps his judgement was not unfair. To these bugs I have brought much destruction.&lt;/size&gt;</entry>
+    <entry name="NOTE_CROW">由于这种俯冲的威胁，一个简单的虫子很容易被压倒。更危险的是，它们很少单独攻击。&lt;br&gt;&lt;size=70%&gt;By this swooping menace, a simple bug could be easily overcome. More dangerous still, they rarely attack alone. &lt;/size&gt;</entry>
+    <entry name="NOTE_CROWMAN">比它们年轻的同伴更具敌意，但似乎不太可能远离它们的巢穴。&lt;br&gt;&lt;size=70%&gt;Far more hostile than their younger companions but seemingly less likely to roam far from their nest.&lt;/size&gt;</entry>
+    <entry name="NOTE_CROWMAN_DAGGER">一种懦弱的类型。他们会试图保持距离来投掷他们的锐利武器。最好快速冲上去并迅速切割。&lt;br&gt;&lt;size=70%&gt;A cowardly sort. They will try to remain at range to throw their sharp weapons. Best to rush them down and cut quick.&lt;/size&gt;</entry>
+    <entry name="NOTE_CROWMAN_DAGGER_JUROR">他们试图杀死他们唯一的生存机会。唉，任何言语都是无用的。我只能用我的刀刃回应。&lt;br&gt;&lt;size=70%&gt;They seek to slay their only chance at survival. Alas, any words would fall useless. I have only my blade to offer response.&lt;/size&gt;</entry>
+    <entry name="NOTE_CROWMAN_JUROR">好奇心促使我回应他们的召唤，但我不会让他们拖延太久。我必须迅速行动以纠正我的重大错误。&lt;br&gt;&lt;size=70%&gt;Curiosity saw me answer their summons, but I shall not allow them to stall me long. I must work fast to fix my grand mistake.&lt;/size&gt;</entry>
+    <entry name="NOTE_CROWMAN_JUROR_TINY">虚弱、害怕，并意识到即将到来的终结。我理解他们的绝望，但我的死亡不会阻止即将到来的衰落。&lt;br&gt;&lt;size=70%&gt;Weak, afraid, and aware of the imminent end. I understand their desperation, but my death will not prevent the coming fall.&lt;/size&gt;</entry>
+    <entry name="NOTE_CRYPT_WORM">一个令人沮丧的恶魔。每当我试图打倒它们时，它们就会逃到骨头下面。&lt;br&gt;&lt;size=70%&gt;A frustrating fiend. They flee beneath the bone whenever I try to strike them down. &lt;/size&gt;</entry>
+    <entry name="NOTE_CRYSTAL_DRIFTER">即使被摧毁，寒晶仍记得其原始形态。这是一种非凡的材料，或许更令人惊讶的是其中似乎蕴含着生命。&lt;br&gt;&lt;size=70%&gt;The coldshard, even when destroyed it remembers its former shape. A remarkable material, and perhaps even more astonishing there seems life contained within it.&lt;/size&gt;</entry>
+    <entry name="NOTE_CRYSTAL_DRIFTER_GIANT">这种较大的形态承载着如此多的重量，以至于几乎无法移动。&lt;br&gt;&lt;size=70%&gt;This larger form carries so much weight it can barely move from its place.&lt;/size&gt;</entry>
+    <entry name="NOTE_DOCK_BOMBER">他们的生活风险极高，随后是短暂而灼热的结局。&lt;br&gt;&lt;size=70%&gt;Theirs would be a high risk life, followed by a short, searing end.&lt;/size&gt;</entry>
+    <entry name="NOTE_DOCK_CHARGER">他们较重的钟铠甲很好地抵御了我的攻击，但在那压迫的热量下……它们能有帮助吗？&lt;br&gt;&lt;size=70%&gt;Their heavier bells armour them well against my strikes, but against that oppressive heat... can they help at all?&lt;/size&gt;</entry>
+    <entry name="NOTE_DOCK_FLYER">他们携带的那种易燃物质是一种自然奇迹，具有许多潜在的应用。每当我经过时随意地扔向我，真是浪费。&lt;br&gt;&lt;size=70%&gt;That incendiary material they carry is a natural wonder, with many potential applications. What a waste to carelessly throw it at me whenever I pass by.&lt;/size&gt;</entry>
+    <entry name="NOTE_DOCK_GUARD_THROWER">在鬼魅的疯狂中迷失，他们仍然指挥着无休止的洞穴挖掘。&lt;br&gt;&lt;size=70%&gt;Lost in the madness of the Haunting, they still commanded the endless excavation of their caves.&lt;/size&gt;</entry>
+    <entry name="NOTE_DOCK_WORKER">这个王国在金属加工方面似乎比我自己的国家更先进，很大程度上是因为其底部的天然热源。在这样的环境中工作是一项令人印象深刻的壮举。&lt;br&gt;&lt;size=70%&gt;This kingdom appears more advanced in metalwork than my own ever was, in great part due to the natural heat source at its base. Working in such an environment is an impressive feat.&lt;/size&gt;</entry>
+    <entry name="NOTE_DRAGONFLY_LARGE">当它们不妨碍我的道路时，我发现它们简单的动作相当令人愉悦。&lt;br&gt;&lt;size=70%&gt;When they do not hinder my path, I find their simple motion rather pleasant.&lt;/size&gt;</entry>
+    <entry name="NOTE_DUSTROACH">一种令人厌恶的生物。它们的存在让我感到壳体发痒。在它们数量众多的围栏中，我总是感到紧张。&lt;br&gt;&lt;size=70%&gt;A revolting creature. My shell itches at their presence. In the pens where their numbers grow vast, I am forever on edge. &lt;/size&gt;</entry>
+    <entry name="NOTE_DUSTROACH_POLLYWOG">这些生物似乎是故意在水池中饲养的。如果它们是食物，其气味表明它们的味道一定很糟糕。&lt;br&gt;&lt;size=70%&gt;These creatures look to have been bred deliberately in watery pens. If they are food to be, their scent suggests they must taste vile.&lt;/size&gt;</entry>
+    <entry name="NOTE_FARMER_CATCHER">这些虫子似乎每时每刻都在工作。为看不见的城堡服务的严酷、无尽的劳动。&lt;br&gt;&lt;size=70%&gt;These bugs look to have spent every waking moment at their work. Grim, endless labour in service of the unseen Citadel above.&lt;/size&gt;</entry>
+    <entry name="NOTE_FARMER_CENTIPEDE">他们似乎在执行一个悲惨而艰难的任务，为一个未见的城堡服务终生。&lt;br&gt;&lt;size=70%&gt;Theirs seems a sad, grueling task, serving their lifetime for a Citadel unseen.&lt;/size&gt;</entry>
+    <entry name="NOTE_FARMER_SCISSORS">是幽灵驱使他们陷入疯狂，还是他们无尽的劳作早在那之前就已是原因？&lt;br&gt;&lt;size=70%&gt;Is it the Haunting that drove them to cackling madness, or was their unending toil the cause even before that?&lt;/size&gt;</entry>
+    <entry name="NOTE_FARMER_WISP">这些人不知怎么学会了召唤和引导与他们共享灌木丛的灼热幽灵。是通过统治还是敬畏尚不清楚。&lt;br&gt;&lt;size=70%&gt;These ones somehow learnt to call and guide the scorching Wisps that share their thicket. Whether through dominance or reverence is unclear.&lt;/size&gt;</entry>
+    <entry name="NOTE_FIELDS_FLOCK_FLYERS">他们在感受到最小的威胁时呼唤同伴警告。在这里成功的狩猎意味着保持沉默和隐藏，直到决定性的一击。&lt;br&gt;&lt;size=70%&gt;They call out to warn their fellows at the smallest sense of threat. A successful hunt here means staying silent and hidden right up until the decisive strike.&lt;/size&gt;</entry>
+    <entry name="NOTE_FIELDS_FLYER">栖息时，它看起来像植物。在飞行中，其臃肿的身体很快就会破坏伪装。&lt;br&gt;&lt;size=70%&gt;When roosting, it would look convincingly plant like. In flight, its bulbous body quickly ruins the ruse.&lt;/size&gt;</entry>
+    <entry name="NOTE_FIELDS_GOOMBA">它没有防御自己的手段。它唯一的生存希望是被误认为植物。&lt;br&gt;&lt;size=70%&gt;It has no means to defend itself. Its only hope for survival is to be mistaken for a plant.&lt;/size&gt;</entry>
+    <entry name="NOTE_FIRST_WEAVER">这个躯壳拥有编织丝线成炽热符文的高超技艺。在我的一生中，我见过许多任务的符文编织。她是第一个磨练这种技能的人吗？&lt;br&gt;&lt;size=70%&gt;This one’s husk held a masterful talent, to weave Silk into blazing runes. Throughout my life, I have seen runes woven for many tasks. Was she the first to hone such skills?&lt;/size&gt;</entry>
+    <entry name="NOTE_FLOWER_DRIFTER">相当美丽的生物。在我自己的王国的宫廷中，它会被高度青睐为观赏宠物。&lt;br&gt;&lt;size=70%&gt;Quite a beautiful creature. In my own kingdom’s court it would have been highly favoured as an ornamental pet.&lt;/size&gt;</entry>
+    <entry name="NOTE_FLOWER_QUEEN">她的存在曾经维持着森林脆弱的秩序，允许虫子安全地穿越树枝。&lt;br&gt;&lt;size=70%&gt;Her presence would once have maintained the wood’s fragile order, allowing the safe passage of bugs across its branches.&lt;/size&gt;</entry>
+    <entry name="NOTE_GARMOND">一个曾经光荣的虫子的悲惨命运。那些被虚空浸透的线……它们的物理力量与它们对灵魂造成的腐蚀相比微不足道。&lt;br&gt;&lt;size=70%&gt;A tragic fate for a once honourable bug. Those void soaked threads... Their physical might is nothing compared to the corruption they wreak upon a soul.&lt;/size&gt;</entry>
+    <entry name="NOTE_GARMOND_ZAZA">他们也在寻找幽灵的核心，尽管我担心那个敌人会对他们的凡人极限构成挑战。&lt;br&gt;&lt;size=70%&gt;They too seek the spectre at the Haunting’s heart, though I fear that foe would pose a challenge beyond their mortal limits.&lt;/size&gt;</entry>
+    <entry name="NOTE_GIANT_CENTIPEDE">一个经典故事中的怪物。它的杀戮与我勇敢的旅行伙伴一起完成。&lt;br&gt;&lt;size=70%&gt;A monster in the classic form of tales from youth. Its slaying was done as much by my fierce travelling companion as by myself.&lt;/size&gt;</entry>
+    <entry name="NOTE_GIANT_FLEA">我从未想到如此巨大而奇妙的跳蚤存在。我很高兴它在我不得不下杀手之前看清了形势。&lt;br&gt;&lt;size=70%&gt;I would not have guessed so large and marvellous a flea existed. I am pleased it saw sense before I had to strike a killing blow.&lt;/size&gt;</entry>
+    <entry name="NOTE_GLOOMFLY">这个让我感到不安……它的简单性中有某种东西。我几乎感到害怕了吗？&lt;br&gt;&lt;size=70%&gt;This one disturbs me... There is something in its simplicity. Do I almost feel fear?&lt;/size&gt;</entry>
+    <entry name="NOTE_GLOOM_BEAST">令人惊讶的是，这种生物在其胃中携带虚空的黑色液体，受到威胁时会猛烈喷出。&lt;br&gt;&lt;size=70%&gt;Amazingly, the creature carries the void’s black liquid in its stomach, violently spraying it forth if threatened.&lt;/size&gt;</entry>
+    <entry name="NOTE_GNAT_GIANT">视力不佳但具有敏锐的嗅觉，它利用自己的体型冲向外来气味。在年老时仍保持凶猛是一个令人钦佩的特征。&lt;br&gt;&lt;size=70%&gt;Poor of sight but possessing a keen sense of smell, it uses its bulk to charge at foreign scents. Remaining fierce so far into old age is an admirable trait.&lt;/size&gt;</entry>
+    <entry name="NOTE_GRASSHOPPER_CHILD">凶猛而迅速，从出生起就捍卫他们的土地。这些是值得骄傲的孩子。&lt;br&gt;&lt;size=70%&gt;Fierce and fast, and defending their lands even from birth. These are children to be proud of. &lt;/size&gt;</entry>
+    <entry name="NOTE_GRASSHOPPER_FLY">生来拥有许多我曾经渴望的工具。幸运的是，我在这些限制下进行了艰苦训练。&lt;br&gt;&lt;size=70%&gt;Born with many tools I would once have desired for myself. Fortunately, I have trained hard around those limits.&lt;/size&gt;</entry>
+    <entry name="NOTE_GRASSHOPPER_SLASHER">他们很少放松，总是警惕潜在的危险，即使在自己的领地深处。要打败他们，我的专注必须与他们相匹配。&lt;br&gt;&lt;size=70%&gt;They rarely relax, always alert for potential danger, even deep in their own territory. To defeat them my focus must match their own.&lt;/size&gt;</entry>
+    <entry name="NOTE_GRASS_GOOMBA">简单。优雅。又一个优秀的虫子永远消失在这些土地上。&lt;br&gt;&lt;size=70%&gt;Simple. Graceful. Another fine bug lost forever from these lands.&lt;/size&gt;</entry>
+    <entry name="NOTE_HORNET_DRAGONFLY">尽管通常是被动的，但如果不小心撞上，他们锋利的面具可能会造成伤害。&lt;br&gt;&lt;size=70%&gt;Though generally passive, their sharp masks can cause injury if carelessly blundered into.&lt;/size&gt;</entry>
+    <entry name="NOTE_HUNTER_QUEEN">这位优雅的统治者曾经拥有与我相媲美的技巧。在她年轻的巅峰时期，她的声音团结了所有斯卡尔为她服务。&lt;br&gt;&lt;size=70%&gt;This graceful ruler once possessed skill to rival my own. At her youthful peak, her voice united all Skarr in her service. &lt;/size&gt;</entry>
+    <entry name="NOTE_LACE">完全由线构成的虫子。需要大量丝线来维持她的生命。虽然是脆弱的生命形式，但仍然是生命。&lt;br&gt;&lt;size=70%&gt;A bug born entirely of thread. Much Silk would have been needed to see her sustained. A fragile form of life, but life nonetheless.&lt;/size&gt;</entry>
+    <entry name="NOTE_LAST_JUDGE">巨大的法官可能经历了无数代，从未被击败，从未动摇过他们的职责。&lt;br&gt;&lt;size=70%&gt;The huge Judge likely stood through countless generations, never defeated, never wavering in their charge.&lt;/size&gt;</entry>
+    <entry name="NOTE_LIFEBLOOD_FLY">我独特的外壳可以抵抗这种物质的黑暗变形，但即便是我也有极限……&lt;br&gt;&lt;size=70%&gt;My unique shell can resist the darker deformations of this substance, but even I have limits...&lt;/size&gt;</entry>
+    <entry name="NOTE_LIGHTBEARER">如果有人希望在那黑暗的书堆和卷轴迷宫中导航，这是一只必不可少的虫子。&lt;br&gt;&lt;size=70%&gt;An essential bug if one ever hoped to navigate that dark maze of stacks and scrolls. &lt;/size&gt;</entry>
+    <entry name="NOTE_LILYPAD_FLY">轻盈到可以停留在静水的表面。确实是一种优雅的虫子。&lt;br&gt;&lt;size=70%&gt;So light they can rest atop still water’s surface. An elegant bug indeed.&lt;/size&gt;</entry>
+    <entry name="NOTE_LILYPAD_TRAP">初次遇到时令人惊讶的陷阱，但一旦意识到就很容易避免。&lt;br&gt;&lt;size=70%&gt;A snapping surprise on first encounter, though one easily avoided once aware.&lt;/size&gt;</entry>
+    <entry name="NOTE_LOST_LACE">为了平息母亲的愤怒，拯救这个王国，我将把她夺回。这个……黑暗将无法夺走。&lt;br&gt;&lt;size=70%&gt;To quell the mother’s rage, and see this kingdom saved, I will claim her back. This one... the dark shall not take.&lt;/size&gt;</entry>
+    <entry name="NOTE_MAGGOTS">它们紧紧附着在其他虫子的壳上，破坏了任何集中或舒适的希望。&lt;br&gt;&lt;size=70%&gt;They cling fast to the shells of other bugs, destroying any hope for concentration or comfort.&lt;/size&gt;</entry>
+    <entry name="NOTE_MITE">单个个体几乎没有挑战性，但它们的数量肯定庞大，而且大多数都隐藏着。&lt;br&gt;&lt;size=70%&gt;Individually they offer little challenge, but their numbers are surely vast and most remain hidden.&lt;/size&gt;</entry>
+    <entry name="NOTE_MITEFLY">类似的虫子会啃食我家乡无人看管的食物供应。小时候我会猎捕它们，渴望发挥自己的作用并测试我的技能。&lt;br&gt;&lt;size=70%&gt;Similar bugs would gnaw away at unguarded food supplies in my homeland. As a child I would hunt them, eager to make use of myself and test my skills.&lt;/size&gt;</entry>
+    <entry name="NOTE_MITE_HEAVY">法鲁姆的结构似乎几乎是为它们而建。无尽的角落和裂缝，非常适合螨虫钻洞和筑巢。&lt;br&gt;&lt;size=70%&gt;Pharloom’s structures seem almost built for them. The endless corners and cracks, so perfect for mites to burrow and nest.&lt;/size&gt;</entry>
+    <entry name="NOTE_MOSSBONE_CRAWLER">如果不是因为那些尖刺，我会认为它是一个吸引人的虫子。&lt;br&gt;&lt;size=70%&gt;If not for the spikes, I would think it an appealing bug.&lt;/size&gt;</entry>
+    <entry name="NOTE_MOSSBONE_CRAWLER_FAT">如此接近完美的毛皮形态……要是他们能去除刺就好了。&lt;br&gt;&lt;size=70%&gt;So close to a perfect furred form... If only they’d been able to breed out the spines.&lt;/size&gt;</entry>
+    <entry name="NOTE_MOSSBONE_FLY">这只虫子柔软而笨拙，但幸运的是，它的家洞似乎相对没有有效的捕食者。我想知道这是为什么。&lt;br&gt;&lt;size=70%&gt;This bug is soft and clumsy, but to its fortune its home caves seem relatively free of effective predators. I wonder why that is.&lt;/size&gt;</entry>
+    <entry name="NOTE_MOSSBONE_MOTHER">母性是一种本能，可以推动生物超越其自然极限。它甚至将像这些较弱的野兽变成强大的敌人。&lt;br&gt;&lt;size=70%&gt;Motherhood is an instinct that can push creatures beyond what seems their natural limits. It turns even weaker beasts like these into formidable foes.&lt;/size&gt;</entry>
+    <entry name="NOTE_PEAKS_DRIFTER">这只生物会是完美的宠物，只是它需要寒冷的温度才能感到舒适。&lt;br&gt;&lt;size=70%&gt;This one would make a perfect pet, but for the freezing temperatures it requires for comfort.&lt;/size&gt;</entry>
+    <entry name="NOTE_PHANTOM">尽管随着年龄的增长变得灰暗，他们破旧的形态暗示着一个由丝线串成的存在，一个宁愿在战斗中迎接果断终结而非缓慢衰退的存在。&lt;br&gt;&lt;size=70%&gt;Though grey with age, their frayed form suggested a being strung from Silk, one who welcomed a decisive end in combat over a slow decline.&lt;/size&gt;</entry>
+    <entry name="NOTE_PILGRIM_01">甲壳比多数虫子更柔软，他们可能依赖于运动能力来生存。&lt;br&gt;&lt;size=70%&gt;With a softer shell than most, they would have relied on their athleticism to survive.&lt;/size&gt;</entry>
+    <entry name="NOTE_PILGRIM_01_SONG">曾是法鲁姆的宠爱虫子之一，然而他们的领域和壳将是最先被幽灵侵袭的。&lt;br&gt;&lt;size=70%&gt;Once one of Pharloom’s favoured bugs, and yet their domain and their shells would have been the first to fall to the Haunting.&lt;/size&gt;</entry>
+    <entry name="NOTE_PILGRIM_02">在这些衰败的土地上罕见的健壮虫子。大多数朝圣者的甲壳相比之下显得小。他们发现了什么营养才能长得如此之大？&lt;br&gt;&lt;size=70%&gt;A rare built bug within these ailing lands. Most pilgrims’ shells seem small by comparison. What nourishment did they discover to grow so large?&lt;/size&gt;</entry>
+    <entry name="NOTE_PILGRIM_02_SONG">这只虫子是因为城堡的充裕而长大，还是因为它的巨大体型才得以生存到达此地？&lt;br&gt;&lt;size=70%&gt;Did this one grow large thanks to the Citadel’s excess, or was its formidable size the reason it ever survived to reach this place?&lt;/size&gt;</entry>
+    <entry name="NOTE_PILGRIM_03">被法鲁姆的鬼魅所俘，这只虫子现在几乎只能进行祈祷和攻击。&lt;br&gt;&lt;size=70%&gt;Taken by Pharloom’s Haunting, the bug is now capable of little more than prayer and aggression.&lt;/size&gt;</entry>
+    <entry name="NOTE_PILGRIM_03_SONG">法鲁姆经常证明钟声作为武器的有效性。我从未想过它们可以这样使用。&lt;br&gt;&lt;size=70%&gt;Pharloom proves often the effectiveness of bells as weapons. Never before had I considered them as such. &lt;/size&gt;</entry>
+    <entry name="NOTE_PILGRIM_03_UNDERSTORE">他们曾希望保持他们的领域清洁……多么徒劳。&lt;br&gt;&lt;size=70%&gt;That they ever hoped to keep their domain clean... What futility.&lt;/size&gt;</entry>
+    <entry name="NOTE_PILGRIM_04">天生装备齐全。在攻击中，它成为自己的投射物。&lt;br&gt;&lt;size=70%&gt;Birth equipped this one well. In its assault it becomes its own projectile.&lt;/size&gt;</entry>
+    <entry name="NOTE_PILGRIM_04_SONG">为了在 Pharloom 的攀登中生存，这只虫子一定与更强壮的同伴合作。我无法想象它独自成功。&lt;br&gt;&lt;size=70%&gt;For this bug to have survived Pharloom’s climb it must have teamed with stouter companions. I cannot imagine it succeeding alone.&lt;/size&gt;</entry>
+    <entry name="NOTE_PILGRIM_05">能够长寿真是幸运。Pharloom 的道路通常会让大多数人更早地离去。&lt;br&gt;&lt;size=70%&gt;A lucky bug to be able to grow old. Pharloom’s roads take most much earlier.&lt;/size&gt;</entry>
+    <entry name="NOTE_PILGRIM_BELLTHROWER_FLY">在不平坦的地形上，他们的飞行和射程结合甚至对我来说也是一个挑战。&lt;br&gt;&lt;size=70%&gt;On uneven terrain their union of flight and range can prove a challenge even for me.&lt;/size&gt;</entry>
+    <entry name="NOTE_PILGRIM_BELL_THROWER">他们的钟声曾经充满希望和欢乐，提升任何攀登同伴的士气。可悲的是，这些乐器现在纯粹用于战斗。&lt;br&gt;&lt;size=70%&gt;Their bells would once have rung with hope and mirth, lifting the spirits of any climbing companions. Sadly, those instruments have turned purely to combative use. &lt;/size&gt;</entry>
+    <entry name="NOTE_PILGRIM_FISHER">曾经只是为了食物而狩猎，现在他们无意识地无休止地狩猎。&lt;br&gt;&lt;size=70%&gt;Once a hunter purely for food, now they hunt unthinking and unending.&lt;/size&gt;</entry>
+    <entry name="NOTE_PILGRIM_FLY">它拥有飞行能力，但仅仅如此。它可能从石头上升起，但那可怜的翅膀永远无法带它飞得很远。&lt;br&gt;&lt;size=70%&gt;Flight it possesses, but only just. It may lift from the stone, but those sad wings would never carry it far.&lt;/size&gt;</entry>
+    <entry name="NOTE_PILGRIM_HIKER">曾经虚弱的虫子，被扭曲的丝线推至超越其凡人极限。&lt;br&gt;&lt;size=70%&gt;A bug once frail, pushed by twisted thread beyond its mortal limits. &lt;/size&gt;</entry>
+    <entry name="NOTE_PILGRIM_MOSS_SPITTER">苔藓似乎在他们的胃里也能生长，朝圣者将其压缩成团吐向敌人。这是一种恶劣的攻击形式。&lt;br&gt;&lt;size=70%&gt;The moss looks to grow even inside their stomach, which the pilgrim spits at foes in compressed gobs. A foul form of offence.&lt;/size&gt;</entry>
+    <entry name="NOTE_PILGRIM_STAFFWIELDER">大钟似乎标志着他们曾是攀登队伍的领袖，尽管幽灵的存在抹去了那曾经的权威。&lt;br&gt;&lt;size=70%&gt;The large bell seems to signify them as once leader of a climbing troupe, though the Haunting has erased that former authority.&lt;/size&gt;</entry>
+    <entry name="NOTE_PILGRIM_STAFF_UNDERSTORE">他们锋利的清洁工具和其他地方一样肮脏。他们只是将污垢层层堆积。&lt;br&gt;&lt;size=70%&gt;Their sharp cleaning implement is as filthy as the rest of the place. They only layer grime on grime.&lt;/size&gt;</entry>
+    <entry name="NOTE_PILGRIM_STOMPER_SONG">时间使他们的壳变得厚实，更好地击打目标。&lt;br&gt;&lt;size=70%&gt;Time allowed their shell to grow thick, all the better for battering their targets.&lt;/size&gt;</entry>
+    <entry name="NOTE_PINSTRESS_BOSS">我喜欢她。因为她愿意教导，并且尽管长时间独处，她的精神依然强大……我对她表示尊敬。&lt;br&gt;&lt;size=70%&gt;I like her. For her willingness to teach and her spirit still strong, despite a long age spent solitary... she has my respect. &lt;/size&gt;</entry>
+    <entry name="NOTE_POKE_SWIMMER">大群体中的关键成员。没有它们在场，凯伊将很快被更大的掠食者驱至灭绝。&lt;br&gt;&lt;size=70%&gt;A critical member of the larger flock. Without them present the Kai would be fast driven to extinction by larger predators.&lt;/size&gt;</entry>
+    <entry name="NOTE_POND_SKATER">他们在水面上滑行的方式如此优雅。这肯定是一项可以学习的技能吧？当时间允许时，我应该尝试一下。&lt;br&gt;&lt;size=70%&gt;The way they skate along the water’s surface is so elegant. Surely it is a skill that can be learned? When time permits, I should attempt the task.&lt;/size&gt;</entry>
+    <entry name="NOTE_RHINO">某些工具和技能可以穿透它的防御。我应该根据需要调整我的策略。&lt;br&gt;&lt;size=70%&gt;Certain tools and skills can pierce its defences. I should adjust my strategy as needed.&lt;/size&gt;</entry>
+    <entry name="NOTE_ROACHFEEDER_SHORT">他们的投掷武器非常适合他们居住的宽阔洞穴。这些狡猾的小虫子一定有着敏锐的爪子来制作。&lt;br&gt;&lt;size=70%&gt;Their throwing weapon is well-suited to the wide caverns they inhabit. These sly little bugs must have a keen claw for crafting.&lt;/size&gt;</entry>
+    <entry name="NOTE_ROACHFEEDER_TALL">喂食器的卷曲针看起来是为了阻止贪婪的蟑螂，并防止饲养员变成食物。&lt;br&gt;&lt;size=70%&gt;The feeder’s curled pin looks designed to keep ravenous roaches at bay, and the tender from turning into the meal.&lt;/size&gt;</entry>
+    <entry name="NOTE_ROACHKEEPER">尽管他们的心智大多已失，但他们使用锁链的技巧并未被遗忘。幽灵是否将虫子永远束缚在它生前的任务中？&lt;br&gt;&lt;size=70%&gt;Though their mind is largely lost their skill with a chain has not been forgotten. Does the Haunting eternally bind a bug to the task it had in life?&lt;/size&gt;</entry>
+    <entry name="NOTE_ROACHKEEPER_CHEF">回到他们的家乡洞穴，这位厨师继续设计令人厌恶的美食，任何仍然理智的虫子都无法接受。&lt;br&gt;&lt;size=70%&gt;Returned to their home caves, this chef continued to devise delicacies too repulsive for any bug still sane.&lt;/size&gt;</entry>
+    <entry name="NOTE_ROACHKEEPER_CHEF_TINY">他们的行为能称为技巧吗？我只看到粗糙的肉类处理。然而我想知道，在被幽灵缠住心智之前是否有所不同？&lt;br&gt;&lt;size=70%&gt;Could their actions be called skill? I see only a crude mangling of meat. Yet I wonder, before the Haunting snared their minds was it any different?&lt;/size&gt;</entry>
+    <entry name="NOTE_ROCK_ROLLER">它明亮的宝石可以用来制作美丽但短暂的珠宝。作为礼物或陷阱的有趣想法。&lt;br&gt;&lt;size=70%&gt;Its bright gems could be used to make beautiful, but short-lived jewellery. An amusing idea for a gift... or a trap.&lt;/size&gt;</entry>
+    <entry name="NOTE_ROOF_CRAB">在其壳内的分层囊中储存大量灼热酸液。酸液从其口中倾泻而下，攻击任何它视为食物的生物。&lt;br&gt;&lt;size=70%&gt;Holds an extensive supply of searing acid in a layered sack within its shell. The acid rains from its mouth upon any creature it sees as food.&lt;/size&gt;</entry>
+    <entry name="NOTE_ROSARY_PILGRIM">这种丰盛是纯洁的象征还是贪婪的表现？在这片土地上，信仰的衡量方式确实很奇特。&lt;br&gt;&lt;size=70%&gt;Is this abundance a sign of purity or greed? The way faith is measured in this land is curious indeed.&lt;/size&gt;</entry>
+    <entry name="NOTE_ROSARY_THIEF">当这些烦人的虫子自由觅食时，没有一串念珠或小饰物是安全的。&lt;br&gt;&lt;size=70%&gt;While these bothersome bugs are left free to forage, no loose rosary or trinket is safe.&lt;/size&gt;</entry>
+    <entry name="NOTE_SAND_CENTIPEDE">在感知到附近的移动时突然出现，会吞噬任何不小心掉入其口中的物体或虫子。&lt;br&gt;&lt;size=70%&gt;Bursts forth at movement sensed close, and will consume any object or bug careless enough to fall into its maw.&lt;/size&gt;</entry>
+    <entry name="NOTE_SCHOLAR">很可能这个人的真正任务是根除和谴责那些被认为不够虔诚的人。&lt;br&gt;&lt;size=70%&gt;Most likely this one’s true charge was to root out and condemn those not seen as sufficiently fervent.&lt;/size&gt;</entry>
+    <entry name="NOTE_SCROLLKEEPER">他们是否曾真正理解那些难以捉摸的卷轴？还是这一切仅仅是伪装，为了在城堡中维持他们的地位而无休止地表演？&lt;br&gt;&lt;size=70%&gt;Did they ever truly understand those inscrutable scrolls? Or is it all merely pretence, an endless act to maintain their order’s station within the Citadel?&lt;/size&gt;</entry>
+    <entry name="NOTE_SETH">他提供了公平的警告和挑战，是最纯粹意义上的决斗。我钦佩他的荣誉和技巧。&lt;br&gt;&lt;size=70%&gt;He offered fair warning and challenge, a duel in the purest sense. I admire his honour, and his skill. &lt;/size&gt;</entry>
+    <entry name="NOTE_SHAKRA">她的生命仅仅是我一生的一小部分，但她的战斗力却与我不相上下。她是我所遇到过的最有天赋的战士之一，我很幸运能称她为朋友。&lt;br&gt;&lt;size=70%&gt;She has lived a mere fraction of my lifetime and yet her rings prove a ferocious match. As gifted a warrior as I have ever encountered, and one I am fortunate to call a friend.&lt;/size&gt;</entry>
+    <entry name="NOTE_SHELLWOOD_GNAT">即使木质外壳被打碎，这只虫子仍会勇敢而愚蠢地尝试攻击。&lt;br&gt;&lt;size=70%&gt;If the woody hide is shattered, the bug will still bravely, foolishly try to attack.&lt;/size&gt;</entry>
+    <entry name="NOTE_SHELLWOOD_WASP">摧毁蜂巢将限制它们在森林中的存在。对我现在有用，因为我沿着树枝行走。对森林的秩序来说，时间久了会很危险。即使是小小的扰动也能打破脆弱的平衡。&lt;br&gt;&lt;size=70%&gt;Destroying the hives will limit their presence in the wood. Useful to me now, as I pass along the branches. Dangerous in time for the wood’s order. Even a small disruption can tip a fragile balance.&lt;/size&gt;</entry>
+    <entry name="NOTE_SHELL_FOSSIL_MIMIC">一旦被唤醒，虫子会用它的钢壳撞击墙壁、地板和敌人。&lt;br&gt;&lt;size=70%&gt;Once roused, the bug will crash its steely shell into walls, floors and foes.&lt;/size&gt;</entry>
+    <entry name="NOTE_SHIELD_DOCK_WORKER">幽灵夺走了这些虫子的重要部分，但它们仍然尝试完成以前的任务。直到它们感知到我的存在...&lt;br&gt;&lt;size=70%&gt;The Haunting has stolen some important part of these bugs, yet still they attempt their former task. Until, that is, they sense my presence...&lt;/size&gt;</entry>
+    <entry name="NOTE_SILK_BOSS">鬼魅的核心，长时间被催眠入睡，急切地想要醒来。高等存在的丝线延伸至整个Pharloom，捕获其虫子并驱使它们走向疯狂和混乱。&lt;br&gt;&lt;size=70%&gt;Heart of the Haunting, long lulled to slumber and desperate to wake. The higher being’s threads stretched throughout Pharloom, snaring its bugs and driving them to madness and discord.&lt;/size&gt;</entry>
+    <entry name="NOTE_SKULL_KING">虽然肯定很凶猛，但它所携带的头骨看起来是从更大的野兽身上取下的。如果没有骨头作为证据，我几乎不敢相信虫子能长到如此规模。&lt;br&gt;&lt;size=70%&gt;Though surely fierce, the skull it bears looks taken from an even larger beast. If not for the bones as proof, I would scarcely believe bugs could grow to such scale.&lt;/size&gt;</entry>
+    <entry name="NOTE_SLAB_FLY_BROODMOTHER">随着这只被击败，我希望能加速那个监狱及其令人厌恶的秩序的终结。&lt;br&gt;&lt;size=70%&gt;With this one vanquished, I hope to have sped the end for that jail and its distasteful order. &lt;/size&gt;</entry>
+    <entry name="NOTE_SLAB_FLY_LARGE">无论是行为还是气味都令人厌恶。我对看到它们被击倒毫无悔意。&lt;br&gt;&lt;size=70%&gt;Disgusting both in manner and stench. I feel no remorse to see them felled.&lt;/size&gt;</entry>
+    <entry name="NOTE_SLAB_FLY_MID">这些狱卒的气味让我感官不堪重负。我强烈怀疑他们是否曾想过要洗澡。&lt;br&gt;&lt;size=70%&gt;The smell from these jailers overwhelms my senses. I strongly doubt they have ever thought to bathe.&lt;/size&gt;</entry>
+    <entry name="NOTE_SLAB_FLY_SMALL">被生为奴役的恶心生物。它们的困境不引起我的同情。&lt;br&gt;&lt;size=70%&gt;Foul creatures birthed into servitude. Their plight elicits no sympathy from me.&lt;/size&gt;</entry>
+    <entry name="NOTE_SLAB_FLY_SMALL_FRESH">这些可怕的虫子繁殖得越少越好。&lt;br&gt;&lt;size=70%&gt;The less these gruesome bugs breed, the better.&lt;/size&gt;</entry>
+    <entry name="NOTE_SLAB_PRISONER_FLY_NEW">他们厚重的披风使他们失明，但似乎无关紧要。他们不在乎自己的安全，只希望冲向那些他们感知为有罪的人。&lt;br&gt;&lt;size=70%&gt;Their thick shroud leaves them sightless, yet it seems to matter little. They have no care for their own safety, wishing only to charge at those they sense as sinful.&lt;/size&gt;</entry>
+    <entry name="NOTE_SLAB_PRISONER_LEAPER_NEW">这里的所有人都被困扰着，无论是狱卒还是囚犯。他们是否意识到他们永远无法离开这个地方？或者他们已经待了多久？&lt;br&gt;&lt;size=70%&gt;All are haunted here, the jailers and the jailed. Do they realise they will never leave this place? Or how long they have stayed already?&lt;/size&gt;</entry>
+    <entry name="NOTE_SMALL_CRAB">如果任其生长，这些年轻的虫子将为争夺统治权而战，直到只剩下一个。&lt;br&gt;&lt;size=70%&gt;If left to grow, these young bugs will fight for dominance until only one remains.&lt;/size&gt;</entry>
+    <entry name="NOTE_SONG_ADMINISTRATOR">这些虫子的致命性出乎意料。它们的身体从未为战斗而建。幽灵显著改变了它们的本性。&lt;br&gt;&lt;size=70%&gt;The lethality of these bugs is unexpected. Their bodies were never built for combat. The Haunting has altered their nature dramatically.&lt;/size&gt;</entry>
+    <entry name="NOTE_SONG_AUTOMATON_01">它的核心充满了精细的机制，但仅凭这一点不应该产生如此逼真的生命模仿。丝也必须用于激活这种人工制品，虽然具体如何我不确定。&lt;br&gt;&lt;size=70%&gt;Its core is filled with fine mechanisms, but that alone should not produce such a convincing mimic of life. Silk must also be used to animate this artifice, though exactly how I am not sure.&lt;/size&gt;</entry>
+    <entry name="NOTE_SONG_AUTOMATON_02">蒸汽的灵感运用。我必须记住它的构造，以便在设计未来工具时参考。&lt;br&gt;&lt;size=70%&gt;An inspired use of steam. I must remember its construction when designing future tools.&lt;/size&gt;</entry>
+    <entry name="NOTE_SONG_AUTOMATON_BALL">我尚未见过这个自动机设计用来敲响的钟，也不希望听到它。这样的喧闹无疑会让人感到不悦。&lt;br&gt;&lt;size=70%&gt;I have not yet seen the bell this automaton is designed to ring, nor do I ever wish to hear it. Such a clamour would no doubt be unpleasant to experience.&lt;/size&gt;</entry>
+    <entry name="NOTE_SONG_AUTOMATON_FLY">比预想中更有效的对手。其曲折的领域的不稳定性使得即使简单的攻击也成为挑战。&lt;br&gt;&lt;size=70%&gt;More effective an opponent than would be guessed. The precarity of its winding domain can make even its simple assault a challenge.&lt;/size&gt;</entry>
+    <entry name="NOTE_SONG_AUTOMATON_FLY_SPIKE">我无法解读它在更大核心中的功能。它是为防御而建吗？如果是这样，它的被动性似乎远非最佳。&lt;br&gt;&lt;size=70%&gt;I cannot decipher its function to the greater Core. Is it built for defence? If so, its passivity seems far from optimal.&lt;/size&gt;</entry>
+    <entry name="NOTE_SONG_AUTOMATON_GOOMBA">它的形态显然是基于城堡外发现的虫子。在我的工艺中，我也常常从自然中寻找灵感。&lt;br&gt;&lt;size=70%&gt;Its form is certainly based on bugs found outside the Citadel. In my own craftwork, I too often look to nature for inspiration.&lt;/size&gt;</entry>
+    <entry name="NOTE_SONG_AUTOMATON_SHIELD">它没有真正的心智，却能有效战斗，根据我的动作调整策略。它的思维究竟写在哪里？&lt;br&gt;&lt;size=70%&gt;It has no true mind, and yet fights effectively, adjusting its strategy to my movements. Where exactly are its thoughts written?&lt;/size&gt;</entry>
+    <entry name="NOTE_SONG_CREEPER">它趴在地上，也许是出于对其任务的敬畏，但可以突然跃起攻击。它的剪刀成为了一种致命的武器，具有惊人的攻击范围。&lt;br&gt;&lt;size=70%&gt;It lies low to the ground, perhaps out of reverence for its task, but can spring up suddenly to attack. Its shear makes for a deadly weapon with surprising reach.&lt;/size&gt;</entry>
+    <entry name="NOTE_SONG_GOLEM">法鲁姆的一个可怕成就，建造如此巨大而又灵活的构造体。&lt;br&gt;&lt;size=70%&gt;A terrifying achievement of Pharloom, to build a construct so large and yet so nimble.&lt;/size&gt;</entry>
+    <entry name="NOTE_SONG_HANDMAIDEN">如果有机会，这个家伙会从任何重要来源偷取丝，包括我自己的壳。&lt;br&gt;&lt;size=70%&gt;If given a chance, this one will steal Silk from any significant source, including my own shell.&lt;/size&gt;</entry>
+    <entry name="NOTE_SONG_HEAVY_SENTRY">它使用丝毫无技巧。它只消耗有限的丝来增强其力量。&lt;br&gt;&lt;size=70%&gt;There is no finesse in its use of Silk. It consumes its slim supply only to amplify its force.&lt;/size&gt;</entry>
+    <entry name="NOTE_SONG_KNIGHT">这个构造体的天赋和智慧远远超出我所见过的其他。他们似乎不只是被建造为服务的工具，而是对生命本身的尝试。&lt;br&gt;&lt;size=70%&gt;The talent and intelligence of this construct goes far beyond others I have witnessed. They seem less built as a tool to serve than an attempt at life itself.&lt;/size&gt;</entry>
+    <entry name="NOTE_SONG_PILGRIM_01">像这样的虫子穿越洞穴把我带到Pharloom。我在被捕之前砍倒了许多。当时我以为它们有心智和狡猾。现在我能看到困扰它们的单一意志。&lt;br&gt;&lt;size=70%&gt;Bugs like these crossed the caves to bring me to Pharloom. I cut down many before my capture. Then I had thought them minded and cunning. Now I can see the singular will that haunts them all. &lt;/size&gt;</entry>
+    <entry name="NOTE_SONG_PILGRIM_02">他们对丝线的操作可能延长了城堡内的生命，但他们无意中将许多心灵献给了君主。&lt;br&gt;&lt;size=70%&gt;Their procedures with Silk may have prolonged life within the Citadel, but they unknowingly gifted many minds to the monarch.&lt;/size&gt;</entry>
+    <entry name="NOTE_SONG_PILGRIM_03">他们使用别针显示了艰苦的训练。他们使用从紧握的线轴展开的丝，展示了远超普通虫子的技巧。&lt;br&gt;&lt;size=70%&gt;Their use of a pin shows hard training. Their use of Silk, unfurled from a spool held close, shows skill far beyond standard bugs. &lt;/size&gt;</entry>
+    <entry name="NOTE_SONG_PILGRIM_MAESTRO">曾经他们从臣民中召唤出歌声。现在他们只为命令那些未被拨动的弦音终结而崛起。&lt;br&gt;&lt;size=70%&gt;Once they summoned song from their subjects. Now they rise only to command an end to those unstrung.&lt;/size&gt;</entry>
+    <entry name="NOTE_SONG_REED">一种非常适合战斗的形态，轻盈而快速。不奇怪它在其教派中似乎排名如此之高。&lt;br&gt;&lt;size=70%&gt;A form well suited for combat, lithe and fast. No surprise it seems to rank so high amongst its cult.&lt;/size&gt;</entry>
+    <entry name="NOTE_SONG_REED_GRAND">这只虫子带着一卷丝线，他们挥舞着进行攻击。虽然有些粗糙，但他们的技巧很像织工。我想知道是谁教他们这样的用法？&lt;br&gt;&lt;size=70%&gt;This bug bears a spool of Silk, which they flail to attack. Though somewhat crude, theirs is a technique much reminiscent of Weavers. I wonder who taught them such a use?&lt;/size&gt;</entry>
+    <entry name="NOTE_SONG_SCHOLAR_ACOLYTE">进入他们的领域时，我释放了这些虫子去侵扰更大的宝库。他们是个麻烦，而我只能怪自己。&lt;br&gt;&lt;size=70%&gt;In entering their domain, I freed these bugs to infest the greater vaults. They are a nuisance, and I have only myself to blame.&lt;/size&gt;</entry>
+    <entry name="NOTE_SONG_SCHOLAR_ACOLYTE_ACT_3">这些虫子被法洛姆的黑暗崩溃驱逐出他们的金库深处。它们是个麻烦，我只能怪自己。&lt;br&gt;&lt;size=70%&gt;These bugs have been driven out of their vault’s recesses by Pharloom’s black collapse. They are a nuisance, and I have only myself to blame.&lt;/size&gt;</entry>
+    <entry name="NOTE_SONG_THREADED_HUSK">这些线中束缚着古老的痛苦，是无数残酷程序的结果。&lt;br&gt;&lt;size=70%&gt;There is old anguish bound upon these threads, the result of countless cruel procedures.&lt;/size&gt;</entry>
+    <entry name="NOTE_SONG_THREADED_HUSK_SPIN">活丝操控着死去的外壳……对自然的冒犯，而在法鲁姆这太常见了。&lt;br&gt;&lt;size=70%&gt;Living Silk commanding a dead shell... An affront to nature, and one all too common across Pharloom. &lt;/size&gt;</entry>
+    <entry name="NOTE_SPIKE_LAZY_FLYER">这可怜的生物过着过于安逸和娇生惯养的生活。在墙外的世界中，它将无法生存。&lt;br&gt;&lt;size=70%&gt;The poor creature has lived a life too calm and coddled. It would not fare well in the world beyond its walls.&lt;/size&gt;</entry>
+    <entry name="NOTE_SPIKE_SWIMMER">看似柔软，但隐藏着尖锐的惊喜。任何试图咬它的较大捕食者都会学到一个尖锐而痛苦的教训。&lt;br&gt;&lt;size=70%&gt;Seeming soft, but hiding a sharp surprise. Any larger predator attempting a bite would learn a pointed and painful lesson.&lt;/size&gt;</entry>
+    <entry name="NOTE_SPINE_FLOATER">我对它柔软绒毛的任何欣赏都被它那令人不安的面具和钢铁般的刺所破坏。&lt;br&gt;&lt;size=70%&gt;Whatever admiration I had for its fleecy down is spoilt by its disturbing mask... and its steely spines.&lt;/size&gt;</entry>
+    <entry name="NOTE_SPINNER_BOSS">她的身体看似是编织者的，但她的面具被强行移除，她自己的丝线被沉重的钉子穿过脊柱而无用地束缚住。&lt;br&gt;&lt;size=70%&gt;Her body seemed a Weaver’s, but her mask had been forcibly removed, and her own Silk was bound useless by heavy pins lodged through her spine.&lt;/size&gt;</entry>
+    <entry name="NOTE_SPLINTER_QUEEN">这个生物活得长久，吃得很多。杀死它们后，木区将更加安全。&lt;br&gt;&lt;size=70%&gt;This one lived long and fed much. The wood will be much safer for their slaying.&lt;/size&gt;</entry>
+    <entry name="NOTE_STICK_INSECT">避开他们的伏击是对我感官的良好测试，以及我迅速反击的能力。&lt;br&gt;&lt;size=70%&gt;Avoiding their ambush is a good test of my senses, and my ability to rapidly retaliate.&lt;/size&gt;</entry>
+    <entry name="NOTE_STICK_INSECT_CHARGER">它的外壳给了它出其不意的优势，但也迫使它变得纤细易碎，无法承受重击。&lt;br&gt;&lt;size=70%&gt;Its shell gives it the advantage of surprise, but also forces it into a slender, brittle shape that cannot withstand a heavy attack.&lt;/size&gt;</entry>
+    <entry name="NOTE_STICK_INSECT_FLYER">它的攻击……就像一个年轻虫子的玩具变得致命。随着时间的推移，我能否打造出一个旋转工具来匹敌？&lt;br&gt;&lt;size=70%&gt;Its assault... like a young bug’s toy turned deadly. Could I, in time, fashion a spinning tool to match?&lt;/size&gt;</entry>
+    <entry name="NOTE_SURFACE_SCUTTLER">这个地表爬虫不受丝的影响。它的本性仍然是它自己的。君主的影响力似乎只延伸到它之下。&lt;br&gt;&lt;size=70%&gt;This surface dweller is free of Silk. Its nature remains its own. The monarch’s influence must only have stretched below it.&lt;/size&gt;</entry>
+    <entry name="NOTE_SWAMP_BARNACLE">将舌头藏在如此相似的叶丛中……这种诡计的风格令人印象深刻。&lt;br&gt;&lt;size=70%&gt;Hiding its tongue amongst fronds so similar... There is impressive style to this one’s trickery.&lt;/size&gt;</entry>
+    <entry name="NOTE_SWAMP_DRIFTER">这个很漂亮，但不像最初看起来那么柔软。它模仿的植物是片状且粗糙的，而虫子的外套也有类似的质地。&lt;br&gt;&lt;size=70%&gt;This one is pretty, but not as soft as first it seems. The plant it mimics is flaked and coarse, and the bug’s coat shares similar texture.&lt;/size&gt;</entry>
+    <entry name="NOTE_SWAMP_DUCTSUCKER">这只无意识的虫子似乎只能通过触须感知，但尽管如此简单，它仍然构成严重威胁。&lt;br&gt;&lt;size=70%&gt;This mindless bug seems to sense only through its tendrils, yet despite that simplicity it still poses a serious threat.&lt;/size&gt;</entry>
+    <entry name="NOTE_SWAMP_GOOMBA">其爆炸性尾部的威胁对捕食者来说是一个有效的威慑，但最轻微的震动或跌落就可能导致其过早终结。&lt;br&gt;&lt;size=70%&gt;The threat of its exploding rear is an effective deterrent to predators, but the slightest jolt or fall can cause its premature end.&lt;/size&gt;</entry>
+    <entry name="NOTE_SWAMP_MOSQUITO">在其爆炸性和腐蚀性的死亡时刻，比其生前更具危险性。&lt;br&gt;&lt;size=70%&gt;More dangerous in the moment of its explosive and corrosive death than it ever was in life.&lt;/size&gt;</entry>
+    <entry name="NOTE_SWAMP_MOSQUITO_SKINNY">为了在这个腐臭环境中依靠病态的水生存，它会吐出最有毒的元素。经过几代人的演变，这种原本的生存技巧已成为一种有效的狩猎工具。&lt;br&gt;&lt;size=70%&gt;To subsist on the sickly water in this fetid environment it spits out the most toxic elements. Over generations this former survival technique has turned into an effective hunting tool.&lt;/size&gt;</entry>
+    <entry name="NOTE_SWAMP_MUCKMAN">他们对自己的领域了如指掌，潜伏在小路和沼泽中，随时准备扑击。&lt;br&gt;&lt;size=70%&gt;They know well their domain, lurking in wait in its byways and bogs, always ready to pounce.&lt;/size&gt;</entry>
+    <entry name="NOTE_SWAMP_MUCKMAN_TALL">比虫子本身更麻烦的是他们已经在洞穴中设置的无数陷阱。&lt;br&gt;&lt;size=70%&gt;More bother than the bug themself are the countless traps they have already laid throughout their caves.&lt;/size&gt;</entry>
+    <entry name="NOTE_SWAMP_SHAMAN">这个人的力量因被盗的灵魂而大大增强。他们并不是第一个试图囤积或将其塑造成如此暴力目的的人。&lt;br&gt;&lt;size=70%&gt;This one’s strength was much enhanced by stolen soul. They are not the first who tried to horde it, or to mould it towards such violent ends.&lt;/size&gt;</entry>
+    <entry name="NOTE_TAR_SLUG">乍看似乎是纯粹的防御机制，可能也是为了排除这个生物多余的热量所必需的。&lt;br&gt;&lt;size=70%&gt;What seems at first a purely defensive mechanism may also be necessary to rid this creature of excess heat.&lt;/size&gt;</entry>
+    <entry name="NOTE_TAR_SLUG_HUGE">在储存如此多灼热液体的同时生存……之前我会认为这是不可能的，但法洛姆是许多奇迹的家园。&lt;br&gt;&lt;size=70%&gt;To survive while storing so much searing fluid within... Before I would have believed it impossible, but Pharloom is home to many marvels.&lt;/size&gt;</entry>
+    <entry name="NOTE_TORMENTED_TROBBIO">这个选择了接受即将到来的厄运。我不会如此轻易地屈服。&lt;br&gt;&lt;size=70%&gt;This one chose to embrace the doom to come. I shall not share such easy surrender.&lt;/size&gt;</entry>
+    <entry name="NOTE_TROBBIO">他想要拯救Pharloom的愿望可能是出于好意，但他似乎很乐意让其他人在追求目标的舞台上牺牲。&lt;br&gt;&lt;size=70%&gt;His desire to see Pharloom saved may have been well intentioned, but he seemed quite happy for others to die upon the stage in pursuit of his goal.&lt;/size&gt;</entry>
+    <entry name="NOTE_UNDERSTORE_AUTOMATON">这些构造被抛弃并不奇怪。没有凡虫能在那个炙热的地方长久生存。即使我的外壳也难以承受它的热度。&lt;br&gt;&lt;size=70%&gt;It is no wonder these constructs were cast. No mortal bug would last long inside that scorching place. Even my shell struggles to withstand its heat.&lt;/size&gt;</entry>
+    <entry name="NOTE_UNDERSTORE_AUTOMATON_EX">生来只为工作，直到时间使其肢体僵硬。也许这构造体不知道它所缺乏的自由是一种仁慈。&lt;br&gt;&lt;size=70%&gt;Born and built only to work until time stiffens its limbs. Perhaps it is mercy this construct knows nothing of the freedom it lacks.&lt;/size&gt;</entry>
+    <entry name="NOTE_UNDERSTORE_HEAVY">在他们的领域似乎没有等级制度，但这个个体已经超越了其他人。一个可能通过恐吓和暴力获得的地位。&lt;br&gt;&lt;size=70%&gt;There seem no ranks in their domain, yet this one has risen above the rest. A station likely gained through intimidation and thuggery.&lt;/size&gt;</entry>
+    <entry name="NOTE_UNDERSTORE_MITE_GIANT">在那个被丝绸侵袭的地方，很少有生物能找到足够的养分长得如此巨大。&lt;br&gt;&lt;size=70%&gt;Few creatures of that Silk stricken place would find nourishment enough to grow so large.&lt;/size&gt;</entry>
+    <entry name="NOTE_UNDERSTORE_POKER">他们为城堡不懈地劳作，甲壳弯曲变灰，而现在王国的诅咒意味着即使死亡也无法解脱他们。&lt;br&gt;&lt;size=70%&gt;They toiled incessantly for the Citadel, their shells bent and greyed, and now the kingdom’s curse means not even death can relieve them.&lt;/size&gt;</entry>
+    <entry name="NOTE_UNDERSTORE_SMALL">随着整个领域的废弃物不断崩塌，工人的坚硬外壳将是他们生存的希望所在。&lt;br&gt;&lt;size=70%&gt;With all the refuse collapsing throughout their domain, the worker’s stiff shell would be essential if they held any hope to survive.&lt;/size&gt;</entry>
+    <entry name="NOTE_UNDERSTORE_THROWER">如此壮丽的代价……我是否足够仔细地审视了我自己王国的基础？&lt;br&gt;&lt;size=70%&gt;The cost of so much grandeur... Did I peer closely enough into the foundations of my own kingdom?&lt;/size&gt;</entry>
+    <entry name="NOTE_VAMPIRE_GNAT">随着驯兽师的长久死去，沼翼在灰沼的塔楼中游荡，吞噬过往的朝圣者和看护者。&lt;br&gt;&lt;size=70%&gt;With its wranglers long dead, the Moorwing stalked the towers of Greymoor, feasting on passing pilgrims and tenders alike.&lt;/size&gt;</entry>
+    <entry name="NOTE_WEAVER_SERVITOR">尽管编织者早已从法鲁姆消逝，这个仆从仍然履行其职责。&lt;br&gt;&lt;size=70%&gt;Though the Weavers have long passed from Pharloom, this servant still performs its function.&lt;/size&gt;</entry>
+    <entry name="NOTE_WEAVER_SERVITOR_LARGE">仆役因时间和环境严重受损。它的行为变得不稳定。它似乎不再能够分辨敌友。&lt;br&gt;&lt;size=70%&gt;The servitor has been heavily damaged by time and the elements. Its actions have grown erratic. It seems no longer able to discern friend from foe.&lt;/size&gt;</entry>
+    <entry name="NOTE_WHITE_PALACE_FLY">我父亲的堕落领域的粗糙构造。只有傻瓜才相信虚空可以被塑造成他们的命令。&lt;br&gt;&lt;size=70%&gt;A crude construct of my father’s fallen domain. Only a fool believes that void can be fashioned to do their bidding. &lt;/size&gt;</entry>
+    <entry name="NOTE_WISP">仅仅活在一个明亮的瞬间……那会是什么感觉？是辉煌，还是只有绝望？或者可能两者兼有，混合得恰到好处？&lt;br&gt;&lt;size=70%&gt;To live only a single, bright moment... What would one feel? Is it glorious, or only despair? Or could it be both, mixed equal?&lt;/size&gt;</entry>
+    <entry name="NOTE_WISP_PYRE_EFFIGY">一只年老虫子的遗骸被安置在火堆的中心。结构表明它们希望被焚烧。如果是这样，我已见证了它们的愿望得以实现。&lt;br&gt;&lt;size=70%&gt;The remains of an aged bug were housed at the pyre’s heart. The structure suggested they wished for immolation. If so, I have seen their wish granted. &lt;/size&gt;</entry>
+    <entry name="NOTE_WRAITH">不是虫子，而是另一个意志投射在烟雾和丝线中的幻影。&lt;br&gt;&lt;size=70%&gt;Not a bug but a projection of another’s will cast in smog and Silk.&lt;/size&gt;</entry>
+    <entry name="NOTE_ZAP_CORE_ENEMY">几乎算不上虫子，仅具备基本思维，但仅凭本能就足以让它变得致命。&lt;br&gt;&lt;size=70%&gt;Barely a bug, and possessing only basic thought, yet instinct alone proved enough to turn it deadly.&lt;/size&gt;</entry>
+    <entry name="NOTIFICATION_FULL">日志已更新&lt;br&gt;&lt;size=70%&gt;Journal Updated&lt;/size&gt;</entry>
+    <entry name="NOTIFICATION_HALF">新日志条目&lt;br&gt;&lt;size=70%&gt;New Journal Entry&lt;/size&gt;</entry>
+</entries>

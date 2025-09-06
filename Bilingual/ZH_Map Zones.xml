@@ -1,0 +1,71 @@
+<entries>
+    <entry name="ABOVE_CRADLE">边界洞穴&lt;br&gt;&lt;size=70%&gt;Border Caves&lt;/size&gt;</entry>
+    <entry name="ABYSS">深渊&lt;br&gt;&lt;size=70%&gt;The Abyss&lt;/size&gt;</entry>
+    <entry name="AQUEDUCT">腐化管道&lt;br&gt;&lt;size=70%&gt;Putrified Ducts&lt;/size&gt;</entry>
+    <entry name="ARBORIUM">记忆馆&lt;br&gt;&lt;size=70%&gt;Memorium&lt;/size&gt;</entry>
+    <entry name="ASPID">大裂谷&lt;br&gt;&lt;size=70%&gt;Great Chasm&lt;/size&gt;</entry>
+    <entry name="BATHHOUSE">城堡&lt;br&gt;温泉&lt;br&gt;&lt;size=70%&gt;Citadel&lt;br&gt;Spa&lt;/size&gt;</entry>
+    <entry name="BAY">法鲁姆湾&lt;br&gt;&lt;size=70%&gt;Pharloom Bay&lt;/size&gt;</entry>
+    <entry name="BELLHOME">钟之家&lt;br&gt;&lt;size=70%&gt;Bellhome&lt;/size&gt;</entry>
+    <entry name="BELLSHRINE">钟神殿&lt;br&gt;&lt;size=70%&gt;Bellshrine&lt;/size&gt;</entry>
+    <entry name="BELLTOWN">钟心&lt;br&gt;&lt;size=70%&gt;Bellhart&lt;/size&gt;</entry>
+    <entry name="BELLTOWN_HAUNTED">闹鬼钟心&lt;br&gt;&lt;size=70%&gt;Haunted Bellhart&lt;/size&gt;</entry>
+    <entry name="BELLVEIN">钟脉&lt;br&gt;&lt;size=70%&gt;Bellvein&lt;/size&gt;</entry>
+    <entry name="BONECHURCH">废弃教堂&lt;br&gt;&lt;size=70%&gt;Ruined Chapel&lt;/size&gt;</entry>
+    <entry name="BONETOWN">骨底&lt;br&gt;&lt;size=70%&gt;Bone Bottom&lt;/size&gt;</entry>
+    <entry name="BONETOWN_GRAVEYARD">骨冢&lt;br&gt;&lt;size=70%&gt;Bonegrave&lt;/size&gt;</entry>
+    <entry name="CAULDRON">大锅&lt;br&gt;&lt;size=70%&gt;The Cauldron&lt;/size&gt;</entry>
+    <entry name="CITADELSHRINE">第一神殿&lt;br&gt;&lt;size=70%&gt;First Shrine&lt;/size&gt;</entry>
+    <entry name="CITADEL_FORUM">论坛&lt;br&gt;&lt;size=70%&gt;The Forum&lt;/size&gt;</entry>
+    <entry name="CITADEL_STAGE">舞台&lt;br&gt;&lt;size=70%&gt;The Stage&lt;/size&gt;</entry>
+    <entry name="CITADEL_STATION">宏伟钟道&lt;br&gt;&lt;size=70%&gt;Grand Bellway&lt;/size&gt;</entry>
+    <entry name="CITY_OF_SONG">城堡&lt;br&gt;&lt;size=70%&gt;The Citadel&lt;/size&gt;</entry>
+    <entry name="CLOVER">绿野&lt;br&gt;&lt;size=70%&gt;Verdania&lt;/size&gt;</entry>
+    <entry name="COG_CORE">齿轮&lt;br&gt;核心&lt;br&gt;&lt;size=70%&gt;Cogwork&lt;br&gt;Core&lt;/size&gt;</entry>
+    <entry name="COG_CORE_SHORT">齿轮核心&lt;br&gt;&lt;size=70%&gt;Cog Core&lt;/size&gt;</entry>
+    <entry name="CRADLE">摇篮&lt;br&gt;&lt;size=70%&gt;The Cradle&lt;/size&gt;</entry>
+    <entry name="CRAWLSPACE">虫道&lt;br&gt;&lt;size=70%&gt;Wormways&lt;/size&gt;</entry>
+    <entry name="CRAW_LAKE">爬湖&lt;br&gt;&lt;size=70%&gt;Craw Lake&lt;/size&gt;</entry>
+    <entry name="DOCKS">深码头&lt;br&gt;&lt;size=70%&gt;Deep Docks&lt;/size&gt;</entry>
+    <entry name="DUSTPENS">罪人之路&lt;br&gt;&lt;size=70%&gt;Sinner’s Road&lt;/size&gt;</entry>
+    <entry name="DUST_MAZE">迷雾&lt;br&gt;&lt;size=70%&gt;The Mist&lt;/size&gt;</entry>
+    <entry name="ENCLAVE">歌巢&lt;br&gt;&lt;size=70%&gt;Songclave&lt;/size&gt;</entry>
+    <entry name="EXTRA_TUBEHUB">终点站&lt;br&gt;&lt;size=70%&gt;Terminus&lt;/size&gt;</entry>
+    <entry name="FLEATOPIA">跳蚤乐园&lt;br&gt;&lt;size=70%&gt;Fleatopia&lt;/size&gt;</entry>
+    <entry name="FLEA_FESTIVAL">跳蚤节&lt;br&gt;&lt;size=70%&gt;Festival of the Flea&lt;/size&gt;</entry>
+    <entry name="FORGE">锻造厂&lt;br&gt;&lt;size=70%&gt;Forge&lt;/size&gt;</entry>
+    <entry name="FRONT_GATE">宏伟大门&lt;br&gt;&lt;size=70%&gt;Grand Gate&lt;/size&gt;</entry>
+    <entry name="GREYMOOR">灰沼&lt;br&gt;&lt;size=70%&gt;Greymoor&lt;/size&gt;</entry>
+    <entry name="HALFWAY_HOUSE">中途之家&lt;br&gt;&lt;size=70%&gt;Halfway Home&lt;/size&gt;</entry>
+    <entry name="HANG">高厅&lt;br&gt;&lt;size=70%&gt;High Halls&lt;/size&gt;</entry>
+    <entry name="HIGH_HALLS">合唱厅&lt;br&gt;&lt;size=70%&gt;Choral Chambers&lt;/size&gt;</entry>
+    <entry name="HOT_SPRING">温泉&lt;br&gt;&lt;size=70%&gt;Hot Spring&lt;/size&gt;</entry>
+    <entry name="HUNTERS_NEST">猎人行进&lt;br&gt;&lt;size=70%&gt;Hunter’s March&lt;/size&gt;</entry>
+    <entry name="ICECORE">光脉&lt;br&gt;&lt;size=70%&gt;Brightvein&lt;/size&gt;</entry>
+    <entry name="JUDGE_STEPS">爆裂阶梯&lt;br&gt;&lt;size=70%&gt;Blasted Steps&lt;/size&gt;</entry>
+    <entry name="LIBRARY">低语宝库&lt;br&gt;&lt;size=70%&gt;Whispering Vaults&lt;/size&gt;</entry>
+    <entry name="LIBRARY_SHORT">宝库&lt;br&gt;&lt;size=70%&gt;Vaults&lt;/size&gt;</entry>
+    <entry name="MEMORY">记忆&lt;br&gt;&lt;size=70%&gt;Memory&lt;/size&gt;</entry>
+    <entry name="MEMORY_RED">红色记忆&lt;br&gt;&lt;size=70%&gt;Red Memory&lt;/size&gt;</entry>
+    <entry name="MOSSTOWN">苔藓之家&lt;br&gt;&lt;size=70%&gt;Mosshome&lt;/size&gt;</entry>
+    <entry name="MOSS_CAVE">苔藓洞穴&lt;br&gt;&lt;size=70%&gt;Moss Grotto&lt;/size&gt;</entry>
+    <entry name="MUCKVILLAGE">胆汁港湾&lt;br&gt;&lt;size=70%&gt;Bilehaven&lt;/size&gt;</entry>
+    <entry name="NONE">未知&lt;br&gt;&lt;size=70%&gt;Unknown&lt;/size&gt;</entry>
+    <entry name="ORGAN">排气管风琴&lt;br&gt;&lt;size=70%&gt;Exhaust Organ&lt;/size&gt;</entry>
+    <entry name="PATH_OF_BONE">骨髓之路&lt;br&gt;&lt;size=70%&gt;The Marrow&lt;/size&gt;</entry>
+    <entry name="PEAK">费山&lt;br&gt;&lt;size=70%&gt;Mount Fay&lt;/size&gt;</entry>
+    <entry name="PILGRIMS_REST">朝圣者的休憩&lt;br&gt;&lt;size=70%&gt;Pilgrim’s Rest&lt;/size&gt;</entry>
+    <entry name="RED_CORAL_GORGE">卡拉克沙地&lt;br&gt;&lt;size=70%&gt;Sands of Karak&lt;/size&gt;</entry>
+    <entry name="RED_CORAL_TOWER">珊瑚塔&lt;br&gt;&lt;size=70%&gt;Coral Tower&lt;/size&gt;</entry>
+    <entry name="SHELLWOOD_THICKET">壳木&lt;br&gt;&lt;size=70%&gt;Shellwood&lt;/size&gt;</entry>
+    <entry name="SPRINTMASTER_CAVE">边境&lt;br&gt;&lt;size=70%&gt;Frontier&lt;/size&gt;</entry>
+    <entry name="SWAMP">胆汁水域&lt;br&gt;&lt;size=70%&gt;Bilewater&lt;/size&gt;</entry>
+    <entry name="THE_SLAB">石板&lt;br&gt;&lt;size=70%&gt;The Slab&lt;/size&gt;</entry>
+    <entry name="UNDERSTORE">地下工坊&lt;br&gt;&lt;size=70%&gt;Underworks&lt;/size&gt;</entry>
+    <entry name="VOLTNEST">电巢&lt;br&gt;&lt;size=70%&gt;Voltnest&lt;/size&gt;</entry>
+    <entry name="WARD">白色守护&lt;br&gt;&lt;size=70%&gt;Whiteward&lt;/size&gt;</entry>
+    <entry name="WEAVER_SHRINE">织巢阿特拉&lt;br&gt;&lt;size=70%&gt;Weavenest Atla&lt;/size&gt;</entry>
+    <entry name="WHITELAKE">苍白湖&lt;br&gt;&lt;size=70%&gt;Pale Lake&lt;/size&gt;</entry>
+    <entry name="WILDS">远野&lt;br&gt;&lt;size=70%&gt;Far Fields&lt;/size&gt;</entry>
+    <entry name="WISP">幽光灌木丛&lt;br&gt;&lt;size=70%&gt;Wisp Thicket&lt;/size&gt;</entry>
+</entries>

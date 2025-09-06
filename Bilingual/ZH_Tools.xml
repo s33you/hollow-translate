@@ -1,0 +1,177 @@
+<entries>
+    <entry name="BARBED_WIRE_DESC">那些认为自己没有受到应有惩罚的人佩戴的凶狠手镯。&lt;br&gt;&lt;br&gt;增加受到的伤害，但也增加针的伤害。&lt;br&gt;&lt;size=70%&gt;Vicious bracelet worn by those who believe they have not been duly punished.&lt;br&gt;&lt;br&gt;Increases damage taken, but also increases damage dealt by the needle.&lt;/size&gt;</entry>
+    <entry name="BARBED_WIRE_NAME">倒刺手镯&lt;br&gt;&lt;size=70%&gt;Barbed Bracelet&lt;/size&gt;</entry>
+    <entry name="BELL_BIND_DESC">刻有保护赞美诗的圣钟。&lt;br&gt;&lt;br&gt;在绑定伤口时保护持有者。&lt;br&gt;&lt;size=70%&gt;Holy bell inscribed with a hymn of protection.&lt;br&gt;&lt;br&gt;Shields the bearer as they bind their wounds.&lt;/size&gt;</entry>
+    <entry name="BELL_BIND_NAME">护卫铃&lt;br&gt;&lt;size=70%&gt;Warding Bell&lt;/size&gt;</entry>
+    <entry name="BONE_NECKLACE_DESC">收藏家和工匠佩戴的粗糙饰品。&lt;br&gt;&lt;br&gt;允许从被击败的生物中收集更多贝壳碎片。&lt;br&gt;&lt;size=70%&gt;Crude trinket worn by collectors and crafters.&lt;br&gt;&lt;br&gt;Allows one to collect more shell shards from defeated creatures.&lt;/size&gt;</entry>
+    <entry name="BONE_NECKLACE_NAME">碎片吊坠&lt;br&gt;&lt;size=70%&gt;Shard Pendant&lt;/size&gt;</entry>
+    <entry name="BROLLYSPIKE_DESC">灵活的锯齿金属齿带，可固定在斗篷的下摆。&lt;br&gt;&lt;br&gt;展开斗篷会旋转刀片，伤害周围的敌人。&lt;br&gt;&lt;size=70%&gt;Flexible belt of serrated metal teeth, able to affixed to the hem of a cloak.&lt;br&gt;&lt;br&gt;Flaring the cloak will spin the blades, damaging surrounding enemies.&lt;/size&gt;</entry>
+    <entry name="BROLLYSPIKE_NAME">锯齿环&lt;br&gt;&lt;size=70%&gt;Sawtooth Circlet&lt;/size&gt;</entry>
+    <entry name="COGWORK_FLIER_DESC">有翼的齿轮伙伴，会寻找附近的敌人并攻击。&lt;br&gt;&lt;size=70%&gt;Winged cogwork companion that will seek nearby foes and attack. &lt;/size&gt;</entry>
+    <entry name="COGWORK_FLIER_NAME">齿轮飞虫&lt;br&gt;&lt;size=70%&gt;Cogfly&lt;/size&gt;</entry>
+    <entry name="COGWORK_SAW_DESC">由齿轮马达驱动的扩展圆形刀片。&lt;br&gt;&lt;br&gt;向前推进，切割敌人。&lt;br&gt;&lt;size=70%&gt;Expanding circular blade powered by a cogwork motor.&lt;br&gt;&lt;br&gt;Propels forward, slicing through foes. &lt;/size&gt;</entry>
+    <entry name="COGWORK_SAW_NAME">齿轮锯&lt;br&gt;&lt;size=70%&gt;Cogwork Wheel&lt;/size&gt;</entry>
+    <entry name="COMPASS_DESC">由贝壳雕刻而成的复杂追踪装置。&lt;br&gt;&lt;br&gt;装备后，持有者的位置将在地图上标记。&lt;br&gt;&lt;size=70%&gt;Intricate tracking device, carved from shell.&lt;br&gt;&lt;br&gt;When equipped, the bearer’s location will be marked on their map.&lt;/size&gt;</entry>
+    <entry name="COMPASS_NAME">指南针&lt;br&gt;&lt;size=70%&gt;Compass&lt;/size&gt;</entry>
+    <entry name="CONCH_DRILL_DESC">由硬化螺壳制成的螺旋武器。&lt;br&gt;&lt;br&gt;以一定角度投掷，可以反弹并出其不意地捕获猎物。&lt;br&gt;&lt;size=70%&gt;Spiral weapon fashioned from a hardened conchspire.&lt;br&gt;&lt;br&gt;Thrown at an angle, it can ricochet and catch prey off-guard.&lt;/size&gt;</entry>
+    <entry name="CONCH_DRILL_NAME">螺壳切割器&lt;br&gt;&lt;size=70%&gt;Conchcutter&lt;/size&gt;</entry>
+    <entry name="CREST_HUNTER_DESC">追踪猎物并进行致命打击。&lt;br&gt;&lt;size=70%&gt;Stalk prey and attack with lethal strikes.&lt;/size&gt;</entry>
+    <entry name="CREST_HUNTER_NAME">猎人&lt;br&gt;&lt;size=70%&gt;Hunter&lt;/size&gt;</entry>
+    <entry name="CREST_HUNTER_UPGRADED_DESC">追踪猎物并进行致命打击。通过连续打击积累专注。&lt;br&gt;&lt;size=70%&gt;Stalk prey and attack with lethal strikes. Build focus with successive strikes.&lt;/size&gt;</entry>
+    <entry name="CREST_PILGRIM_DESC">用短而精准的打击快速而灵活地切割。&lt;br&gt;&lt;size=70%&gt;Cut swiftly and nimbly with short, precise strikes.&lt;/size&gt;</entry>
+    <entry name="CREST_PILGRIM_NAME">流浪者&lt;br&gt;&lt;size=70%&gt;Wanderer&lt;/size&gt;</entry>
+    <entry name="CREST_REAPER_DESC">使用沉重的弧形挥砍攻击，并从敌人身上收割额外的丝线。&lt;br&gt;&lt;size=70%&gt;Attack with heavy, arcing slashes and reap additional Silk from enemies.&lt;/size&gt;</entry>
+    <entry name="CREST_REAPER_NAME">收割者&lt;br&gt;&lt;size=70%&gt;Reaper&lt;/size&gt;</entry>
+    <entry name="CREST_SPELL_DESC">向前施放刀刃，并用强大的符文增强丝线技能。&lt;br&gt;&lt;size=70%&gt;Cast the blade forward and empower Silk Skills with powerful runes.&lt;/size&gt;</entry>
+    <entry name="CREST_SPELL_NAME">萨满&lt;br&gt;&lt;size=70%&gt;Shaman&lt;/size&gt;</entry>
+    <entry name="CREST_TOOLMASTER_DESC">旋转针作为螺丝，撕裂敌人。消耗丝绸快速制作新工具。&lt;br&gt;&lt;size=70%&gt;Spin the needle as a screw, shredding foes. Spend Silk to rapidly craft new tools.&lt;/size&gt;</entry>
+    <entry name="CREST_TOOLMASTER_NAME">建筑师&lt;br&gt;&lt;size=70%&gt;Architect&lt;/size&gt;</entry>
+    <entry name="CREST_WARRIOR_DESC">用野蛮的斩击撕裂敌人。绑定以进入狂野的愤怒，并从猎物中窃取生命。&lt;br&gt;&lt;size=70%&gt;Tear foes with savage slashes. Bind to enter a wild fury and steal life from prey.&lt;/size&gt;</entry>
+    <entry name="CREST_WARRIOR_NAME">野兽&lt;br&gt;&lt;size=70%&gt;Beast&lt;/size&gt;</entry>
+    <entry name="CREST_WITCH_DESC">用扫荡的挥动鞭打针头。通过扭曲的根系吸取敌人的生命。&lt;br&gt;&lt;size=70%&gt;Whip the needle in sweeping swings. Leech the life of foes through twisted roots.&lt;/size&gt;</entry>
+    <entry name="CREST_WITCH_NAME">巫师&lt;br&gt;&lt;size=70%&gt;Witch&lt;/size&gt;</entry>
+    <entry name="CURVE_CLAWS_DESC">猎人用来捕杀飞行猎物的弧形尖骨。&lt;br&gt;&lt;size=70%&gt;Arched sharpbone used by hunters to take down flying prey. &lt;/size&gt;</entry>
+    <entry name="CURVE_CLAWS_NAME">弯爪&lt;br&gt;&lt;size=70%&gt;Curveclaw&lt;/size&gt;</entry>
+    <entry name="CURVE_CLAWS_UPG_DESC">熟练猎人用来捕杀危险猎物的弧形尖骨。&lt;br&gt;&lt;size=70%&gt;Radial sharpbone used by skilled hunters to take down dangerous prey.&lt;/size&gt;</entry>
+    <entry name="CURVE_CLAWS_UPG_NAME">弯镰&lt;br&gt;&lt;size=70%&gt;Curvesickle&lt;/size&gt;</entry>
+    <entry name="DAZZLE_BIND_DESC">自负虫子的戏剧性工具。&lt;br&gt;&lt;br&gt;绑定时发出耀眼的闪光，伤害周围的敌人。&lt;br&gt;&lt;size=70%&gt;Theatrical tool of a vainglorious bug.&lt;br&gt;&lt;br&gt;When binding, emits a dazzling flash that damages surrounding enemies.&lt;/size&gt;</entry>
+    <entry name="DAZZLE_BIND_DESC_DARK">黑暗镜&lt;br&gt;&lt;size=70%&gt;Dark Mirror&lt;/size&gt;</entry>
+    <entry name="DAZZLE_BIND_NAME">爪镜&lt;br&gt;&lt;size=70%&gt;Claw Mirror&lt;/size&gt;</entry>
+    <entry name="DAZZLE_BIND_UPG_DESC">一个自负虫子的双重戏剧工具。&lt;br&gt;&lt;br&gt;在绑定时，发出炽热的爆炸，伤害周围的敌人。&lt;br&gt;&lt;size=70%&gt;Twin theatrical tools of a vainglorious bug.&lt;br&gt;&lt;br&gt;When binding, emits a searing blast that damages surrounding enemies.&lt;/size&gt;</entry>
+    <entry name="DAZZLE_BIND_UPG_NAME">爪镜&lt;br&gt;&lt;size=70%&gt;Claw Mirrors&lt;/size&gt;</entry>
+    <entry name="DEAD_MANS_PURSE_DESC">被遗弃的朝圣者的钱包。&lt;br&gt;&lt;br&gt;允许持有者在失败时保留一些念珠。&lt;br&gt;&lt;size=70%&gt;Discarded purse of a fallen pilgrim.&lt;br&gt;&lt;br&gt;Allows the bearer to retain some rosaries upon defeat. &lt;/size&gt;</entry>
+    <entry name="DEAD_MANS_PURSE_NAME">死虫的钱包&lt;br&gt;&lt;size=70%&gt;Dead Bug’s Purse&lt;/size&gt;</entry>
+    <entry name="DUSTPILO_DESC">装满不稳定粉末的布袋。&lt;br&gt;&lt;br&gt;与敌人碰撞或被引线点燃时爆炸。&lt;br&gt;&lt;size=70%&gt;Fabric pouch packed with unstable powder.&lt;br&gt;&lt;br&gt;Explodes on impact with enemies or when ignited by its fuse.&lt;/size&gt;</entry>
+    <entry name="DUSTPILO_NAME">尘枕&lt;br&gt;&lt;size=70%&gt;Dustpillo&lt;/size&gt;</entry>
+    <entry name="EQUIP_BENCH_MSG">在长椅休息时&lt;br&gt;在徽章菜单中装备工具。&lt;br&gt;&lt;size=70%&gt;Equip Tools in the Crest menu&lt;br&gt;while resting at a bench.&lt;/size&gt;</entry>
+    <entry name="EQUIP_BENCH_MSG_CREST">在长椅上休息时更换徽章。&lt;br&gt;&lt;size=70%&gt;Change Crests while resting at a bench.&lt;/size&gt;</entry>
+    <entry name="EQUIP_BENCH_MSG_CURSED_CREST">无法更改徽章&lt;br&gt;&lt;size=70%&gt;Cannot change Crest&lt;/size&gt;</entry>
+    <entry name="EQUIP_BENCH_MSG_CURSED_SKILL">无法装备丝绸技能&lt;br&gt;&lt;size=70%&gt;Cannot equip Silk Skills&lt;/size&gt;</entry>
+    <entry name="EQUIP_BENCH_MSG_CURSED_TOOL">无法装备工具&lt;br&gt;&lt;size=70%&gt;Cannot equip Tools&lt;/size&gt;</entry>
+    <entry name="EQUIP_BENCH_MSG_RELOAD">在长椅休息时重新装填工具。&lt;br&gt;&lt;size=70%&gt;Reload Tools while resting at a bench.&lt;/size&gt;</entry>
+    <entry name="EQUIP_BENCH_MSG_SKILL">在长椅上休息时装备丝线技能。&lt;br&gt;&lt;size=70%&gt;Equip Silk Skills while resting at a bench.&lt;/size&gt;</entry>
+    <entry name="EQUIP_BENCH_MSG_TOOL">在长椅上休息时装备工具。&lt;br&gt;&lt;size=70%&gt;Equip Tools while resting at a bench.&lt;/size&gt;</entry>
+    <entry name="EQUIP_BENCH_MSG_TRANSFORM">在长椅上休息时转换工具。&lt;br&gt;&lt;size=70%&gt;Transform Tools while resting at a bench.&lt;/size&gt;</entry>
+    <entry name="EXTRACTOR_DESC">设计用于提取和储存液体的工具。&lt;br&gt;&lt;br&gt;要刺穿目标，针瓶必须先充满张力。&lt;br&gt;&lt;size=70%&gt;Tool designed to extract and store fluids.&lt;br&gt;&lt;br&gt;To pierce its target, the Needle Phial must first be charged to full tension.&lt;/size&gt;</entry>
+    <entry name="EXTRACTOR_NAME">针瓶&lt;br&gt;&lt;size=70%&gt;Needle Phial&lt;/size&gt;</entry>
+    <entry name="EXTRACTOR_NAME_PICKUP_BLUE">收集的浆液&lt;br&gt;&lt;size=70%&gt;Plasmium Collected&lt;/size&gt;</entry>
+    <entry name="EXTRACTOR_NAME_PICKUP_BLUEBLOOD">收集的胆汁&lt;br&gt;&lt;size=70%&gt;Bile Collected&lt;/size&gt;</entry>
+    <entry name="FLEA_BREW_DESC">由跳蚤商队准备的提神饮料。&lt;br&gt;&lt;br&gt;暂时增加移动和攻击速度。&lt;br&gt;&lt;size=70%&gt;Invigorating beverage prepared by the Flea Caravan.&lt;br&gt;&lt;br&gt;Temporarily increases the speed of movement and attacks.&lt;/size&gt;</entry>
+    <entry name="FLEA_BREW_DESC_EMPTY">曾经装有振奋饮料的空瓶。&lt;br&gt;&lt;br&gt;获取更多跳蚤饮料以恢复工具。&lt;br&gt;&lt;size=70%&gt;Empty flask which once contained an invigorating beverage.&lt;br&gt;&lt;br&gt;Acquire more Flea Brew to restore the tool.&lt;/size&gt;</entry>
+    <entry name="FLEA_BREW_DESC_EMPTY_BROKEN">曾经装有振奋饮料的破碎瓶。&lt;br&gt;&lt;br&gt;获取更多跳蚤饮料以恢复工具。&lt;br&gt;&lt;size=70%&gt;Shattered flask which once contained an invigorating beverage.&lt;br&gt;&lt;br&gt;Acquire more Flea Brew to restore the tool.&lt;/size&gt;</entry>
+    <entry name="FLEA_BREW_NAME">跳蚤饮料&lt;br&gt;&lt;size=70%&gt;Flea Brew&lt;/size&gt;</entry>
+    <entry name="FLEA_BREW_REFILLED">跳蚤饮料已重新填充&lt;br&gt;&lt;size=70%&gt;Flea Brew Refilled&lt;/size&gt;</entry>
+    <entry name="FLEA_CHARM_DESC">传说中母跳蚤的图腾，从古老的商队中流传下来。象征着保护和亲情。&lt;br&gt;&lt;br&gt;当生命值满时，降低丝绸技能的消耗。&lt;br&gt;&lt;size=70%&gt;Icon of the mythical mother flea, passed down from caravans of old. A symbol of protection and kinship.&lt;br&gt;&lt;br&gt;Decreases the cost of Silk Skills while health is full.&lt;/size&gt;</entry>
+    <entry name="FLEA_CHARM_NAME">跳蚤蛋&lt;br&gt;&lt;size=70%&gt;Egg of Flealia&lt;/size&gt;</entry>
+    <entry name="FLINTSTONE_DESC">由切割和抛光的燧石宝石制成的磨石。&lt;br&gt;&lt;br&gt;暂时使针的刀刃超热，为每次挥砍注入火焰并增加杀伤力。&lt;br&gt;&lt;size=70%&gt;Sharpening slate made from cut and polished Flintgem.&lt;br&gt;&lt;br&gt;Temporarily super-heats the needle’s blade, imbuing each slash with flame and increasing lethality.&lt;/size&gt;</entry>
+    <entry name="FLINTSTONE_NAME">燧石板&lt;br&gt;&lt;size=70%&gt;Flintslate&lt;/size&gt;</entry>
+    <entry name="FRACTURED_MASK_DESC">为保护而雕刻的老虫头骨。抵挡致命伤害，但在撞击时会破碎。&lt;br&gt;&lt;br&gt;如果破碎，面具将在长椅上休息时修复。&lt;br&gt;&lt;size=70%&gt;Old bug’s skull carved for protection. Shields against critical damage but shatters on impact.&lt;br&gt;&lt;br&gt;If shattered, the mask will be repaired while resting at a bench.&lt;/size&gt;</entry>
+    <entry name="FRACTURED_MASK_NAME">破碎面具&lt;br&gt;&lt;size=70%&gt;Fractured Mask&lt;/size&gt;</entry>
+    <entry name="HARPOON_DESC">加重的针和柄，设计用于穿透坚硬的壳。&lt;br&gt;&lt;size=70%&gt;Weighted pin and haft, formed to pierce tough shells. &lt;/size&gt;</entry>
+    <entry name="HARPOON_NAME">长针&lt;br&gt;&lt;size=70%&gt;Longpin&lt;/size&gt;</entry>
+    <entry name="LAVA_CHARM_DESC">锻造的铁钟，用于抵御深港的高温。&lt;br&gt;&lt;br&gt;减少从火焰和岩浆中受到的伤害。&lt;br&gt;&lt;size=70%&gt;Forged iron bell, crafted to ward against the intense heat of the Deep Docks.&lt;br&gt;&lt;br&gt;Reduces the damage taken from flame and magma.&lt;/size&gt;</entry>
+    <entry name="LAVA_CHARM_NAME">熔岩钟&lt;br&gt;&lt;size=70%&gt;Magma Bell&lt;/size&gt;</entry>
+    <entry name="LIGHTNING_ROD_DESC">含电的可转换球体。&lt;br&gt;&lt;br&gt;可以作为流星锤投掷以进行爆炸性释放，或作为长矛插入以释放能量柱。&lt;br&gt;&lt;size=70%&gt;Convertible orbs containing electricity.&lt;br&gt;&lt;br&gt;The vessels can be thrown as a bola for an explosive discharge or staked as a spear to release a column of energy.&lt;/size&gt;</entry>
+    <entry name="LIGHTNING_ROD_NAME">电流容器&lt;br&gt;&lt;size=70%&gt;Voltvessels&lt;/size&gt;</entry>
+    <entry name="LIQUID_METER_TITLE">储备&lt;br&gt;&lt;size=70%&gt;Reserve&lt;/size&gt;</entry>
+    <entry name="LONGNEEDLE_DESC">由大型掠食者的爪子制成的护身符。&lt;br&gt;&lt;br&gt;增加针攻击的范围。&lt;br&gt;&lt;size=70%&gt;Talisman fashioned from the talon of a large predator.&lt;br&gt;&lt;br&gt;Increases the range of needle attacks.&lt;/size&gt;</entry>
+    <entry name="LONGNEEDLE_NAME">长爪&lt;br&gt;&lt;size=70%&gt;Longclaw&lt;/size&gt;</entry>
+    <entry name="MAGGOT_CHARM_DESC">由芦苇和叶子编织而成的易碎带，用于驱赶污泥蛆虫。&lt;br&gt;&lt;br&gt;如果破损，花环将在长椅上休息时修复。&lt;br&gt;&lt;size=70%&gt;Fragile band woven of reed and leaf, crafted to repel Muckmaggots.&lt;br&gt;&lt;br&gt;If broken, the wreath will be repaired while resting at a bench.&lt;/size&gt;</entry>
+    <entry name="MAGGOT_CHARM_NAME">纯净花环&lt;br&gt;&lt;size=70%&gt;Wreath of Purity&lt;/size&gt;</entry>
+    <entry name="MAGNETITE_DICE_DESC">用磁性材料雕刻的玩具。&lt;br&gt;&lt;br&gt;用于简单游戏，并被认为能为持有者带来好运。&lt;br&gt;&lt;size=70%&gt;Playthings carved from magnetic material.&lt;br&gt;&lt;br&gt;Used in simple games and believed to bring luck to the bearer. &lt;/size&gt;</entry>
+    <entry name="MAGNETITE_DICE_NAME">磁铁骰子&lt;br&gt;&lt;size=70%&gt;Magnetite Dice&lt;/size&gt;</entry>
+    <entry name="MOSSCREEP_TOOL_1_DESC">由苔藓浆果形成的保护护身符。&lt;br&gt;&lt;br&gt;当持有者受到伤害时，护身符会流出绿色药剂，形成丝绸。&lt;br&gt;&lt;size=70%&gt;Amulet of protection formed from Mossberries.&lt;br&gt;&lt;br&gt;As the bearer takes damage, the amulet weeps a green elixir that will form into Silk.&lt;/size&gt;</entry>
+    <entry name="MOSSCREEP_TOOL_1_NAME">德鲁伊之眼&lt;br&gt;&lt;size=70%&gt;Druid’s Eye&lt;/size&gt;</entry>
+    <entry name="MOSSCREEP_TOOL_2_DESC">由许多苔莓形成的强力保护护身符。&lt;br&gt;&lt;br&gt;当持有者受到伤害时，护身符会流出绿色药剂，形成丝绸。&lt;br&gt;&lt;size=70%&gt;Powerful amulet of protection formed from many Mossberries.&lt;br&gt;&lt;br&gt;As the bearer takes damage, the amulet weeps a green elixir that will form into Silk.&lt;/size&gt;</entry>
+    <entry name="MOSSCREEP_TOOL_2_NAME">德鲁伊之眼&lt;br&gt;&lt;size=70%&gt;Druid’s Eyes&lt;/size&gt;</entry>
+    <entry name="MULTIBIND_DESC">复杂的、蚀刻的编织者纺锤，仅可由丝线持有者使用。&lt;br&gt;&lt;br&gt;延长绑定的动作，但增加其治疗效果。&lt;br&gt;&lt;size=70%&gt;Elaborate, etched Weaver spindle, usable only by wielders of Silk.&lt;br&gt;&lt;br&gt;Extends the act of binding, but increases its healing effect.&lt;/size&gt;</entry>
+    <entry name="MULTIBIND_NAME">多重绑定器&lt;br&gt;&lt;size=70%&gt;Multibinder&lt;/size&gt;</entry>
+    <entry name="MUSICIAN_CHARM_DESC">复杂的织工装置。与演奏的音乐共鸣，以增强和提升表演。&lt;br&gt;&lt;br&gt;扩展和加强针织乐器的效果。&lt;br&gt;&lt;size=70%&gt;Sophisticated Weaver device. Resonates with music played to amplify and enhance a performance.&lt;br&gt;&lt;br&gt;Expands and strengthens the effects of the Needolin.&lt;/size&gt;</entry>
+    <entry name="MUSICIAN_CHARM_NAME">蜘蛛琴弦&lt;br&gt;&lt;size=70%&gt;Spider Strings&lt;/size&gt;</entry>
+    <entry name="PIMPILO_DESC">装满挥发性材料的布袋。&lt;br&gt;&lt;br&gt;与敌人碰撞或被引线点燃时爆炸。&lt;br&gt;&lt;size=70%&gt;Fabric pouch filled with volatile material.&lt;br&gt;&lt;br&gt;Explodes on impact with enemies or when ignited by its fuse.&lt;/size&gt;</entry>
+    <entry name="PIMPILO_NAME">皮姆皮洛&lt;br&gt;&lt;size=70%&gt;Pimpillo&lt;/size&gt;</entry>
+    <entry name="PINSTRESS_DESC">旧剑术大师法洛姆针师团的徽章。&lt;br&gt;&lt;br&gt;减少针击的充能时间。&lt;br&gt;&lt;size=70%&gt;Emblem of the Order of the Pinstress, the old blademasters of Pharloom.&lt;br&gt;&lt;br&gt;Reduces charge time of Needle Strike.&lt;/size&gt;</entry>
+    <entry name="PINSTRESS_NAME">针徽章&lt;br&gt;&lt;size=70%&gt;Pin Badge&lt;/size&gt;</entry>
+    <entry name="POISON_POUCH_DESC">包含从花心提取的快速作用毒液的袋子。&lt;br&gt;&lt;br&gt;将毒液应用于装备的工具。&lt;br&gt;&lt;size=70%&gt;Pouch containing a fast-acting venom drawn from a flower’s heart.&lt;br&gt;&lt;br&gt;Applies venom to equipped tools.&lt;/size&gt;</entry>
+    <entry name="POISON_POUCH_NAME">毒囊袋&lt;br&gt;&lt;size=70%&gt;Pollip Pouch&lt;/size&gt;</entry>
+    <entry name="PROMPT_QUICK_CRAFT">快速制作&lt;br&gt;&lt;size=70%&gt;Craft Bind&lt;/size&gt;</entry>
+    <entry name="QUICKBIND_DESC">来自白卫的外科针夹。用于强行将丝线深深插入虫壳中。&lt;br&gt;&lt;br&gt;增加绑定速度。&lt;br&gt;&lt;size=70%&gt;Brace of surgical pins from the Whiteward. Used to forcefully insert Silk deep inside a bug’s shell. &lt;br&gt;&lt;br&gt;Increases the speed of binding.&lt;/size&gt;</entry>
+    <entry name="QUICKBIND_NAME">注射器带&lt;br&gt;&lt;size=70%&gt;Injector Band&lt;/size&gt;</entry>
+    <entry name="QUICK_SLING_DESC">由芦苇和骨头制成的紧绷机制，旨在安装在虫子的肢体上。&lt;br&gt;&lt;br&gt;投掷的工具数量加倍。&lt;br&gt;&lt;size=70%&gt;Taut-drawing mechanism built from reed and bone, intended for mounting on the limb of a bug.&lt;br&gt;&lt;br&gt;Doubles the number of tools thrown.&lt;/size&gt;</entry>
+    <entry name="QUICK_SLING_NAME">快速弹弓&lt;br&gt;&lt;size=70%&gt;Quick Sling&lt;/size&gt;</entry>
+    <entry name="RESERVE_BIND_DESC">城堡的华丽神器，能够容纳一个绑定的丝绸。当需要治疗且自然资源不足时使用。&lt;br&gt;&lt;br&gt;在长椅上休息时，储备绑定将被恢复。&lt;br&gt;&lt;size=70%&gt;Ornate artefact of the Citadel, able to hold a Bind’s worth of Silk. Used when healing is needed and one’s natural resources run low.&lt;br&gt;&lt;br&gt;The Reserve Bind will be restored when resting at a bench.&lt;/size&gt;</entry>
+    <entry name="RESERVE_BIND_NAME">储备绑定&lt;br&gt;&lt;size=70%&gt;Reserve Bind&lt;/size&gt;</entry>
+    <entry name="REVENGE_CRYSTAL_DESC">具有记忆特性的反光石。&lt;br&gt;&lt;br&gt;受到伤害时，持有者的记忆会形成水晶。如果敌人接触，记忆将碎裂成尖锐的刺。&lt;br&gt;&lt;size=70%&gt;Reflective stone with mnemonic properties.&lt;br&gt;&lt;br&gt;When taking damage, a memory of the bearer is formed of crystal. The memory will shatter into sharp spines if an enemy comes into contact.&lt;/size&gt;</entry>
+    <entry name="REVENGE_CRYSTAL_NAME">记忆水晶&lt;br&gt;&lt;size=70%&gt;Memory Crystal&lt;/size&gt;</entry>
+    <entry name="ROSARYCANNON_DESC">从念珠穿线机底座改造而来的机制。&lt;br&gt;&lt;br&gt;必须插入念珠以重新装填加农炮。&lt;br&gt;&lt;size=70%&gt;Repurposed mechanism from the base of a rosary stringing machine.&lt;br&gt;&lt;br&gt;Rosaries must be inserted to reload the cannon.&lt;/size&gt;</entry>
+    <entry name="ROSARYCANNON_NAME">念珠炮&lt;br&gt;&lt;size=70%&gt;Rosary Cannon&lt;/size&gt;</entry>
+    <entry name="ROSARY_MAGNET_DESC">刻有祈祷文的圣石。&lt;br&gt;&lt;br&gt;任何松散的珠子都会被吸引到佩戴者身边。&lt;br&gt;&lt;size=70%&gt;Holy stone inscribed with a prayer for rosaries.&lt;br&gt;&lt;br&gt;Any loose beads will be pulled toward the wearer.&lt;/size&gt;</entry>
+    <entry name="ROSARY_MAGNET_NAME">磁石胸针&lt;br&gt;&lt;size=70%&gt;Magnetite Brooch&lt;/size&gt;</entry>
+    <entry name="SCREWATTACK_DESC">用于钻入骨头和岩石的旋转工具。&lt;br&gt;&lt;br&gt;驱使持有者向下，同时以破坏力旋转钻头。&lt;br&gt;&lt;size=70%&gt;Rotary tool used for boring into bone and rock.&lt;br&gt;&lt;br&gt;Drives the wielder downwards, while spinning the drill with destructive force.&lt;/size&gt;</entry>
+    <entry name="SCREWATTACK_NAME">探险者钻头&lt;br&gt;&lt;size=70%&gt;Delver’s Drill&lt;/size&gt;</entry>
+    <entry name="SCUTTLEBRACE_DESC">紧紧扣在贝壳上的人工脊柱。&lt;br&gt;&lt;br&gt;增强佩戴者的灵活性，允许快速撤退。&lt;br&gt;&lt;size=70%&gt;Artificial spine that clasps tight around the shell.&lt;br&gt;&lt;br&gt;Enhances the wearer’s innate flexibility, allowing rapid retreat.&lt;/size&gt;</entry>
+    <entry name="SCUTTLEBRACE_NAME">爬行护腕&lt;br&gt;&lt;size=70%&gt;Scuttlebrace&lt;/size&gt;</entry>
+    <entry name="SHAKRA_RING_DESC">战士沙克拉的硬化投掷武器。&lt;br&gt;&lt;br&gt;钝器武器，在敌人和坚硬表面之间反弹。&lt;br&gt;&lt;size=70%&gt;Hardened throwing weapon of the warrior Shakra.&lt;br&gt;&lt;br&gt;Blunt force weapon that rebounds between enemies and hard surfaces.&lt;/size&gt;</entry>
+    <entry name="SHAKRA_RING_NAME">投掷环&lt;br&gt;&lt;size=70%&gt;Throwing Ring&lt;/size&gt;</entry>
+    <entry name="SHELL_SATCHEL_DESC">由旧壳制成的快速访问容器。&lt;br&gt;&lt;br&gt;增加制作工具的数量。&lt;br&gt;&lt;size=70%&gt;Quick access container formed from an old shell.&lt;br&gt;&lt;br&gt;Increases the quantity of crafted tools.&lt;/size&gt;</entry>
+    <entry name="SHELL_SATCHEL_NAME">贝壳挎包&lt;br&gt;&lt;size=70%&gt;Shell Satchel&lt;/size&gt;</entry>
+    <entry name="SILKSHOT_DESC_ARCHITECT">织工的古代武器，由第十二建筑师修复和改造。&lt;br&gt;&lt;br&gt;使用弹壳和持有者自身的丝绸进行射击。&lt;br&gt;&lt;size=70%&gt;Ancient weapon of the Weavers, repaired and modified by Twelfth Architect.&lt;br&gt;&lt;br&gt;Uses shell canisters and the wielder’s own Silk to fire.&lt;/size&gt;</entry>
+    <entry name="SILKSHOT_DESC_FORGE">编织者的古老武器，由锻造之女修复和改造。&lt;br&gt;&lt;br&gt;使用壳罐和持有者自身的丝线进行发射。&lt;br&gt;&lt;size=70%&gt;Ancient weapon of the Weavers, repaired and modified by Forge Daughter.&lt;br&gt;&lt;br&gt;Uses shell canisters and the wielder’s own Silk to fire.&lt;/size&gt;</entry>
+    <entry name="SILKSHOT_DESC_WEAVER">编织者的古老武器，修复至其原始形态。&lt;br&gt;&lt;br&gt;使用壳罐和持有者自身的丝绸来发射。&lt;br&gt;&lt;size=70%&gt;Ancient weapon of the Weavers, repaired to its original form.&lt;br&gt;&lt;br&gt;Uses shell canisters and the wielder’s own Silk to fire.&lt;/size&gt;</entry>
+    <entry name="SILKSHOT_NAME">丝线射击&lt;br&gt;&lt;size=70%&gt;Silkshot&lt;/size&gt;</entry>
+    <entry name="SNARE_DESC">编织者的陷阱设置工具。放置一个丝线符文，当敌人接触时点燃。&lt;br&gt;&lt;br&gt;使用壳罐和持有者自己的丝线。&lt;br&gt;&lt;size=70%&gt;Trap-setting tool of the Weavers. Lays a Silk rune that ignites when foes come into contact.&lt;br&gt;&lt;br&gt;Uses shell canisters and the wielder’s own Silk.&lt;/size&gt;</entry>
+    <entry name="SNARE_NAME">陷阱设置器&lt;br&gt;&lt;size=70%&gt;Snare Setter&lt;/size&gt;</entry>
+    <entry name="SPOOL_EXTENDER_DESC">堡垒的丝线储存工具，仿造织工的遗物。&lt;br&gt;&lt;br&gt;允许储存超过自身能力的额外丝线。&lt;br&gt;&lt;size=70%&gt;Silk-storing tool of the Citadel, fashioned after an artefact of the Weavers.&lt;br&gt;&lt;br&gt;Allows the storing of additional Silk beyond one’s natural abilities.&lt;/size&gt;</entry>
+    <entry name="SPOOL_EXTENDER_NAME">线轴延长器&lt;br&gt;&lt;size=70%&gt;Spool Extender&lt;/size&gt;</entry>
+    <entry name="SPRINTMASTER_DESC">织工制造的实验性脚链。&lt;br&gt;&lt;br&gt;利用佩戴者自身的丝线来提高奔跑速度。&lt;br&gt;&lt;size=70%&gt;Experimental anklets of Weaver make.&lt;br&gt;&lt;br&gt;Draws upon the wearer’s own Silk to increase sprinting speed.&lt;/size&gt;</entry>
+    <entry name="SPRINTMASTER_NAME">丝速脚链&lt;br&gt;&lt;size=70%&gt;Silkspeed Anklets&lt;/size&gt;</entry>
+    <entry name="STING_SHARD_DESC">由紧密结合的刀刃形成的致命陷阱。&lt;br&gt;&lt;br&gt;一旦放置，陷阱将刺穿接触到的敌人。&lt;br&gt;&lt;size=70%&gt;Lethal trap formed of tightly bound blades.&lt;br&gt;&lt;br&gt;Once placed, the trap will pierce enemies that come into contact.&lt;/size&gt;</entry>
+    <entry name="STING_SHARD_NAME">刺碎片&lt;br&gt;&lt;size=70%&gt;Sting Shard&lt;/size&gt;</entry>
+    <entry name="STRAIGHT_PIN_DESC">轻型投掷工具，设计用于快速攻击。&lt;br&gt;&lt;size=70%&gt;Light throwing tool, designed for rapid attacks.&lt;/size&gt;</entry>
+    <entry name="STRAIGHT_PIN_NAME">直针&lt;br&gt;&lt;size=70%&gt;Straight Pin&lt;/size&gt;</entry>
+    <entry name="SYRINGE_LIFEBLOOD_DESC">含有等离质的长矛瓶。&lt;br&gt;&lt;br&gt;注射液体可以让人获得超越自然极限的生命值。&lt;br&gt;&lt;size=70%&gt;Spear-phial containing Plasmium.&lt;br&gt;&lt;br&gt;Injecting the liquid allows one to gain health beyond their natural limits.&lt;/size&gt;</entry>
+    <entry name="SYRINGE_LIFEBLOOD_DESC_EMPTY">用于注射等离质的空长矛瓶。&lt;br&gt;&lt;br&gt;获取更多等离质以恢复工具。&lt;br&gt;&lt;size=70%&gt;Empty spear-phial for injecting Plasmium.&lt;br&gt;&lt;br&gt;Acquire more Plasmium to restore the tool.&lt;/size&gt;</entry>
+    <entry name="SYRINGE_LIFEBLOOD_NAME">等离子瓶&lt;br&gt;&lt;size=70%&gt;Plasmium Phial&lt;/size&gt;</entry>
+    <entry name="SYRINGE_LIFEBLOOD_REFILLED">等离子瓶已重新填充&lt;br&gt;&lt;size=70%&gt;Plasmium Phial Refilled&lt;/size&gt;</entry>
+    <entry name="TACK_DESC">设计用于散布在地面的短针。&lt;br&gt;&lt;br&gt;锐利的针尖会刺穿任何踩上它们的敌人。&lt;br&gt;&lt;size=70%&gt;Short pins designed to be scattered along the ground.&lt;br&gt;&lt;br&gt;The sharp points will pierce any enemy who steps upon them.&lt;/size&gt;</entry>
+    <entry name="TACK_NAME">大头钉&lt;br&gt;&lt;size=70%&gt;Tacks&lt;/size&gt;</entry>
+    <entry name="THIEF_CHARM_DESC">用于识别同伙的小偷标志。&lt;br&gt;&lt;br&gt;从击败的敌人那里获得额外的念珠，但在受到伤害时会失去一些念珠。&lt;br&gt;&lt;size=70%&gt;Symbol worn to identify oneself to fellow thieves.&lt;br&gt;&lt;br&gt;Gain extra rosaries from defeated enemies, but lose some rosaries on taking damage.&lt;/size&gt;</entry>
+    <entry name="THIEF_CHARM_NAME">小偷印记&lt;br&gt;&lt;size=70%&gt;Thief’s Mark&lt;/size&gt;</entry>
+    <entry name="THIEF_CLAW_DESC">用于强行从虫子和躯壳中获取战利品的钩状工具。&lt;br&gt;&lt;br&gt;用鱼叉刺入敌人以窃取念珠和壳片，同时造成额外伤害。&lt;br&gt;&lt;size=70%&gt;Hooked tool for the forceful retrieval of loot from bugs and husks.&lt;br&gt;&lt;br&gt;Harpoon into foes to steal rosaries and shell shards, while causing additional damage.&lt;/size&gt;</entry>
+    <entry name="THIEF_CLAW_NAME">窃贼钩&lt;br&gt;&lt;size=70%&gt;Snitch Pick&lt;/size&gt;</entry>
+    <entry name="TRI_PIN_DESC">扁平的分层武器，设计成一套投掷。&lt;br&gt;&lt;size=70%&gt;Flat, layered weapon, crafted to be thrown in a set.&lt;/size&gt;</entry>
+    <entry name="TRI_PIN_NAME">三重针&lt;br&gt;&lt;size=70%&gt;Threefold Pin&lt;/size&gt;</entry>
+    <entry name="TUT_MSG_DESC">装备工具以帮助战斗或探索。&lt;br&gt;&lt;size=70%&gt;Equip tools for aid in combat or exploration.&lt;/size&gt;</entry>
+    <entry name="TUT_MSG_TITLE">获得工具&lt;br&gt;&lt;size=70%&gt;Tool Acquired&lt;/size&gt;</entry>
+    <entry name="UI_BUTTON_AUTORELOAD">自动重装&lt;br&gt;&lt;size=70%&gt;Auto Reload&lt;/size&gt;</entry>
+    <entry name="UI_BUTTON_CHANGE_CREST">更改徽章&lt;br&gt;&lt;size=70%&gt;Change Crest&lt;/size&gt;</entry>
+    <entry name="UI_BUTTON_EQUIP">装备工具&lt;br&gt;&lt;size=70%&gt;Equip Tool&lt;/size&gt;</entry>
+    <entry name="UI_BUTTON_EQUIP_SKILL">装备技能&lt;br&gt;&lt;size=70%&gt;Equip Skill&lt;/size&gt;</entry>
+    <entry name="UI_BUTTON_RELOAD">重新装填&lt;br&gt;&lt;size=70%&gt;Reload&lt;/size&gt;</entry>
+    <entry name="UI_BUTTON_SELECT_CREST">选择徽章&lt;br&gt;&lt;size=70%&gt;Select Crest&lt;/size&gt;</entry>
+    <entry name="UI_BUTTON_TOGGLE_STATE">转换&lt;br&gt;&lt;size=70%&gt;Transform&lt;/size&gt;</entry>
+    <entry name="UI_BUTTON_UNEQUIP">卸下工具&lt;br&gt;&lt;size=70%&gt;Unequip Tool&lt;/size&gt;</entry>
+    <entry name="UI_BUTTON_UNEQUIP_SKILL">卸下技能&lt;br&gt;&lt;size=70%&gt;Unequip Skill&lt;/size&gt;</entry>
+    <entry name="UI_BUTTON_VIEW_CRESTS">查看徽章&lt;br&gt;&lt;size=70%&gt;View Crests&lt;/size&gt;</entry>
+    <entry name="UI_MSG_EQUIP_CREST">要更改徽章，请在长椅休息时打开菜单中的徽章屏幕。&lt;br&gt;&lt;size=70%&gt;To change Crest, open the Crest screen of the Menu while resting at a bench.&lt;/size&gt;</entry>
+    <entry name="UI_MSG_EXTRA_SLOT">装备额外的工具，与徽章无关。&lt;br&gt;&lt;size=70%&gt;Equip additional Tools, independent of one’s Crest.&lt;/size&gt;</entry>
+    <entry name="UI_MSG_TITLE_CREST">绑定徽章&lt;br&gt;&lt;size=70%&gt;Bound the Crest of&lt;/size&gt;</entry>
+    <entry name="UI_MSG_TITLE_EXTRASLOT_NAME">圣徽&lt;br&gt;&lt;size=70%&gt;Vesticrest&lt;/size&gt;</entry>
+    <entry name="UI_MSG_TITLE_EXTRASLOT_PREFIX_1">获得了&lt;br&gt;&lt;size=70%&gt;Gained a&lt;/size&gt;</entry>
+    <entry name="UI_MSG_TITLE_EXTRASLOT_PREFIX_2">扩展了&lt;br&gt;&lt;size=70%&gt;Expanded the&lt;/size&gt;</entry>
+    <entry name="UI_PROMPT_UNLOCK_SLOT">扩展&lt;br&gt;&lt;size=70%&gt;Expand&lt;/size&gt;</entry>
+    <entry name="UI_SOCKET_UNLOCK_BUTTON_DESC">扩展徽章&lt;br&gt;&lt;size=70%&gt;Expand Crest&lt;/size&gt;</entry>
+    <entry name="UI_USE_INFO">使用&lt;br&gt;&lt;size=70%&gt;Use&lt;/size&gt;</entry>
+    <entry name="UI_USE_SCUTTLE">疾走&lt;br&gt;&lt;size=70%&gt;Scuttle&lt;/size&gt;</entry>
+    <entry name="USE_ITEM_MSG_MEMORY">在记忆中无法使用物品。&lt;br&gt;&lt;size=70%&gt;Cannot use items while in a memory.&lt;/size&gt;</entry>
+    <entry name="WALLCLING_DESC">镀金岩钉，允许在墙上保持位置。&lt;br&gt;&lt;size=70%&gt;Gilded piton that allows one to hold in place while on a wall.&lt;/size&gt;</entry>
+    <entry name="WALLCLING_NAME">升华者的握持&lt;br&gt;&lt;size=70%&gt;Ascendant’s Grip&lt;/size&gt;</entry>
+    <entry name="WEIGHTED_ANKLET_DESC">沉重的脚环，受到步伐不稳者的青睐。&lt;br&gt;&lt;br&gt;佩戴者攻击敌人时反冲减少，受到伤害时不会被击飞太远。&lt;br&gt;&lt;size=70%&gt;Heavy band favoured by those with an unsteady step.&lt;br&gt;&lt;br&gt;The wearer will recoil less when striking foes and will not be flung as far when taking damage.&lt;/size&gt;</entry>
+    <entry name="WEIGHTED_ANKLET_NAME">加重腰带&lt;br&gt;&lt;size=70%&gt;Weighted Belt&lt;/size&gt;</entry>
+    <entry name="WHITE_RING_DESC">编织者制造的闪亮装置。其核心散发出微弱的光芒。&lt;br&gt;&lt;br&gt;增加丝绸再生的速度。&lt;br&gt;&lt;size=70%&gt;Gleaming apparatus of Weaver make. Its core emits a faint glow.&lt;br&gt;&lt;br&gt;Increases the speed of Silk regeneration.&lt;/size&gt;</entry>
+    <entry name="WHITE_RING_NAME">织光环&lt;br&gt;&lt;size=70%&gt;Weavelight&lt;/size&gt;</entry>
+    <entry name="WISP_LANTERN_DESC">破损的铁灯笼，内含阴燃的鬼火。&lt;br&gt;&lt;br&gt;鬼火将从灯笼中生成并燃烧敌人，但会消耗丝线。&lt;br&gt;&lt;size=70%&gt;Broken iron lantern containing smouldering wispfire.&lt;br&gt;&lt;br&gt;Wisps will spawn from the lantern and burn foes, at the cost of Silk.&lt;/size&gt;</entry>
+    <entry name="WISP_LANTERN_NAME">幽火灯笼&lt;br&gt;&lt;size=70%&gt;Wispfire Lantern&lt;/size&gt;</entry>
+    <entry name="ZAP_IMBUEMENT_DESC">从被击败的电虫中获得的充能器官。&lt;br&gt;&lt;br&gt;可以缠绕在线上，使丝绸技能带有电荷。&lt;br&gt;&lt;size=70%&gt;Charged organ from a defeated Voltvyrm.&lt;br&gt;&lt;br&gt;Can be coiled around thread, imbuing Silk Skills with electric charge.&lt;/size&gt;</entry>
+    <entry name="ZAP_IMBUEMENT_NAME">电流丝线&lt;br&gt;&lt;size=70%&gt;Volt Filament&lt;/size&gt;</entry>
+</entries>
