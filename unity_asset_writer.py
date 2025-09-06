@@ -62,8 +62,27 @@ def write_to_resources_assets(encrypted_dir, resources_assets_path):
             file_name = file_path.stem  # 不包括扩展名的文件名
 
             try:
-                with open(file_path, "r", encoding="utf-8") as f:
-                    content = f.read()
+                # 尝试以UTF-8读取，如果失败则用二进制模式读取
+                try:
+                    with open(file_path, "r", encoding="utf-8") as f:
+                        content = f.read()
+                except UnicodeDecodeError:
+                    # 如果UTF-8解码失败，以二进制模式读取
+                    with open(file_path, "rb") as f:
+                        content_bytes = f.read()
+                        # 尝试多种编码方式
+                        for encoding in ['utf-8', 'utf-8-sig', 'gbk', 'latin1']:
+                            try:
+                                content = content_bytes.decode(encoding)
+                                print(f"使用 {encoding} 编码读取: {file_name}")
+                                break
+                            except UnicodeDecodeError:
+                                continue
+                        else:
+                            # 如果所有编码都失败，使用latin1（不会失败）
+                            content = content_bytes.decode('latin1')
+                            print(f"使用 latin1 编码读取: {file_name}")
+                
                 encrypted_content_map[file_name] = content
                 print(f"已读取: {file_name}")
             except Exception as e:
@@ -78,12 +97,34 @@ def write_to_resources_assets(encrypted_dir, resources_assets_path):
             # 处理字体
             if obj.type.name == "Font":
                 data = obj.read()
+                
+                # 保存原始字体信息用于调试
+                original_name = getattr(data, 'm_Name', 'Unknown')
+                print(f"处理字体: {original_name}")
 
-                # 修改字体设置
-                data.m_FontNames = ['Microsoft YaHei']
+                # 修改字体设置为支持中文的字体
+                # 使用多个字体作为备选，确保中文显示正确
+                data.m_FontNames = [
+                    'SimSun',               # 宋体
+                    'Microsoft YaHei UI',    # 微软雅黑UI
+                    'Microsoft YaHei',       # 微软雅黑
+                    'SimHei',               # 黑体
+                    'Arial Unicode MS',      # Arial Unicode MS (fallback)
+                    'Noto Sans CJK',        # Google Noto (fallback)
+                ]
+                
+                # 清空字体数据，让Unity使用系统字体
                 data.m_FontData = b''
-                data.m_Name='Microsoft YaHei'
+                data.m_Name = 'SimSun'
+                
+                # 设置字体大小和样式属性（如果存在）
+                if hasattr(data, 'm_FontSize') and data.m_FontSize > 0:
+                    # 保持原有大小，但确保不会太小
+                    if data.m_FontSize < 12:
+                        data.m_FontSize = 12
+                
                 data.save()
+                print(f"字体已更新: {original_name} -> SimSun")
                 continue
             # 只处理TextAsset对象
             if obj.type.name == "TextAsset":
@@ -122,10 +163,32 @@ def write_to_resources_assets(encrypted_dir, resources_assets_path):
                     # 找到匹配的资源
                     if resource_name == file_name:
                         print(f"更新资源: {resource_name} (使用文件 {file_name})")
+                        
+                        # 获取文件内容
+                        file_content = encrypted_content_map[file_name]
+                        
+                        # 确保内容是字符串格式，并处理编码
+                        if isinstance(file_content, bytes):
+                            # 如果是字节数据，尝试解码
+                            try:
+                                file_content = file_content.decode('utf-8')
+                            except UnicodeDecodeError:
+                                try:
+                                    file_content = file_content.decode('gbk')
+                                except UnicodeDecodeError:
+                                    file_content = file_content.decode('latin1')
+                        
                         # 更新TextAsset的内容
-                        data.m_Script = encrypted_content_map[file_name]
+                        # m_Script字段存储文本内容
+                        data.m_Script = file_content
+                        
+                        # 确保名称正确设置
+                        if hasattr(data, 'm_Name'):
+                            data.m_Name = file_name
+                            
                         data.save()
                         updated_files.append(file_name)
+                        print(f"成功更新: {resource_name}, 内容长度: {len(file_content)} 字符")
                         break
 
         # 检查是否有未找到的文件
@@ -147,6 +210,11 @@ def write_to_resources_assets(encrypted_dir, resources_assets_path):
             with open(resources_path, "rb") as f_in:
                 with open(backup_path, "wb") as f_out:
                     f_out.write(f_in.read())
+            
+            print(f"\n编码处理摘要:")
+            print(f"- 处理的加密文件数: {len(encrypted_content_map)}")
+            print(f"- 成功更新的资源数: {len(updated_files)}")
+            print(f"- 更新的文件列表: {', '.join(updated_files)}")
 
             print(f"保存修改后的资源文件: {resources_path}")
 
